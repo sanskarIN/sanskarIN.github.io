@@ -876,6 +876,20 @@
   },
   {
     "type": "Project",
+    "title": "shiftverse",
+    "url": "https://github.com/sanskarIN/shiftverse",
+    "tags": [],
+    "text": "An open-source 2D puzzle-platformer where players shift between parallel realities, manipulate physics, and solve mysterious puzzles. Built for GitHub Game Off 2026."
+  },
+  {
+    "type": "Project",
+    "title": "latebrake",
+    "url": "https://github.com/sanskarIN/latebrake",
+    "tags": [],
+    "text": "Latebrake — Race Beyond Limits. C++"
+  },
+  {
+    "type": "Project",
     "title": "sonumio",
     "url": "https://github.com/sanskarIN/sonumio",
     "tags": [
@@ -904,10 +918,24 @@
   },
   {
     "type": "Project",
-    "title": "latebrake",
-    "url": "https://github.com/sanskarIN/latebrake",
+    "title": "noticebridge-ai",
+    "url": "https://github.com/sanskarIN/noticebridge-ai",
     "tags": [],
-    "text": "Latebrake — Race Beyond Limits. C++"
+    "text": "Understand what changed. Know what to do. Verify the evidence. Python"
+  },
+  {
+    "type": "Project",
+    "title": "LineLoom",
+    "url": "https://github.com/sanskarIN/LineLoom",
+    "tags": [],
+    "text": "LineLoom — Code Smarter. Build Faster. Stay Private. TypeScript"
+  },
+  {
+    "type": "Project",
+    "title": "sanskarIN.github.io",
+    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+    "tags": [],
+    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
   },
   {
     "type": "Project",
@@ -922,13 +950,6 @@
       "code-visualization"
     ],
     "text": "Understand any GitHub repository before you clone it. Rust"
-  },
-  {
-    "type": "Project",
-    "title": "noticebridge-ai",
-    "url": "https://github.com/sanskarIN/noticebridge-ai",
-    "tags": [],
-    "text": "Understand what changed. Know what to do. Verify the evidence. Python"
   },
   {
     "type": "Project",
@@ -960,24 +981,10 @@
   },
   {
     "type": "Project",
-    "title": "sanskarIN.github.io",
-    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-    "tags": [],
-    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
-  },
-  {
-    "type": "Project",
     "title": "EyeZen",
     "url": "https://github.com/sanskarIN/EyeZen",
     "tags": [],
     "text": "Your screen. Your comfort. Your environment. TypeScript"
-  },
-  {
-    "type": "Project",
-    "title": "LineLoom",
-    "url": "https://github.com/sanskarIN/LineLoom",
-    "tags": [],
-    "text": "LineLoom — Code Smarter. Build Faster. Stay Private. TypeScript"
   },
   {
     "type": "Project",

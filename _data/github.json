@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-11-28T13:12:50Z",
+  "generated_at": "2026-11-29T13:31:15Z",
   "user": {
     "login": "sanskarIN",
     "url": "https://github.com/sanskarIN"
   },
   "totals": {
-    "repositories": 71,
+    "repositories": 72,
     "stars": 37,
     "forks": 7,
     "languages": 29,
-    "language_bytes": 60213026
+    "language_bytes": 60770807
   },
   "languages": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "percent": 18.8
+      "percent": 18.6
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "percent": 15.1
+      "percent": 14.9
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "percent": 14.0
+      "percent": 14.8
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "percent": 10.5
+      "percent": 10.4
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "percent": 9.7
+      "percent": 9.6
     },
     {
       "name": "C#",
@@ -45,7 +45,7 @@
     {
       "name": "Other",
       "color": "#8b949e",
-      "percent": 23.6,
+      "percent": 23.4,
       "other": true
     }
   ],
@@ -90,6 +90,79 @@
   ],
   "repositories": [
     {
+      "name": "shiftverse",
+      "full_name": "sanskarIN/shiftverse",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 0,
+      "url": "https://github.com/sanskarIN/shiftverse",
+      "description": "An open-source 2D puzzle-platformer where players shift between parallel realities, manipulate physics, and solve mysterious puzzles. Built for GitHub Game Off 2026.",
+      "homepage": null,
+      "language": null,
+      "language_color": null,
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "created": "2026-11-29",
+      "pushed": "2026-11-29",
+      "language_names": []
+    },
+    {
+      "name": "latebrake",
+      "full_name": "sanskarIN/latebrake",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 8269013,
+      "url": "https://github.com/sanskarIN/latebrake",
+      "description": "Latebrake — Race Beyond Limits.",
+      "homepage": "https://sanskarin.github.io/latebrake/",
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "stars": 2,
+      "forks": 0,
+      "topics": [],
+      "license": "BSD-3-Clause",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-19",
+      "pushed": "2026-11-29",
+      "language_names": [
+        "Batchfile",
+        "C#",
+        "C++",
+        "CMake",
+        "JavaScript",
+        "PowerShell",
+        "Python"
+      ],
+      "languages": [
+        {
+          "name": "C++",
+          "color": "#f34b7d",
+          "percent": 84.5
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percent": 10.5
+        },
+        {
+          "name": "PowerShell",
+          "color": "#012456",
+          "percent": 1.9
+        },
+        {
+          "name": "Other",
+          "color": "#8b949e",
+          "percent": 3.1,
+          "other": true
+        }
+      ]
+    },
+    {
       "name": "sonumio",
       "full_name": "sanskarIN/sonumio",
       "owner": "sanskarIN",
@@ -114,7 +187,7 @@
       "fork": false,
       "archived": false,
       "created": "2026-11-14",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language_names": [
         "CSS",
         "HTML",
@@ -149,7 +222,7 @@
       "full_name": "scarp-lang/scarp",
       "owner": "scarp-lang",
       "external": true,
-      "language_bytes": 3937918,
+      "language_bytes": 4495699,
       "url": "https://github.com/scarp-lang/scarp",
       "description": "A next-generation programming language for software, systems, and intelligent computing.",
       "homepage": "https://scarp-lang.github.io/",
@@ -169,7 +242,7 @@
       "fork": false,
       "archived": false,
       "created": "2026-10-25",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language_names": [
         "Assembly",
         "C",
@@ -183,17 +256,17 @@
         {
           "name": "Rust",
           "color": "#dea584",
-          "percent": 90.6
+          "percent": 91.4
         },
         {
           "name": "Python",
           "color": "#3572A5",
-          "percent": 7.0
+          "percent": 6.5
         },
         {
           "name": "PowerShell",
           "color": "#012456",
-          "percent": 1.8
+          "percent": 1.6
         },
         {
           "name": "Other",
@@ -204,55 +277,105 @@
       ]
     },
     {
-      "name": "latebrake",
-      "full_name": "sanskarIN/latebrake",
+      "name": "noticebridge-ai",
+      "full_name": "sanskarIN/noticebridge-ai",
       "owner": "sanskarIN",
       "external": false,
-      "language_bytes": 8269013,
-      "url": "https://github.com/sanskarIN/latebrake",
-      "description": "Latebrake — Race Beyond Limits.",
-      "homepage": "https://sanskarin.github.io/latebrake/",
-      "language": "C++",
-      "language_color": "#f34b7d",
-      "stars": 2,
+      "language_bytes": 843735,
+      "url": "https://github.com/sanskarIN/noticebridge-ai",
+      "description": "Understand what changed. Know what to do. Verify the evidence.",
+      "homepage": null,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 1,
       "forks": 0,
       "topics": [],
-      "license": "BSD-3-Clause",
+      "license": "Apache-2.0",
       "fork": false,
       "archived": false,
-      "created": "2026-10-19",
+      "created": "2026-11-22",
+      "pushed": "2026-11-29",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "LineLoom",
+      "full_name": "sanskarIN/LineLoom",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 1344486,
+      "url": "https://github.com/sanskarIN/LineLoom",
+      "description": "LineLoom — Code Smarter. Build Faster. Stay Private.",
+      "homepage": "https://sanskarin.github.io/LineLoom/",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "stars": 3,
+      "forks": 0,
+      "topics": [],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-17",
       "pushed": "2026-11-28",
       "language_names": [
-        "Batchfile",
-        "C#",
-        "C++",
-        "CMake",
+        "HTML",
         "JavaScript",
-        "PowerShell",
-        "Python"
+        "Python",
+        "TypeScript"
       ],
       "languages": [
         {
-          "name": "C++",
-          "color": "#f34b7d",
-          "percent": 84.5
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percent": 44.5
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "percent": 30.2
         },
         {
           "name": "Python",
           "color": "#3572A5",
-          "percent": 10.5
+          "percent": 21.9
         },
         {
-          "name": "PowerShell",
-          "color": "#012456",
-          "percent": 1.9
-        },
-        {
-          "name": "Other",
-          "color": "#8b949e",
-          "percent": 3.1,
-          "other": true
+          "name": "HTML",
+          "color": "#e34c26",
+          "percent": 3.4
         }
+      ]
+    },
+    {
+      "name": "sanskarIN.github.io",
+      "full_name": "sanskarIN/sanskarIN.github.io",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 590805,
+      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
+      "homepage": "https://sanskarin.github.io/",
+      "language": "HTML",
+      "language_color": "#e34c26",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": null,
+      "fork": false,
+      "archived": false,
+      "created": "2026-09-26",
+      "pushed": "2026-11-28",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "PLpgSQL",
+        "Ruby",
+        "TypeScript"
       ]
     },
     {
@@ -315,33 +438,6 @@
           "percent": 1.6,
           "other": true
         }
-      ]
-    },
-    {
-      "name": "noticebridge-ai",
-      "full_name": "sanskarIN/noticebridge-ai",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 843735,
-      "url": "https://github.com/sanskarIN/noticebridge-ai",
-      "description": "Understand what changed. Know what to do. Verify the evidence.",
-      "homepage": null,
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "license": "Apache-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-11-22",
-      "pushed": "2026-11-28",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Python",
-        "TypeScript"
       ]
     },
     {
@@ -442,33 +538,6 @@
       ]
     },
     {
-      "name": "sanskarIN.github.io",
-      "full_name": "sanskarIN/sanskarIN.github.io",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 590805,
-      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
-      "homepage": "https://sanskarin.github.io/",
-      "language": "HTML",
-      "language_color": "#e34c26",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": null,
-      "fork": false,
-      "archived": false,
-      "created": "2026-09-26",
-      "pushed": "2026-11-27",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "PLpgSQL",
-        "Ruby",
-        "TypeScript"
-      ]
-    },
-    {
       "name": "EyeZen",
       "full_name": "sanskarIN/EyeZen",
       "owner": "sanskarIN",
@@ -494,54 +563,6 @@
         "Python",
         "Rust",
         "TypeScript"
-      ]
-    },
-    {
-      "name": "LineLoom",
-      "full_name": "sanskarIN/LineLoom",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 1344486,
-      "url": "https://github.com/sanskarIN/LineLoom",
-      "description": "LineLoom — Code Smarter. Build Faster. Stay Private.",
-      "homepage": "https://sanskarin.github.io/LineLoom/",
-      "language": "TypeScript",
-      "language_color": "#3178c6",
-      "stars": 3,
-      "forks": 0,
-      "topics": [],
-      "license": "MIT",
-      "fork": false,
-      "archived": false,
-      "created": "2026-10-17",
-      "pushed": "2026-11-26",
-      "language_names": [
-        "HTML",
-        "JavaScript",
-        "Python",
-        "TypeScript"
-      ],
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "percent": 44.5
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "percent": 30.2
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "percent": 21.9
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "percent": 3.4
-        }
       ]
     },
     {
@@ -2250,19 +2271,12 @@
     }
   ],
   "activity": {
-    "total": 40734,
-    "start": "2025-11-23",
-    "end": "2026-11-28",
+    "total": 40804,
+    "start": "2025-11-30",
+    "end": "2026-11-29",
     "first_weekday": 0,
     "weeks": 53,
     "counts": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
       0,
       0,
       0,
@@ -2625,8 +2639,9 @@
       545,
       217,
       211,
-      116,
-      411
+      123,
+      461,
+      13
     ],
     "levels": [
       0,
@@ -2734,13 +2749,6 @@
       0,
       0,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
       1,
       0,
       0,
@@ -2999,60 +3007,61 @@
       1,
       1,
       1,
+      2,
       1
     ],
     "months": [
       {
-        "week": 2,
+        "week": 1,
         "label": "Dec"
       },
       {
-        "week": 6,
+        "week": 5,
         "label": "Jan"
       },
       {
-        "week": 10,
+        "week": 9,
         "label": "Feb"
       },
       {
-        "week": 14,
+        "week": 13,
         "label": "Mar"
       },
       {
-        "week": 19,
+        "week": 18,
         "label": "Apr"
       },
       {
-        "week": 23,
+        "week": 22,
         "label": "May"
       },
       {
-        "week": 28,
+        "week": 27,
         "label": "Jun"
       },
       {
-        "week": 32,
+        "week": 31,
         "label": "Jul"
       },
       {
-        "week": 36,
+        "week": 35,
         "label": "Aug"
       },
       {
-        "week": 41,
+        "week": 40,
         "label": "Sep"
       },
       {
-        "week": 45,
+        "week": 44,
         "label": "Oct"
       },
       {
-        "week": 49,
+        "week": 48,
         "label": "Nov"
       }
     ],
-    "active_days": 135,
-    "longest_streak": 73,
+    "active_days": 136,
+    "longest_streak": 74,
     "busiest": {
       "date": "2026-08-19",
       "count": 7037
