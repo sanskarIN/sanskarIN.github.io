@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:31:15Z",
+  "generated_at": "2026-11-30T15:41:17Z",
   "user": {
     "login": "sanskarIN",
     "url": "https://github.com/sanskarIN"
@@ -9,43 +9,43 @@
     "stars": 37,
     "forks": 7,
     "languages": 29,
-    "language_bytes": 60770807
+    "language_bytes": 67840458
   },
   "languages": [
     {
-      "name": "Python",
-      "color": "#3572A5",
-      "percent": 18.6
-    },
-    {
       "name": "C++",
       "color": "#f34b7d",
-      "percent": 14.9
+      "percent": 18.9
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "percent": 16.9
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "percent": 14.8
+      "percent": 13.4
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "percent": 10.4
+      "percent": 12.5
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "percent": 9.6
+      "percent": 8.7
     },
     {
       "name": "C#",
       "color": "#7355dd",
-      "percent": 8.4
+      "percent": 7.5
     },
     {
       "name": "Other",
       "color": "#8b949e",
-      "percent": 23.4,
+      "percent": 22.2,
       "other": true
     }
   ],
@@ -90,139 +90,11 @@
   ],
   "repositories": [
     {
-      "name": "shiftverse",
-      "full_name": "sanskarIN/shiftverse",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 0,
-      "url": "https://github.com/sanskarIN/shiftverse",
-      "description": "An open-source 2D puzzle-platformer where players shift between parallel realities, manipulate physics, and solve mysterious puzzles. Built for GitHub Game Off 2026.",
-      "homepage": null,
-      "language": null,
-      "language_color": null,
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": "MIT",
-      "fork": false,
-      "archived": false,
-      "created": "2026-11-29",
-      "pushed": "2026-11-29",
-      "language_names": []
-    },
-    {
-      "name": "latebrake",
-      "full_name": "sanskarIN/latebrake",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 8269013,
-      "url": "https://github.com/sanskarIN/latebrake",
-      "description": "Latebrake — Race Beyond Limits.",
-      "homepage": "https://sanskarin.github.io/latebrake/",
-      "language": "C++",
-      "language_color": "#f34b7d",
-      "stars": 2,
-      "forks": 0,
-      "topics": [],
-      "license": "BSD-3-Clause",
-      "fork": false,
-      "archived": false,
-      "created": "2026-10-19",
-      "pushed": "2026-11-29",
-      "language_names": [
-        "Batchfile",
-        "C#",
-        "C++",
-        "CMake",
-        "JavaScript",
-        "PowerShell",
-        "Python"
-      ],
-      "languages": [
-        {
-          "name": "C++",
-          "color": "#f34b7d",
-          "percent": 84.5
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "percent": 10.5
-        },
-        {
-          "name": "PowerShell",
-          "color": "#012456",
-          "percent": 1.9
-        },
-        {
-          "name": "Other",
-          "color": "#8b949e",
-          "percent": 3.1,
-          "other": true
-        }
-      ]
-    },
-    {
-      "name": "sonumio",
-      "full_name": "sanskarIN/sonumio",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 5439532,
-      "url": "https://github.com/sanskarIN/sonumio",
-      "description": "Open-source AI platform for speech, music, and sound generation.",
-      "homepage": null,
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 1,
-      "forks": 0,
-      "topics": [
-        "ai-audio",
-        "artificial-intelligence",
-        "audio-ai",
-        "audio-generation",
-        "audio-processing",
-        "audio-synthesis"
-      ],
-      "license": "Apache-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-11-14",
-      "pushed": "2026-11-29",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "Python",
-        "TypeScript"
-      ],
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "percent": 95.6
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "percent": 4.2
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "percent": 0.2
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "percent": 0.0
-        }
-      ]
-    },
-    {
       "name": "scarp",
       "full_name": "scarp-lang/scarp",
       "owner": "scarp-lang",
       "external": true,
-      "language_bytes": 4495699,
+      "language_bytes": 4507301,
       "url": "https://github.com/scarp-lang/scarp",
       "description": "A next-generation programming language for software, systems, and intelligent computing.",
       "homepage": "https://scarp-lang.github.io/",
@@ -242,7 +114,7 @@
       "fork": false,
       "archived": false,
       "created": "2026-10-25",
-      "pushed": "2026-11-29",
+      "pushed": "2026-11-30",
       "language_names": [
         "Assembly",
         "C",
@@ -277,6 +149,213 @@
       ]
     },
     {
+      "name": "sonumio",
+      "full_name": "sanskarIN/sonumio",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 5439532,
+      "url": "https://github.com/sanskarIN/sonumio",
+      "description": "Open-source AI platform for speech, music, and sound generation.",
+      "homepage": null,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "ai-audio",
+        "artificial-intelligence",
+        "audio-ai",
+        "audio-generation",
+        "audio-processing",
+        "audio-synthesis"
+      ],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-11-14",
+      "pushed": "2026-11-30",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "Python",
+        "TypeScript"
+      ],
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percent": 95.6
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percent": 4.2
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "percent": 0.2
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "percent": 0.0
+        }
+      ]
+    },
+    {
+      "name": "frametrellis",
+      "full_name": "sanskarIN/frametrellis",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 3032342,
+      "url": "https://github.com/sanskarIN/frametrellis",
+      "description": "Open-source video editor.",
+      "homepage": "https://sanskarin.github.io/frametrellis/",
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "stars": 5,
+      "forks": 2,
+      "topics": [
+        "cmake",
+        "cpp",
+        "cpp20",
+        "desktop-application",
+        "docker",
+        "ffmpeg"
+      ],
+      "license": "GPL-3.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-11",
+      "pushed": "2026-11-30",
+      "language_names": [
+        "C",
+        "C++",
+        "CMake",
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "Inno Setup",
+        "JavaScript",
+        "PowerShell",
+        "Python",
+        "QML",
+        "Shell"
+      ],
+      "languages": [
+        {
+          "name": "C++",
+          "color": "#f34b7d",
+          "percent": 71.0
+        },
+        {
+          "name": "QML",
+          "color": "#44a51c",
+          "percent": 11.8
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percent": 10.1
+        },
+        {
+          "name": "Other",
+          "color": "#8b949e",
+          "percent": 7.1,
+          "other": true
+        }
+      ]
+    },
+    {
+      "name": "RepoDNA",
+      "full_name": "sanskarIN/RepoDNA",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 4930043,
+      "url": "https://github.com/sanskarIN/RepoDNA",
+      "description": "Understand any GitHub repository before you clone it.",
+      "homepage": "https://sanskarin.github.io/RepoDNA/",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 8,
+      "forks": 2,
+      "topics": [
+        "cli",
+        "code-analysis",
+        "code-archaeology",
+        "code-metrics",
+        "code-quality",
+        "code-visualization"
+      ],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-09-24",
+      "pushed": "2026-11-30",
+      "language_names": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "NSIS",
+        "PowerShell",
+        "Python",
+        "Rust",
+        "Shell",
+        "TypeScript"
+      ],
+      "languages": [
+        {
+          "name": "Rust",
+          "color": "#dea584",
+          "percent": 70.6
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percent": 23.7
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "percent": 4.2
+        },
+        {
+          "name": "Other",
+          "color": "#8b949e",
+          "percent": 1.5,
+          "other": true
+        }
+      ]
+    },
+    {
+      "name": "healthmetric",
+      "full_name": "sanskarIN/healthmetric",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 125708,
+      "url": "https://github.com/sanskarIN/healthmetric",
+      "description": "",
+      "homepage": null,
+      "language": "Kotlin",
+      "language_color": "#A97BFF",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "created": "2026-08-19",
+      "pushed": "2026-11-30",
+      "language_names": [
+        "Kotlin",
+        "PowerShell",
+        "Python",
+        "Shell"
+      ]
+    },
+    {
       "name": "noticebridge-ai",
       "full_name": "sanskarIN/noticebridge-ai",
       "owner": "sanskarIN",
@@ -294,12 +373,258 @@
       "fork": false,
       "archived": false,
       "created": "2026-11-22",
-      "pushed": "2026-11-29",
+      "pushed": "2026-11-30",
       "language_names": [
         "CSS",
         "HTML",
         "JavaScript",
         "Python",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "shiftverse",
+      "full_name": "sanskarIN/shiftverse",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 1877468,
+      "url": "https://github.com/sanskarIN/shiftverse",
+      "description": "An open-source 2D puzzle-platformer where players shift between parallel realities, manipulate physics, and solve mysterious puzzles. Built for GitHub Game Off 2026.",
+      "homepage": "https://sanskarin.github.io/shiftverse/",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "created": "2026-11-29",
+      "pushed": "2026-11-30",
+      "language_names": [
+        "HTML",
+        "JavaScript",
+        "Python",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "latebrake",
+      "full_name": "sanskarIN/latebrake",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 12483449,
+      "url": "https://github.com/sanskarIN/latebrake",
+      "description": "Latebrake — Race Beyond Limits.",
+      "homepage": "https://sanskarin.github.io/latebrake/",
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "stars": 2,
+      "forks": 0,
+      "topics": [],
+      "license": "BSD-3-Clause",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-19",
+      "pushed": "2026-11-30",
+      "language_names": [
+        "Batchfile",
+        "C#",
+        "C++",
+        "CMake",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "PowerShell",
+        "Python",
+        "TypeScript"
+      ],
+      "languages": [
+        {
+          "name": "C++",
+          "color": "#f34b7d",
+          "percent": 83.8
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percent": 7.8
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percent": 4.2
+        },
+        {
+          "name": "Other",
+          "color": "#8b949e",
+          "percent": 4.2,
+          "other": true
+        }
+      ]
+    },
+    {
+      "name": "KathaSvara",
+      "full_name": "sanskarIN/KathaSvara",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 1384219,
+      "url": "https://github.com/sanskarIN/KathaSvara",
+      "description": "Give Every Story a Voice.",
+      "homepage": "https://sanskarin.github.io/KathaSvara/",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "license": "MPL-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-19",
+      "pushed": "2026-11-30",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "PowerShell",
+        "Python",
+        "Rust",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "2048",
+      "full_name": "sanskarIN/2048",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 885558,
+      "url": "https://github.com/sanskarIN/2048",
+      "description": "A modern, open-source 2048 game with beautiful UI/UX, multiple game modes, themes, achievements, statistics, accessibility features, smooth animations, and cross-platform support. Made by Sanskar.",
+      "homepage": null,
+      "language": "Dart",
+      "language_color": "#00B4AB",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "2040",
+        "2048",
+        "2048-clone",
+        "2048-game",
+        "2048-game-online",
+        "2048-redesigned"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "created": "2026-08-14",
+      "pushed": "2026-11-30",
+      "language_names": [
+        "C",
+        "C++",
+        "CMake",
+        "CSS",
+        "Dart",
+        "HTML",
+        "Kotlin",
+        "Objective-C",
+        "Python",
+        "Swift"
+      ]
+    },
+    {
+      "name": "stockpilot",
+      "full_name": "sanskarIN/stockpilot",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 617873,
+      "url": "https://github.com/sanskarIN/stockpilot",
+      "description": "StockPilot, a production-quality Inventory Management System project that is much more complete than a classroom demo.",
+      "homepage": null,
+      "language": "Go",
+      "language_color": "#00ADD8",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "go",
+        "golang",
+        "stcokpilot",
+        "typescript"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "created": "2026-08-21",
+      "pushed": "2026-11-29",
+      "language_names": [
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "HTML",
+        "JavaScript",
+        "Kotlin",
+        "Makefile",
+        "PLpgSQL",
+        "PowerShell",
+        "Shell",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "awesome-tech-atlas",
+      "full_name": "sanskarIN/awesome-tech-atlas",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 273744,
+      "url": "https://github.com/sanskarIN/awesome-tech-atlas",
+      "description": "A curated collection of technology resources, tools, libraries, guides, tutorials, examples, and references.",
+      "homepage": "https://sanskarin.github.io/awesome-tech-atlas/",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "awesome-list",
+        "computer-science",
+        "developer-resources",
+        "machine-learning",
+        "open-source",
+        "programming"
+      ],
+      "license": "CC0-1.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-11-08",
+      "pushed": "2026-11-29",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ]
+    },
+    {
+      "name": "sanskarIN.github.io",
+      "full_name": "sanskarIN/sanskarIN.github.io",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 590805,
+      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
+      "homepage": "https://sanskarin.github.io/",
+      "language": "HTML",
+      "language_color": "#e34c26",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": null,
+      "fork": false,
+      "archived": false,
+      "created": "2026-09-26",
+      "pushed": "2026-11-29",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "PLpgSQL",
+        "Ruby",
         "TypeScript"
       ]
     },
@@ -352,192 +677,6 @@
       ]
     },
     {
-      "name": "sanskarIN.github.io",
-      "full_name": "sanskarIN/sanskarIN.github.io",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 590805,
-      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
-      "homepage": "https://sanskarin.github.io/",
-      "language": "HTML",
-      "language_color": "#e34c26",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": null,
-      "fork": false,
-      "archived": false,
-      "created": "2026-09-26",
-      "pushed": "2026-11-28",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "PLpgSQL",
-        "Ruby",
-        "TypeScript"
-      ]
-    },
-    {
-      "name": "RepoDNA",
-      "full_name": "sanskarIN/RepoDNA",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 4298636,
-      "url": "https://github.com/sanskarIN/RepoDNA",
-      "description": "Understand any GitHub repository before you clone it.",
-      "homepage": "https://sanskarin.github.io/RepoDNA/",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 8,
-      "forks": 2,
-      "topics": [
-        "cli",
-        "code-analysis",
-        "code-archaeology",
-        "code-metrics",
-        "code-quality",
-        "code-visualization"
-      ],
-      "license": "Apache-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-09-24",
-      "pushed": "2026-11-28",
-      "language_names": [
-        "CSS",
-        "Dockerfile",
-        "HTML",
-        "JavaScript",
-        "NSIS",
-        "PowerShell",
-        "Python",
-        "Rust",
-        "Shell",
-        "TypeScript"
-      ],
-      "languages": [
-        {
-          "name": "Rust",
-          "color": "#dea584",
-          "percent": 79.0
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "percent": 14.6
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "percent": 4.8
-        },
-        {
-          "name": "Other",
-          "color": "#8b949e",
-          "percent": 1.6,
-          "other": true
-        }
-      ]
-    },
-    {
-      "name": "frametrellis",
-      "full_name": "sanskarIN/frametrellis",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 2702817,
-      "url": "https://github.com/sanskarIN/frametrellis",
-      "description": "Open-source video editor.",
-      "homepage": "https://sanskarin.github.io/frametrellis/",
-      "language": "C++",
-      "language_color": "#f34b7d",
-      "stars": 5,
-      "forks": 2,
-      "topics": [
-        "cmake",
-        "cpp",
-        "cpp20",
-        "desktop-application",
-        "docker",
-        "ffmpeg"
-      ],
-      "license": "GPL-3.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-10-11",
-      "pushed": "2026-11-28",
-      "language_names": [
-        "C",
-        "C++",
-        "CMake",
-        "CSS",
-        "Dockerfile",
-        "HTML",
-        "Inno Setup",
-        "JavaScript",
-        "PowerShell",
-        "Python",
-        "QML",
-        "Shell"
-      ],
-      "languages": [
-        {
-          "name": "C++",
-          "color": "#f34b7d",
-          "percent": 70.1
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "percent": 11.0
-        },
-        {
-          "name": "QML",
-          "color": "#44a51c",
-          "percent": 11.0
-        },
-        {
-          "name": "Other",
-          "color": "#8b949e",
-          "percent": 7.9,
-          "other": true
-        }
-      ]
-    },
-    {
-      "name": "awesome-tech-atlas",
-      "full_name": "sanskarIN/awesome-tech-atlas",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 268531,
-      "url": "https://github.com/sanskarIN/awesome-tech-atlas",
-      "description": "A curated collection of technology resources, tools, libraries, guides, tutorials, examples, and references.",
-      "homepage": "https://sanskarin.github.io/awesome-tech-atlas/",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 1,
-      "forks": 0,
-      "topics": [
-        "awesome-list",
-        "computer-science",
-        "developer-resources",
-        "machine-learning",
-        "open-source",
-        "programming"
-      ],
-      "license": "CC0-1.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-11-08",
-      "pushed": "2026-11-27",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Python"
-      ]
-    },
-    {
       "name": "EyeZen",
       "full_name": "sanskarIN/EyeZen",
       "owner": "sanskarIN",
@@ -560,34 +699,6 @@
         "CSS",
         "HTML",
         "JavaScript",
-        "Python",
-        "Rust",
-        "TypeScript"
-      ]
-    },
-    {
-      "name": "KathaSvara",
-      "full_name": "sanskarIN/KathaSvara",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 1384219,
-      "url": "https://github.com/sanskarIN/KathaSvara",
-      "description": "Give Every Story a Voice.",
-      "homepage": "https://sanskarin.github.io/KathaSvara/",
-      "language": "TypeScript",
-      "language_color": "#3178c6",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "license": "MPL-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-10-19",
-      "pushed": "2026-11-26",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "PowerShell",
         "Python",
         "Rust",
         "TypeScript"
@@ -683,32 +794,6 @@
       ]
     },
     {
-      "name": "healthmetric",
-      "full_name": "sanskarIN/healthmetric",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 125708,
-      "url": "https://github.com/sanskarIN/healthmetric",
-      "description": "",
-      "homepage": null,
-      "language": "Kotlin",
-      "language_color": "#A97BFF",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": "MIT",
-      "fork": false,
-      "archived": false,
-      "created": "2026-08-19",
-      "pushed": "2026-11-23",
-      "language_names": [
-        "Kotlin",
-        "PowerShell",
-        "Python",
-        "Shell"
-      ]
-    },
-    {
       "name": "libracore",
       "full_name": "sanskarIN/libracore",
       "owner": "sanskarIN",
@@ -766,45 +851,6 @@
       ]
     },
     {
-      "name": "2048",
-      "full_name": "sanskarIN/2048",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 885558,
-      "url": "https://github.com/sanskarIN/2048",
-      "description": "A modern, open-source 2048 game with beautiful UI/UX, multiple game modes, themes, achievements, statistics, accessibility features, smooth animations, and cross-platform support. Made by Sanskar.",
-      "homepage": null,
-      "language": "Dart",
-      "language_color": "#00B4AB",
-      "stars": 1,
-      "forks": 0,
-      "topics": [
-        "2040",
-        "2048",
-        "2048-clone",
-        "2048-game",
-        "2048-game-online",
-        "2048-redesigned"
-      ],
-      "license": "MIT",
-      "fork": false,
-      "archived": false,
-      "created": "2026-08-14",
-      "pushed": "2026-11-23",
-      "language_names": [
-        "C",
-        "C++",
-        "CMake",
-        "CSS",
-        "Dart",
-        "HTML",
-        "Kotlin",
-        "Objective-C",
-        "Python",
-        "Swift"
-      ]
-    },
-    {
       "name": "chronoage",
       "full_name": "sanskarIN/chronoage",
       "owner": "sanskarIN",
@@ -828,44 +874,6 @@
         "HTML",
         "JavaScript",
         "Rust",
-        "TypeScript"
-      ]
-    },
-    {
-      "name": "stockpilot",
-      "full_name": "sanskarIN/stockpilot",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 617873,
-      "url": "https://github.com/sanskarIN/stockpilot",
-      "description": "StockPilot, a production-quality Inventory Management System project that is much more complete than a classroom demo.",
-      "homepage": null,
-      "language": "Go",
-      "language_color": "#00ADD8",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "go",
-        "golang",
-        "stcokpilot",
-        "typescript"
-      ],
-      "license": "MIT",
-      "fork": false,
-      "archived": false,
-      "created": "2026-08-21",
-      "pushed": "2026-11-22",
-      "language_names": [
-        "CSS",
-        "Dockerfile",
-        "Go",
-        "HTML",
-        "JavaScript",
-        "Kotlin",
-        "Makefile",
-        "PLpgSQL",
-        "PowerShell",
-        "Shell",
         "TypeScript"
       ]
     },
@@ -2271,9 +2279,9 @@
     }
   ],
   "activity": {
-    "total": 40804,
+    "total": 40945,
     "start": "2025-11-30",
-    "end": "2026-11-29",
+    "end": "2026-11-30",
     "first_weekday": 0,
     "weeks": 53,
     "counts": [
@@ -2640,8 +2648,9 @@
       217,
       211,
       123,
-      461,
-      13
+      475,
+      52,
+      88
     ],
     "levels": [
       0,
@@ -3008,6 +3017,7 @@
       1,
       1,
       2,
+      1,
       1
     ],
     "months": [
@@ -3060,8 +3070,8 @@
         "label": "Nov"
       }
     ],
-    "active_days": 136,
-    "longest_streak": 74,
+    "active_days": 137,
+    "longest_streak": 75,
     "busiest": {
       "date": "2026-08-19",
       "count": 7037

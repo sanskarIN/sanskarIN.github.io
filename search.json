@@ -876,17 +876,17 @@
   },
   {
     "type": "Project",
-    "title": "shiftverse",
-    "url": "https://github.com/sanskarIN/shiftverse",
-    "tags": [],
-    "text": "An open-source 2D puzzle-platformer where players shift between parallel realities, manipulate physics, and solve mysterious puzzles. Built for GitHub Game Off 2026."
-  },
-  {
-    "type": "Project",
-    "title": "latebrake",
-    "url": "https://github.com/sanskarIN/latebrake",
-    "tags": [],
-    "text": "Latebrake — Race Beyond Limits. C++"
+    "title": "scarp",
+    "url": "https://github.com/scarp-lang/scarp",
+    "tags": [
+      "cli",
+      "compiler",
+      "compiler-design",
+      "developer-tools",
+      "interpreter",
+      "language-design"
+    ],
+    "text": "A next-generation programming language for software, systems, and intelligent computing. Rust"
   },
   {
     "type": "Project",
@@ -904,38 +904,17 @@
   },
   {
     "type": "Project",
-    "title": "scarp",
-    "url": "https://github.com/scarp-lang/scarp",
+    "title": "frametrellis",
+    "url": "https://github.com/sanskarIN/frametrellis",
     "tags": [
-      "cli",
-      "compiler",
-      "compiler-design",
-      "developer-tools",
-      "interpreter",
-      "language-design"
+      "cmake",
+      "cpp",
+      "cpp20",
+      "desktop-application",
+      "docker",
+      "ffmpeg"
     ],
-    "text": "A next-generation programming language for software, systems, and intelligent computing. Rust"
-  },
-  {
-    "type": "Project",
-    "title": "noticebridge-ai",
-    "url": "https://github.com/sanskarIN/noticebridge-ai",
-    "tags": [],
-    "text": "Understand what changed. Know what to do. Verify the evidence. Python"
-  },
-  {
-    "type": "Project",
-    "title": "LineLoom",
-    "url": "https://github.com/sanskarIN/LineLoom",
-    "tags": [],
-    "text": "LineLoom — Code Smarter. Build Faster. Stay Private. TypeScript"
-  },
-  {
-    "type": "Project",
-    "title": "sanskarIN.github.io",
-    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-    "tags": [],
-    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
+    "text": "Open-source video editor. C++"
   },
   {
     "type": "Project",
@@ -953,17 +932,64 @@
   },
   {
     "type": "Project",
-    "title": "frametrellis",
-    "url": "https://github.com/sanskarIN/frametrellis",
+    "title": "healthmetric",
+    "url": "https://github.com/sanskarIN/healthmetric",
+    "tags": [],
+    "text": "Kotlin"
+  },
+  {
+    "type": "Project",
+    "title": "noticebridge-ai",
+    "url": "https://github.com/sanskarIN/noticebridge-ai",
+    "tags": [],
+    "text": "Understand what changed. Know what to do. Verify the evidence. Python"
+  },
+  {
+    "type": "Project",
+    "title": "shiftverse",
+    "url": "https://github.com/sanskarIN/shiftverse",
+    "tags": [],
+    "text": "An open-source 2D puzzle-platformer where players shift between parallel realities, manipulate physics, and solve mysterious puzzles. Built for GitHub Game Off 2026. TypeScript"
+  },
+  {
+    "type": "Project",
+    "title": "latebrake",
+    "url": "https://github.com/sanskarIN/latebrake",
+    "tags": [],
+    "text": "Latebrake — Race Beyond Limits. C++"
+  },
+  {
+    "type": "Project",
+    "title": "KathaSvara",
+    "url": "https://github.com/sanskarIN/KathaSvara",
+    "tags": [],
+    "text": "Give Every Story a Voice. TypeScript"
+  },
+  {
+    "type": "Project",
+    "title": "2048",
+    "url": "https://github.com/sanskarIN/2048",
     "tags": [
-      "cmake",
-      "cpp",
-      "cpp20",
-      "desktop-application",
-      "docker",
-      "ffmpeg"
+      "2040",
+      "2048",
+      "2048-clone",
+      "2048-game",
+      "2048-game-online",
+      "2048-redesigned"
     ],
-    "text": "Open-source video editor. C++"
+    "text": "A modern, open-source 2048 game with beautiful UI/UX, multiple game modes, themes, achievements, statistics, accessibility features, smooth animations, and cross-platform support. Made by Sanskar. Dart"
+  },
+  {
+    "type": "Project",
+    "title": "stockpilot",
+    "url": "https://github.com/sanskarIN/stockpilot",
+    "tags": [
+      "go",
+      "golang",
+      "stcokpilot",
+      "typescript"
+    ],
+    "text": "StockPilot, a production-quality Inventory Management System project that is much more complete than a classroom demo. Go"
   },
   {
     "type": "Project",
@@ -981,17 +1007,24 @@
   },
   {
     "type": "Project",
+    "title": "sanskarIN.github.io",
+    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+    "tags": [],
+    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
+  },
+  {
+    "type": "Project",
+    "title": "LineLoom",
+    "url": "https://github.com/sanskarIN/LineLoom",
+    "tags": [],
+    "text": "LineLoom — Code Smarter. Build Faster. Stay Private. TypeScript"
+  },
+  {
+    "type": "Project",
     "title": "EyeZen",
     "url": "https://github.com/sanskarIN/EyeZen",
     "tags": [],
     "text": "Your screen. Your comfort. Your environment. TypeScript"
-  },
-  {
-    "type": "Project",
-    "title": "KathaSvara",
-    "url": "https://github.com/sanskarIN/KathaSvara",
-    "tags": [],
-    "text": "Give Every Story a Voice. TypeScript"
   },
   {
     "type": "Project",
@@ -1023,13 +1056,6 @@
   },
   {
     "type": "Project",
-    "title": "healthmetric",
-    "url": "https://github.com/sanskarIN/healthmetric",
-    "tags": [],
-    "text": "Kotlin"
-  },
-  {
-    "type": "Project",
     "title": "libracore",
     "url": "https://github.com/sanskarIN/libracore",
     "tags": [],
@@ -1049,36 +1075,10 @@
   },
   {
     "type": "Project",
-    "title": "2048",
-    "url": "https://github.com/sanskarIN/2048",
-    "tags": [
-      "2040",
-      "2048",
-      "2048-clone",
-      "2048-game",
-      "2048-game-online",
-      "2048-redesigned"
-    ],
-    "text": "A modern, open-source 2048 game with beautiful UI/UX, multiple game modes, themes, achievements, statistics, accessibility features, smooth animations, and cross-platform support. Made by Sanskar. Dart"
-  },
-  {
-    "type": "Project",
     "title": "chronoage",
     "url": "https://github.com/sanskarIN/chronoage",
     "tags": [],
     "text": "TypeScript"
-  },
-  {
-    "type": "Project",
-    "title": "stockpilot",
-    "url": "https://github.com/sanskarIN/stockpilot",
-    "tags": [
-      "go",
-      "golang",
-      "stcokpilot",
-      "typescript"
-    ],
-    "text": "StockPilot, a production-quality Inventory Management System project that is much more complete than a classroom demo. Go"
   },
   {
     "type": "Project",
