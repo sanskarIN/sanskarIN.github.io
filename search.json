@@ -876,6 +876,20 @@
   },
   {
     "type": "Project",
+    "title": "sanskarIN.github.io",
+    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+    "tags": [],
+    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
+  },
+  {
+    "type": "Project",
+    "title": "LineLoom",
+    "url": "https://github.com/sanskarIN/LineLoom",
+    "tags": [],
+    "text": "LineLoom — Code Smarter. Build Faster. Stay Private. TypeScript"
+  },
+  {
+    "type": "Project",
     "title": "scarp",
     "url": "https://github.com/scarp-lang/scarp",
     "tags": [
@@ -887,6 +901,13 @@
       "language-design"
     ],
     "text": "A next-generation programming language for software, systems, and intelligent computing. Rust"
+  },
+  {
+    "type": "Project",
+    "title": "latebrake",
+    "url": "https://github.com/sanskarIN/latebrake",
+    "tags": [],
+    "text": "Latebrake — Race Beyond Limits. C++"
   },
   {
     "type": "Project",
@@ -904,17 +925,10 @@
   },
   {
     "type": "Project",
-    "title": "frametrellis",
-    "url": "https://github.com/sanskarIN/frametrellis",
-    "tags": [
-      "cmake",
-      "cpp",
-      "cpp20",
-      "desktop-application",
-      "docker",
-      "ffmpeg"
-    ],
-    "text": "Open-source video editor. C++"
+    "title": "shiftverse",
+    "url": "https://github.com/sanskarIN/shiftverse",
+    "tags": [],
+    "text": "An open-source 2D puzzle-platformer where players shift between parallel realities, manipulate physics, and solve mysterious puzzles. Built for GitHub Game Off 2026. TypeScript"
   },
   {
     "type": "Project",
@@ -932,6 +946,27 @@
   },
   {
     "type": "Project",
+    "title": "frametrellis",
+    "url": "https://github.com/sanskarIN/frametrellis",
+    "tags": [
+      "cmake",
+      "cpp",
+      "cpp20",
+      "desktop-application",
+      "docker",
+      "ffmpeg"
+    ],
+    "text": "Open-source video editor. C++"
+  },
+  {
+    "type": "Project",
+    "title": "CueVersa",
+    "url": "https://github.com/sanskarIN/CueVersa",
+    "tags": [],
+    "text": "Dart"
+  },
+  {
+    "type": "Project",
     "title": "healthmetric",
     "url": "https://github.com/sanskarIN/healthmetric",
     "tags": [],
@@ -943,20 +978,6 @@
     "url": "https://github.com/sanskarIN/noticebridge-ai",
     "tags": [],
     "text": "Understand what changed. Know what to do. Verify the evidence. Python"
-  },
-  {
-    "type": "Project",
-    "title": "shiftverse",
-    "url": "https://github.com/sanskarIN/shiftverse",
-    "tags": [],
-    "text": "An open-source 2D puzzle-platformer where players shift between parallel realities, manipulate physics, and solve mysterious puzzles. Built for GitHub Game Off 2026. TypeScript"
-  },
-  {
-    "type": "Project",
-    "title": "latebrake",
-    "url": "https://github.com/sanskarIN/latebrake",
-    "tags": [],
-    "text": "Latebrake — Race Beyond Limits. C++"
   },
   {
     "type": "Project",
@@ -1004,20 +1025,6 @@
       "programming"
     ],
     "text": "A curated collection of technology resources, tools, libraries, guides, tutorials, examples, and references. Python"
-  },
-  {
-    "type": "Project",
-    "title": "sanskarIN.github.io",
-    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-    "tags": [],
-    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
-  },
-  {
-    "type": "Project",
-    "title": "LineLoom",
-    "url": "https://github.com/sanskarIN/LineLoom",
-    "tags": [],
-    "text": "LineLoom — Code Smarter. Build Faster. Stay Private. TypeScript"
   },
   {
     "type": "Project",
@@ -1214,13 +1221,6 @@
   },
   {
     "type": "Project",
-    "title": "CueVersa",
-    "url": "https://github.com/sanskarIN/CueVersa",
-    "tags": [],
-    "text": "Dart"
-  },
-  {
-    "type": "Project",
     "title": "Sanskar-PDF-Editor",
     "url": "https://github.com/sanskarIN/Sanskar-PDF-Editor",
     "tags": [],
@@ -1325,20 +1325,6 @@
   },
   {
     "type": "Project",
-    "title": "guessnova",
-    "url": "https://github.com/sanskarIN/guessnova",
-    "tags": [
-      "guess-the-number",
-      "guess-the-number-game",
-      "guessing-number-game",
-      "guessmynumber",
-      "numberguess",
-      "numberguesser"
-    ],
-    "text": "Python"
-  },
-  {
-    "type": "Project",
     "title": "CalcNova",
     "url": "https://github.com/sanskarIN/CalcNova",
     "tags": [],
@@ -1371,17 +1357,6 @@
     "url": "https://github.com/sanskarIN/RuneGrid-Tactics",
     "tags": [],
     "text": "RuneGrid Tactics is an open-source Android-first tactical roguelite featuring procedural battles, strategic heroes, abilities, challenges, replays, achievements, offline play, and extensive customization. C#"
-  },
-  {
-    "type": "Project",
-    "title": "rps-arena",
-    "url": "https://github.com/sanskarIN/rps-arena",
-    "tags": [
-      "rock-paper-scissor",
-      "rock-paper-scissors",
-      "rock-paper-scissors-game"
-    ],
-    "text": "Kotlin"
   },
   {
     "type": "Project",
