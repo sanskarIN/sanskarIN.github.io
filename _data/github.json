@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:47:49Z",
+  "generated_at": "2026-12-03T03:57:27Z",
   "user": {
     "login": "sanskarIN",
     "url": "https://github.com/sanskarIN"
@@ -9,7 +9,7 @@
     "stars": 37,
     "forks": 7,
     "languages": 29,
-    "language_bytes": 71290866
+    "language_bytes": 71293778
   },
   "languages": [
     {
@@ -90,78 +90,27 @@
   ],
   "repositories": [
     {
-      "name": "sanskarIN.github.io",
-      "full_name": "sanskarIN/sanskarIN.github.io",
+      "name": "tempotrack",
+      "full_name": "sanskarIN/tempotrack",
       "owner": "sanskarIN",
       "external": false,
-      "language_bytes": 590805,
-      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
-      "homepage": "https://sanskarin.github.io/",
-      "language": "HTML",
-      "language_color": "#e34c26",
+      "language_bytes": 215329,
+      "url": "https://github.com/sanskarIN/tempotrack",
+      "description": "",
+      "homepage": null,
+      "language": "Kotlin",
+      "language_color": "#A97BFF",
       "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": null,
-      "fork": false,
-      "archived": false,
-      "created": "2026-09-26",
-      "pushed": "2026-12-01",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "PLpgSQL",
-        "Ruby",
-        "TypeScript"
-      ]
-    },
-    {
-      "name": "LineLoom",
-      "full_name": "sanskarIN/LineLoom",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 1344486,
-      "url": "https://github.com/sanskarIN/LineLoom",
-      "description": "LineLoom — Code Smarter. Build Faster. Stay Private.",
-      "homepage": "https://sanskarin.github.io/LineLoom/",
-      "language": "TypeScript",
-      "language_color": "#3178c6",
-      "stars": 3,
       "forks": 0,
       "topics": [],
       "license": "MIT",
       "fork": false,
       "archived": false,
-      "created": "2026-10-17",
-      "pushed": "2026-12-01",
+      "created": "2026-08-19",
+      "pushed": "2026-12-03",
       "language_names": [
-        "HTML",
-        "JavaScript",
-        "Python",
-        "TypeScript"
-      ],
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "percent": 44.5
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "percent": 30.2
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "percent": 21.9
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "percent": 3.4
-        }
+        "Kotlin",
+        "Python"
       ]
     },
     {
@@ -169,7 +118,7 @@
       "full_name": "scarp-lang/scarp",
       "owner": "scarp-lang",
       "external": true,
-      "language_bytes": 5292685,
+      "language_bytes": 5295597,
       "url": "https://github.com/scarp-lang/scarp",
       "description": "A next-generation programming language for software, systems, and intelligent computing.",
       "homepage": "https://scarp-lang.github.io/",
@@ -189,7 +138,7 @@
       "fork": false,
       "archived": false,
       "created": "2026-10-25",
-      "pushed": "2026-12-01",
+      "pushed": "2026-12-02",
       "language_names": [
         "Assembly",
         "C",
@@ -241,7 +190,7 @@
       "fork": false,
       "archived": false,
       "created": "2026-10-19",
-      "pushed": "2026-12-01",
+      "pushed": "2026-12-02",
       "language_names": [
         "Batchfile",
         "C#",
@@ -279,6 +228,66 @@
       ]
     },
     {
+      "name": "sanskarIN.github.io",
+      "full_name": "sanskarIN/sanskarIN.github.io",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 590805,
+      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
+      "homepage": "https://sanskarin.github.io/",
+      "language": "HTML",
+      "language_color": "#e34c26",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": null,
+      "fork": false,
+      "archived": false,
+      "created": "2026-09-26",
+      "pushed": "2026-12-02",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "PLpgSQL",
+        "Ruby",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "awesome-tech-atlas",
+      "full_name": "sanskarIN/awesome-tech-atlas",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 273744,
+      "url": "https://github.com/sanskarIN/awesome-tech-atlas",
+      "description": "A curated collection of technology resources, tools, libraries, guides, tutorials, examples, and references.",
+      "homepage": "https://sanskarin.github.io/awesome-tech-atlas/",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "awesome-list",
+        "computer-science",
+        "developer-resources",
+        "machine-learning",
+        "open-source",
+        "programming"
+      ],
+      "license": "CC0-1.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-11-08",
+      "pushed": "2026-12-02",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ]
+    },
+    {
       "name": "sonumio",
       "full_name": "sanskarIN/sonumio",
       "owner": "sanskarIN",
@@ -303,7 +312,7 @@
       "fork": false,
       "archived": false,
       "created": "2026-11-14",
-      "pushed": "2026-12-01",
+      "pushed": "2026-12-02",
       "language_names": [
         "CSS",
         "HTML",
@@ -332,6 +341,135 @@
           "color": "#8b949e",
           "percent": 0.4,
           "other": true
+        }
+      ]
+    },
+    {
+      "name": "noticebridge-ai",
+      "full_name": "sanskarIN/noticebridge-ai",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 843735,
+      "url": "https://github.com/sanskarIN/noticebridge-ai",
+      "description": "Understand what changed. Know what to do. Verify the evidence.",
+      "homepage": null,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-11-22",
+      "pushed": "2026-12-02",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "EyeZen",
+      "full_name": "sanskarIN/EyeZen",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 246947,
+      "url": "https://github.com/sanskarIN/EyeZen",
+      "description": "Your screen. Your comfort. Your environment.",
+      "homepage": "https://sanskarin.github.io/EyeZen/",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "license": "MPL-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-14",
+      "pushed": "2026-12-01",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "ReproCrate",
+      "full_name": "sanskarIN/ReproCrate",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 255243,
+      "url": "https://github.com/sanskarIN/ReproCrate",
+      "description": "Turn bugs into reproducible reports.",
+      "homepage": null,
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "license": "EPL-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-17",
+      "pushed": "2026-12-01",
+      "language_names": [
+        "HTML",
+        "Python",
+        "Rust",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "LineLoom",
+      "full_name": "sanskarIN/LineLoom",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 1344486,
+      "url": "https://github.com/sanskarIN/LineLoom",
+      "description": "LineLoom — Code Smarter. Build Faster. Stay Private.",
+      "homepage": "https://sanskarin.github.io/LineLoom/",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "stars": 3,
+      "forks": 0,
+      "topics": [],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-17",
+      "pushed": "2026-12-01",
+      "language_names": [
+        "HTML",
+        "JavaScript",
+        "Python",
+        "TypeScript"
+      ],
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percent": 44.5
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "percent": 30.2
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percent": 21.9
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "percent": 3.4
         }
       ]
     },
@@ -538,33 +676,6 @@
       ]
     },
     {
-      "name": "noticebridge-ai",
-      "full_name": "sanskarIN/noticebridge-ai",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 843735,
-      "url": "https://github.com/sanskarIN/noticebridge-ai",
-      "description": "Understand what changed. Know what to do. Verify the evidence.",
-      "homepage": null,
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "license": "Apache-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-11-22",
-      "pushed": "2026-11-30",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Python",
-        "TypeScript"
-      ]
-    },
-    {
       "name": "KathaSvara",
       "full_name": "sanskarIN/KathaSvara",
       "owner": "sanskarIN",
@@ -667,91 +778,6 @@
         "PowerShell",
         "Shell",
         "TypeScript"
-      ]
-    },
-    {
-      "name": "awesome-tech-atlas",
-      "full_name": "sanskarIN/awesome-tech-atlas",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 273744,
-      "url": "https://github.com/sanskarIN/awesome-tech-atlas",
-      "description": "A curated collection of technology resources, tools, libraries, guides, tutorials, examples, and references.",
-      "homepage": "https://sanskarin.github.io/awesome-tech-atlas/",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 1,
-      "forks": 0,
-      "topics": [
-        "awesome-list",
-        "computer-science",
-        "developer-resources",
-        "machine-learning",
-        "open-source",
-        "programming"
-      ],
-      "license": "CC0-1.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-11-08",
-      "pushed": "2026-11-29",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Python"
-      ]
-    },
-    {
-      "name": "EyeZen",
-      "full_name": "sanskarIN/EyeZen",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 246947,
-      "url": "https://github.com/sanskarIN/EyeZen",
-      "description": "Your screen. Your comfort. Your environment.",
-      "homepage": "https://sanskarin.github.io/EyeZen/",
-      "language": "TypeScript",
-      "language_color": "#3178c6",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "license": "MPL-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-10-14",
-      "pushed": "2026-11-26",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Python",
-        "Rust",
-        "TypeScript"
-      ]
-    },
-    {
-      "name": "tempotrack",
-      "full_name": "sanskarIN/tempotrack",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 215329,
-      "url": "https://github.com/sanskarIN/tempotrack",
-      "description": "",
-      "homepage": null,
-      "language": "Kotlin",
-      "language_color": "#A97BFF",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": "MIT",
-      "fork": false,
-      "archived": false,
-      "created": "2026-08-19",
-      "pushed": "2026-11-25",
-      "language_names": [
-        "Kotlin",
-        "Python"
       ]
     },
     {
@@ -1134,32 +1160,6 @@
         "Assembly",
         "Makefile",
         "Shell"
-      ]
-    },
-    {
-      "name": "ReproCrate",
-      "full_name": "sanskarIN/ReproCrate",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 255243,
-      "url": "https://github.com/sanskarIN/ReproCrate",
-      "description": "Turn bugs into reproducible reports.",
-      "homepage": null,
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "license": "EPL-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-10-17",
-      "pushed": "2026-11-12",
-      "language_names": [
-        "HTML",
-        "Python",
-        "Rust",
-        "TypeScript"
       ]
     },
     {
@@ -2214,9 +2214,9 @@
     }
   ],
   "activity": {
-    "total": 39954,
+    "total": 39992,
     "start": "2025-11-30",
-    "end": "2026-12-01",
+    "end": "2026-12-03",
     "first_weekday": 0,
     "weeks": 53,
     "counts": [
@@ -2586,7 +2586,9 @@
       475,
       52,
       89,
-      51
+      52,
+      37,
+      0
     ],
     "levels": [
       0,
@@ -2955,7 +2957,9 @@
       1,
       1,
       1,
-      1
+      1,
+      1,
+      0
     ],
     "months": [
       {
@@ -3007,8 +3011,8 @@
         "label": "Nov"
       }
     ],
-    "active_days": 138,
-    "longest_streak": 76,
+    "active_days": 139,
+    "longest_streak": 77,
     "busiest": {
       "date": "2026-08-19",
       "count": 6403

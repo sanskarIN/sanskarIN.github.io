@@ -876,17 +876,10 @@
   },
   {
     "type": "Project",
-    "title": "sanskarIN.github.io",
-    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+    "title": "tempotrack",
+    "url": "https://github.com/sanskarIN/tempotrack",
     "tags": [],
-    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
-  },
-  {
-    "type": "Project",
-    "title": "LineLoom",
-    "url": "https://github.com/sanskarIN/LineLoom",
-    "tags": [],
-    "text": "LineLoom — Code Smarter. Build Faster. Stay Private. TypeScript"
+    "text": "Kotlin"
   },
   {
     "type": "Project",
@@ -911,6 +904,27 @@
   },
   {
     "type": "Project",
+    "title": "sanskarIN.github.io",
+    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+    "tags": [],
+    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
+  },
+  {
+    "type": "Project",
+    "title": "awesome-tech-atlas",
+    "url": "https://github.com/sanskarIN/awesome-tech-atlas",
+    "tags": [
+      "awesome-list",
+      "computer-science",
+      "developer-resources",
+      "machine-learning",
+      "open-source",
+      "programming"
+    ],
+    "text": "A curated collection of technology resources, tools, libraries, guides, tutorials, examples, and references. Python"
+  },
+  {
+    "type": "Project",
     "title": "sonumio",
     "url": "https://github.com/sanskarIN/sonumio",
     "tags": [
@@ -922,6 +936,34 @@
       "audio-synthesis"
     ],
     "text": "Open-source AI platform for speech, music, and sound generation. Python"
+  },
+  {
+    "type": "Project",
+    "title": "noticebridge-ai",
+    "url": "https://github.com/sanskarIN/noticebridge-ai",
+    "tags": [],
+    "text": "Understand what changed. Know what to do. Verify the evidence. Python"
+  },
+  {
+    "type": "Project",
+    "title": "EyeZen",
+    "url": "https://github.com/sanskarIN/EyeZen",
+    "tags": [],
+    "text": "Your screen. Your comfort. Your environment. TypeScript"
+  },
+  {
+    "type": "Project",
+    "title": "ReproCrate",
+    "url": "https://github.com/sanskarIN/ReproCrate",
+    "tags": [],
+    "text": "Turn bugs into reproducible reports. Rust"
+  },
+  {
+    "type": "Project",
+    "title": "LineLoom",
+    "url": "https://github.com/sanskarIN/LineLoom",
+    "tags": [],
+    "text": "LineLoom — Code Smarter. Build Faster. Stay Private. TypeScript"
   },
   {
     "type": "Project",
@@ -974,13 +1016,6 @@
   },
   {
     "type": "Project",
-    "title": "noticebridge-ai",
-    "url": "https://github.com/sanskarIN/noticebridge-ai",
-    "tags": [],
-    "text": "Understand what changed. Know what to do. Verify the evidence. Python"
-  },
-  {
-    "type": "Project",
     "title": "KathaSvara",
     "url": "https://github.com/sanskarIN/KathaSvara",
     "tags": [],
@@ -1011,34 +1046,6 @@
       "typescript"
     ],
     "text": "StockPilot, a production-quality Inventory Management System project that is much more complete than a classroom demo. Go"
-  },
-  {
-    "type": "Project",
-    "title": "awesome-tech-atlas",
-    "url": "https://github.com/sanskarIN/awesome-tech-atlas",
-    "tags": [
-      "awesome-list",
-      "computer-science",
-      "developer-resources",
-      "machine-learning",
-      "open-source",
-      "programming"
-    ],
-    "text": "A curated collection of technology resources, tools, libraries, guides, tutorials, examples, and references. Python"
-  },
-  {
-    "type": "Project",
-    "title": "EyeZen",
-    "url": "https://github.com/sanskarIN/EyeZen",
-    "tags": [],
-    "text": "Your screen. Your comfort. Your environment. TypeScript"
-  },
-  {
-    "type": "Project",
-    "title": "tempotrack",
-    "url": "https://github.com/sanskarIN/tempotrack",
-    "tags": [],
-    "text": "Kotlin"
   },
   {
     "type": "Project",
@@ -1169,13 +1176,6 @@
     "url": "https://github.com/sanskarIN/Rewind64",
     "tags": [],
     "text": "A cross-platform, high-performance native debugger and execution recorder built entirely in Assembly. Shell"
-  },
-  {
-    "type": "Project",
-    "title": "ReproCrate",
-    "url": "https://github.com/sanskarIN/ReproCrate",
-    "tags": [],
-    "text": "Turn bugs into reproducible reports. Rust"
   },
   {
     "type": "Project",
