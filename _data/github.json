@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:57:27Z",
+  "generated_at": "2026-12-04T05:19:44Z",
   "user": {
     "login": "sanskarIN",
     "url": "https://github.com/sanskarIN"
@@ -7,7 +7,7 @@
   "totals": {
     "repositories": 70,
     "stars": 37,
-    "forks": 7,
+    "forks": 8,
     "languages": 29,
     "language_bytes": 71293778
   },
@@ -89,6 +89,128 @@
     "latebrake"
   ],
   "repositories": [
+    {
+      "name": "sortsmith",
+      "full_name": "sanskarIN/sortsmith",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 196259,
+      "url": "https://github.com/sanskarIN/sortsmith",
+      "description": "SortSmith, a production-quality File Organizer project.",
+      "homepage": null,
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "fileoragin",
+        "fileordering",
+        "fileordertracker",
+        "fileorganiser",
+        "fileorganization",
+        "fileorganizer"
+      ],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-08-21",
+      "pushed": "2026-12-04",
+      "language_names": [
+        "HTML",
+        "JavaScript",
+        "Rust",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "RepoDNA",
+      "full_name": "sanskarIN/RepoDNA",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 4932337,
+      "url": "https://github.com/sanskarIN/RepoDNA",
+      "description": "Understand any GitHub repository before you clone it.",
+      "homepage": "https://sanskarin.github.io/RepoDNA/",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 8,
+      "forks": 2,
+      "topics": [
+        "cli",
+        "code-analysis",
+        "code-archaeology",
+        "code-metrics",
+        "code-quality",
+        "code-visualization"
+      ],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-09-24",
+      "pushed": "2026-12-04",
+      "language_names": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "NSIS",
+        "PowerShell",
+        "Python",
+        "Rust",
+        "Shell",
+        "TypeScript"
+      ],
+      "languages": [
+        {
+          "name": "Rust",
+          "color": "#dea584",
+          "percent": 70.5
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percent": 23.8
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "percent": 4.2
+        },
+        {
+          "name": "Other",
+          "color": "#8b949e",
+          "percent": 1.5,
+          "other": true
+        }
+      ]
+    },
+    {
+      "name": "sanskarIN.github.io",
+      "full_name": "sanskarIN/sanskarIN.github.io",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 590805,
+      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
+      "homepage": "https://sanskarin.github.io/",
+      "language": "HTML",
+      "language_color": "#e34c26",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": null,
+      "fork": false,
+      "archived": false,
+      "created": "2026-09-26",
+      "pushed": "2026-12-03",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "PLpgSQL",
+        "Ruby",
+        "TypeScript"
+      ]
+    },
     {
       "name": "tempotrack",
       "full_name": "sanskarIN/tempotrack",
@@ -225,33 +347,6 @@
           "percent": 4.0,
           "other": true
         }
-      ]
-    },
-    {
-      "name": "sanskarIN.github.io",
-      "full_name": "sanskarIN/sanskarIN.github.io",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 590805,
-      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
-      "homepage": "https://sanskarin.github.io/",
-      "language": "HTML",
-      "language_color": "#e34c26",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": null,
-      "fork": false,
-      "archived": false,
-      "created": "2026-09-26",
-      "pushed": "2026-12-02",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "PLpgSQL",
-        "Ruby",
-        "TypeScript"
       ]
     },
     {
@@ -497,68 +592,6 @@
         "JavaScript",
         "Python",
         "TypeScript"
-      ]
-    },
-    {
-      "name": "RepoDNA",
-      "full_name": "sanskarIN/RepoDNA",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 4932337,
-      "url": "https://github.com/sanskarIN/RepoDNA",
-      "description": "Understand any GitHub repository before you clone it.",
-      "homepage": "https://sanskarin.github.io/RepoDNA/",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 8,
-      "forks": 2,
-      "topics": [
-        "cli",
-        "code-analysis",
-        "code-archaeology",
-        "code-metrics",
-        "code-quality",
-        "code-visualization"
-      ],
-      "license": "Apache-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-09-24",
-      "pushed": "2026-12-01",
-      "language_names": [
-        "CSS",
-        "Dockerfile",
-        "HTML",
-        "JavaScript",
-        "NSIS",
-        "PowerShell",
-        "Python",
-        "Rust",
-        "Shell",
-        "TypeScript"
-      ],
-      "languages": [
-        {
-          "name": "Rust",
-          "color": "#dea584",
-          "percent": 70.5
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "percent": 23.8
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "percent": 4.2
-        },
-        {
-          "name": "Other",
-          "color": "#8b949e",
-          "percent": 1.5,
-          "other": true
-        }
       ]
     },
     {
@@ -990,39 +1023,6 @@
         "CSS",
         "JavaScript",
         "Shell",
-        "TypeScript"
-      ]
-    },
-    {
-      "name": "sortsmith",
-      "full_name": "sanskarIN/sortsmith",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 196259,
-      "url": "https://github.com/sanskarIN/sortsmith",
-      "description": "SortSmith, a production-quality File Organizer project.",
-      "homepage": null,
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "fileoragin",
-        "fileordering",
-        "fileordertracker",
-        "fileorganiser",
-        "fileorganization",
-        "fileorganizer"
-      ],
-      "license": "Apache-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-08-21",
-      "pushed": "2026-11-20",
-      "language_names": [
-        "HTML",
-        "JavaScript",
-        "Rust",
         "TypeScript"
       ]
     },
@@ -1641,7 +1641,7 @@
       "language": "Python",
       "language_color": "#3572A5",
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "topics": [],
       "license": "MIT",
       "fork": false,
@@ -2214,9 +2214,9 @@
     }
   ],
   "activity": {
-    "total": 39992,
+    "total": 39993,
     "start": "2025-11-30",
-    "end": "2026-12-03",
+    "end": "2026-12-04",
     "first_weekday": 0,
     "weeks": 53,
     "counts": [
@@ -2588,7 +2588,8 @@
       89,
       52,
       37,
-      0
+      0,
+      1
     ],
     "levels": [
       0,
@@ -2959,7 +2960,8 @@
       1,
       1,
       1,
-      0
+      0,
+      1
     ],
     "months": [
       {
@@ -3011,7 +3013,7 @@
         "label": "Nov"
       }
     ],
-    "active_days": 139,
+    "active_days": 140,
     "longest_streak": 77,
     "busiest": {
       "date": "2026-08-19",

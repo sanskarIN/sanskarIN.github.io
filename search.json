@@ -876,6 +876,41 @@
   },
   {
     "type": "Project",
+    "title": "sortsmith",
+    "url": "https://github.com/sanskarIN/sortsmith",
+    "tags": [
+      "fileoragin",
+      "fileordering",
+      "fileordertracker",
+      "fileorganiser",
+      "fileorganization",
+      "fileorganizer"
+    ],
+    "text": "SortSmith, a production-quality File Organizer project. Rust"
+  },
+  {
+    "type": "Project",
+    "title": "RepoDNA",
+    "url": "https://github.com/sanskarIN/RepoDNA",
+    "tags": [
+      "cli",
+      "code-analysis",
+      "code-archaeology",
+      "code-metrics",
+      "code-quality",
+      "code-visualization"
+    ],
+    "text": "Understand any GitHub repository before you clone it. Rust"
+  },
+  {
+    "type": "Project",
+    "title": "sanskarIN.github.io",
+    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+    "tags": [],
+    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
+  },
+  {
+    "type": "Project",
     "title": "tempotrack",
     "url": "https://github.com/sanskarIN/tempotrack",
     "tags": [],
@@ -901,13 +936,6 @@
     "url": "https://github.com/sanskarIN/latebrake",
     "tags": [],
     "text": "Latebrake — Race Beyond Limits. C++"
-  },
-  {
-    "type": "Project",
-    "title": "sanskarIN.github.io",
-    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-    "tags": [],
-    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
   },
   {
     "type": "Project",
@@ -971,20 +999,6 @@
     "url": "https://github.com/sanskarIN/shiftverse",
     "tags": [],
     "text": "An open-source 2D puzzle-platformer where players shift between parallel realities, manipulate physics, and solve mysterious puzzles. Built for GitHub Game Off 2026. TypeScript"
-  },
-  {
-    "type": "Project",
-    "title": "RepoDNA",
-    "url": "https://github.com/sanskarIN/RepoDNA",
-    "tags": [
-      "cli",
-      "code-analysis",
-      "code-archaeology",
-      "code-metrics",
-      "code-quality",
-      "code-visualization"
-    ],
-    "text": "Understand any GitHub repository before you clone it. Rust"
   },
   {
     "type": "Project",
@@ -1121,20 +1135,6 @@
       "todolist-application"
     ],
     "text": "**MeTodo** is a highly advanced, ultra-customizable, cross-platform task management application designed for Windows, Linux, and Android. Built with a heavy emphasis on premium UI/UX, MeTodo goes beyond a simple to-do list by offering unprecedented personalization and… TypeScript"
-  },
-  {
-    "type": "Project",
-    "title": "sortsmith",
-    "url": "https://github.com/sanskarIN/sortsmith",
-    "tags": [
-      "fileoragin",
-      "fileordering",
-      "fileordertracker",
-      "fileorganiser",
-      "fileorganization",
-      "fileorganizer"
-    ],
-    "text": "SortSmith, a production-quality File Organizer project. Rust"
   },
   {
     "type": "Project",
