@@ -876,17 +876,24 @@
   },
   {
     "type": "Project",
-    "title": "sanskarIN.github.io",
-    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-    "tags": [],
-    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
+    "title": "sonumio",
+    "url": "https://github.com/sanskarIN/sonumio",
+    "tags": [
+      "ai-audio",
+      "artificial-intelligence",
+      "audio-ai",
+      "audio-generation",
+      "audio-processing",
+      "audio-synthesis"
+    ],
+    "text": "Open-source AI platform for speech, music, and sound generation. Python"
   },
   {
     "type": "Project",
-    "title": "LineLoom",
-    "url": "https://github.com/sanskarIN/LineLoom",
+    "title": "noticebridge-ai",
+    "url": "https://github.com/sanskarIN/noticebridge-ai",
     "tags": [],
-    "text": "LineLoom — Code Smarter. Build Faster. Stay Private. TypeScript"
+    "text": "Understand what changed. Know what to do. Verify the evidence. Python"
   },
   {
     "type": "Project",
@@ -904,34 +911,6 @@
   },
   {
     "type": "Project",
-    "title": "latebrake",
-    "url": "https://github.com/sanskarIN/latebrake",
-    "tags": [],
-    "text": "Latebrake — Race Beyond Limits. C++"
-  },
-  {
-    "type": "Project",
-    "title": "sonumio",
-    "url": "https://github.com/sanskarIN/sonumio",
-    "tags": [
-      "ai-audio",
-      "artificial-intelligence",
-      "audio-ai",
-      "audio-generation",
-      "audio-processing",
-      "audio-synthesis"
-    ],
-    "text": "Open-source AI platform for speech, music, and sound generation. Python"
-  },
-  {
-    "type": "Project",
-    "title": "shiftverse",
-    "url": "https://github.com/sanskarIN/shiftverse",
-    "tags": [],
-    "text": "An open-source 2D puzzle-platformer where players shift between parallel realities, manipulate physics, and solve mysterious puzzles. Built for GitHub Game Off 2026. TypeScript"
-  },
-  {
-    "type": "Project",
     "title": "RepoDNA",
     "url": "https://github.com/sanskarIN/RepoDNA",
     "tags": [
@@ -943,6 +922,13 @@
       "code-visualization"
     ],
     "text": "Understand any GitHub repository before you clone it. Rust"
+  },
+  {
+    "type": "Project",
+    "title": "latebrake",
+    "url": "https://github.com/sanskarIN/latebrake",
+    "tags": [],
+    "text": "Latebrake — Race Beyond Limits. C++"
   },
   {
     "type": "Project",
@@ -960,6 +946,76 @@
   },
   {
     "type": "Project",
+    "title": "sanskarIN.github.io",
+    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+    "tags": [],
+    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
+  },
+  {
+    "type": "Project",
+    "title": "sortsmith",
+    "url": "https://github.com/sanskarIN/sortsmith",
+    "tags": [
+      "fileoragin",
+      "fileordering",
+      "fileordertracker",
+      "fileorganiser",
+      "fileorganization",
+      "fileorganizer"
+    ],
+    "text": "SortSmith, a production-quality File Organizer project. Rust"
+  },
+  {
+    "type": "Project",
+    "title": "tempotrack",
+    "url": "https://github.com/sanskarIN/tempotrack",
+    "tags": [],
+    "text": "Kotlin"
+  },
+  {
+    "type": "Project",
+    "title": "awesome-tech-atlas",
+    "url": "https://github.com/sanskarIN/awesome-tech-atlas",
+    "tags": [
+      "awesome-list",
+      "computer-science",
+      "developer-resources",
+      "machine-learning",
+      "open-source",
+      "programming"
+    ],
+    "text": "A curated collection of technology resources, tools, libraries, guides, tutorials, examples, and references. Python"
+  },
+  {
+    "type": "Project",
+    "title": "EyeZen",
+    "url": "https://github.com/sanskarIN/EyeZen",
+    "tags": [],
+    "text": "Your screen. Your comfort. Your environment. TypeScript"
+  },
+  {
+    "type": "Project",
+    "title": "ReproCrate",
+    "url": "https://github.com/sanskarIN/ReproCrate",
+    "tags": [],
+    "text": "Turn bugs into reproducible reports. Rust"
+  },
+  {
+    "type": "Project",
+    "title": "LineLoom",
+    "url": "https://github.com/sanskarIN/LineLoom",
+    "tags": [],
+    "text": "LineLoom — Code Smarter. Build Faster. Stay Private. TypeScript"
+  },
+  {
+    "type": "Project",
+    "title": "shiftverse",
+    "url": "https://github.com/sanskarIN/shiftverse",
+    "tags": [],
+    "text": "An open-source 2D puzzle-platformer where players shift between parallel realities, manipulate physics, and solve mysterious puzzles. Built for GitHub Game Off 2026. TypeScript"
+  },
+  {
+    "type": "Project",
     "title": "CueVersa",
     "url": "https://github.com/sanskarIN/CueVersa",
     "tags": [],
@@ -971,13 +1027,6 @@
     "url": "https://github.com/sanskarIN/healthmetric",
     "tags": [],
     "text": "Kotlin"
-  },
-  {
-    "type": "Project",
-    "title": "noticebridge-ai",
-    "url": "https://github.com/sanskarIN/noticebridge-ai",
-    "tags": [],
-    "text": "Understand what changed. Know what to do. Verify the evidence. Python"
   },
   {
     "type": "Project",
@@ -1011,34 +1060,6 @@
       "typescript"
     ],
     "text": "StockPilot, a production-quality Inventory Management System project that is much more complete than a classroom demo. Go"
-  },
-  {
-    "type": "Project",
-    "title": "awesome-tech-atlas",
-    "url": "https://github.com/sanskarIN/awesome-tech-atlas",
-    "tags": [
-      "awesome-list",
-      "computer-science",
-      "developer-resources",
-      "machine-learning",
-      "open-source",
-      "programming"
-    ],
-    "text": "A curated collection of technology resources, tools, libraries, guides, tutorials, examples, and references. Python"
-  },
-  {
-    "type": "Project",
-    "title": "EyeZen",
-    "url": "https://github.com/sanskarIN/EyeZen",
-    "tags": [],
-    "text": "Your screen. Your comfort. Your environment. TypeScript"
-  },
-  {
-    "type": "Project",
-    "title": "tempotrack",
-    "url": "https://github.com/sanskarIN/tempotrack",
-    "tags": [],
-    "text": "Kotlin"
   },
   {
     "type": "Project",
@@ -1117,20 +1138,6 @@
   },
   {
     "type": "Project",
-    "title": "sortsmith",
-    "url": "https://github.com/sanskarIN/sortsmith",
-    "tags": [
-      "fileoragin",
-      "fileordering",
-      "fileordertracker",
-      "fileorganiser",
-      "fileorganization",
-      "fileorganizer"
-    ],
-    "text": "SortSmith, a production-quality File Organizer project. Rust"
-  },
-  {
-    "type": "Project",
     "title": "SwiftDrop",
     "url": "https://github.com/sanskarIN/SwiftDrop",
     "tags": [],
@@ -1169,13 +1176,6 @@
     "url": "https://github.com/sanskarIN/Rewind64",
     "tags": [],
     "text": "A cross-platform, high-performance native debugger and execution recorder built entirely in Assembly. Shell"
-  },
-  {
-    "type": "Project",
-    "title": "ReproCrate",
-    "url": "https://github.com/sanskarIN/ReproCrate",
-    "tags": [],
-    "text": "Turn bugs into reproducible reports. Rust"
   },
   {
     "type": "Project",
