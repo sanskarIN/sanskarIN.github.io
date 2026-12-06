@@ -3,9 +3,11 @@
 <article class="rp-article">
   <p class="rp-meta">{{ item.kind | capitalize }} · {{ item.status | escape }}{% if item.date %} · <time datetime="{{ item.date | escape }}">{{ item.date | escape }}</time>{% endif %}</p>
   <ul class="rp-tags" aria-label="Research disciplines">{% for id in item.categories %}{% assign c = site.data.research_portal.categories | where: 'id', id | first %}<li><a href="{{ c.url | relative_url }}">{{ c.title | escape }}</a></li>{% endfor %}</ul>
+  {% if item.updated %}<p class="rp-meta">Last revised <time datetime="{{ item.updated | escape }}">{{ item.updated | escape }}</time></p>{% endif %}
   {% if item.kind == 'publication' %}
   {% include research-portal/citation.html record=item %}
   {% endif %}
+  {% if item.versions.size > 0 %}<section class="rp-section"><h2>Version history</h2><ol>{% for version in item.versions reversed %}<li><strong>{{ version.version | escape }}</strong> · <time datetime="{{ version.date | escape }}">{{ version.date | escape }}</time><p>{{ version.summary | escape }}</p>{% if version.url %}<a href="{{ version.url | escape }}">Version artifact</a>{% endif %}</li>{% endfor %}</ol></section>{% endif %}
   {% if item.statement %}
   <section class="rp-section rp-statement" id="statement"><h2>{{ item.statement_type | escape }}</h2><p>{{ item.statement | escape }}</p>{% if item.proof %}<h3 id="proof">Proof or proof draft</h3><p>{{ item.proof | escape }}</p>{% endif %}</section>
   {% endif %}
@@ -18,6 +20,10 @@
   {% if item.keywords.size > 0 %}<p class="rp-meta">Keywords: {{ item.keywords | join: ', ' | escape }}</p>{% endif %}
   {% if item.sections.size > 2 %}<nav class="rp-outline" aria-label="On this research page"><strong>On this page</strong><ol>{% for part in item.sections %}<li><a href="#section-{{ forloop.index }}">{{ part[0] | escape }}</a></li>{% endfor %}</ol></nav>{% endif %}
   {% for part in item.sections %}<section class="rp-section"><h2 id="section-{{ forloop.index }}">{{ part[0] | escape }}</h2><p>{{ part[1] | escape }}</p></section>{% endfor %}
+  {% assign equations = site.data.research_equations[item.id] %}
+  {% if equations.size > 0 %}<section class="rp-section"><h2>Mathematical notation</h2>{% for equation in equations %}<figure class="rp-math" id="eq-{{ equation.id | escape }}" tabindex="0">{{ equation.markup }}<figcaption>Equation {{ equation.number }}. {{ equation.label | escape }} · <a href="#eq-{{ equation.id | escape }}">Permanent link</a></figcaption></figure>{% endfor %}</section>{% endif %}
+  {% if item.phases.size > 0 %}<section class="rp-section"><h2>Research phases</h2><ol class="rp-phases">{% for phase in item.phases %}<li id="phase-{{ phase.id | escape }}"><h3>{{ phase.title | escape }}</h3><p class="rp-meta">{{ phase.status | escape }}</p><p>{{ phase.description | escape }}</p>{% if phase.evidence_url %}<a href="{{ phase.evidence_url | escape }}">Supporting evidence</a>{% endif %}</li>{% endfor %}</ol></section>{% endif %}
+  {% if item.related.size > 0 %}<section class="rp-section"><h2>Related investigations</h2><ul>{% for id in item.related %}{% assign other = site.data.research_portal.records | where: 'id', id | first %}<li><a href="{{ other.url | relative_url }}">{{ other.title | escape }}</a></li>{% endfor %}</ul></section>{% endif %}
   {% if item.id == 'prime-gap-demo' %}{% include research-portal/experiments.html mode='prime' %}{% elsif item.id == 'binary-entropy-demo' %}{% include research-portal/experiments.html mode='entropy' %}{% elsif item.id == 'primorial-wheel-demo' %}{% include research-portal/experiments.html mode='wheel' %}{% elsif item.id == 'logistic-map-demo' %}{% include research-portal/experiments.html mode='logistic' %}{% endif %}
   {% if item.projects.size > 0 %}<section class="rp-section"><h2>Associated projects</h2><ul>{% for id in item.projects %}{% assign project = site.data.research_portal.records | where: 'id', id | first %}<li><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></li>{% endfor %}</ul></section>{% endif %}
   {% if item.kind == 'project' %}<section class="rp-section"><h2>Related research records</h2><ul>{% for related in site.data.research_portal.records %}{% if related.visibility == 'public' and related.projects contains item.id %}<li><a href="{{ related.url | relative_url }}">{{ related.title | escape }}</a> — {{ related.status | escape }}</li>{% endif %}{% endfor %}</ul></section>{% endif %}

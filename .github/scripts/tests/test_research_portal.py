@@ -53,6 +53,21 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate(self.data)
 
+    def test_completed_phase_requires_evidence(self):
+        self.data["records"][0]["phases"][0]["status"] = "Completed"
+        with self.assertRaises(ValueError):
+            validate(self.data)
+
+    def test_unknown_related_record(self):
+        self.data["records"][0]["related"] = ["missing"]
+        with self.assertRaises(ValueError):
+            validate(self.data)
+
+    def test_unsafe_phase_url(self):
+        self.data["records"][0]["phases"][0]["evidence_url"] = "javascript:alert(1)"
+        with self.assertRaises(ValueError):
+            validate(self.data)
+
     def test_refuses_to_overwrite_authored_page(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

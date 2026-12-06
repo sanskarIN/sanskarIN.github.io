@@ -4,12 +4,13 @@ on:
     paths:
       - 'research/**'
       - '_data/research_portal.json'
+      - '_data/research_equations.json'
       - '_layouts/research-portal.html'
       - '_includes/research-portal/**'
       - '_includes/head.html'
       - 'assets/research/**'
       - '.github/scripts/*research*.py'
-      - '.github/scripts/tests/test_research_portal.py'
+      - '.github/scripts/tests/test_research*.py'
       - '.github/scripts/tests/research-portal.test.cjs'
       - '.github/workflows/research-portal.yml'
   push:
@@ -17,11 +18,12 @@ on:
     paths:
       - 'research/**'
       - '_data/research_portal.json'
+      - '_data/research_equations.json'
       - '_includes/research-portal/**'
       - '_layouts/research-portal.html'
       - 'assets/research/**'
       - '.github/scripts/*research*.py'
-      - '.github/scripts/tests/test_research_portal.py'
+      - '.github/scripts/tests/test_research*.py'
       - '.github/scripts/tests/research-portal.test.cjs'
       - '.github/workflows/research-portal.yml'
       - 'search.json'
@@ -38,9 +40,10 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install --disable-pip-version-check PyYAML==6.0.3
       - run: python .github/scripts/generate_site_content.py --check
+      - run: python .github/scripts/research_math.py --check
       - run: python .github/scripts/check_research_portal.py
       - run: python .github/scripts/generate_research_routes.py --check
-      - run: python -m unittest discover -s .github/scripts/tests -p 'test_research_portal.py' -v
+      - run: python -m unittest discover -s .github/scripts/tests -p 'test_research*.py' -v
       - run: node --test .github/scripts/tests/research-portal.test.cjs
       - uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7
         with:

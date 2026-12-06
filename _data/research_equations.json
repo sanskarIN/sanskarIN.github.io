@@ -1,0 +1,30 @@
+{
+  "primedynamics": [
+    {
+      "id": "primorial",
+      "number": 1,
+      "label": "Primorial of the first k primes",
+      "markup": "<math display=\"block\" aria-label=\"Primorial of the first k primes\"><mrow><mi>M</mi><mo>=</mo><munderover><mo>∏</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>k</mi></munderover><msub><mi>p</mi><mi>i</mi></msub></mrow></math>"
+    },
+    {
+      "id": "cyclic-gap-sum",
+      "number": 2,
+      "label": "Sum of cyclic gaps across one modulus",
+      "markup": "<math display=\"block\" aria-label=\"Sum of cyclic gaps across one modulus\"><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>φ</mi><mo>(</mo><mi>M</mi><mo>)</mo></mrow></munderover><msub><mi>g</mi><mi>i</mi></msub><mo>=</mo><mi>M</mi></mrow></math>"
+    }
+  ],
+  "complexitydynamics": [
+    {
+      "id": "binary-entropy",
+      "number": 1,
+      "label": "Binary entropy in bits; endpoints use continuity",
+      "markup": "<math display=\"block\" aria-label=\"Binary entropy in bits; endpoints use continuity\"><mrow><mi>H</mi><mo>(</mo><mi>p</mi><mo>)</mo><mo>=</mo><mo>−</mo><mi>p</mi><msub><mi>log</mi><mn>2</mn></msub><mi>p</mi><mo>−</mo><mo>(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo>)</mo><msub><mi>log</mi><mn>2</mn></msub><mo>(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo>)</mo></mrow></math>"
+    },
+    {
+      "id": "logistic-map",
+      "number": 2,
+      "label": "Logistic recurrence",
+      "markup": "<math display=\"block\" aria-label=\"Logistic recurrence\"><mrow><msub><mi>x</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mi>r</mi><msub><mi>x</mi><mi>n</mi></msub><mo>(</mo><mn>1</mn><mo>−</mo><msub><mi>x</mi><mi>n</mi></msub><mo>)</mo></mrow></math>"
+    }
+  ]
+}
