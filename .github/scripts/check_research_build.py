@@ -67,6 +67,8 @@ def audit(build, catalog):
                 demand(unquote(target.fragment) in pages[target.path].ids, f"Broken research anchor: {href}")
     for route in ("/research/lab/prime-gap-demo/", "/research/lab/binary-entropy-demo/", "/research/lab/primorial-wheel-demo/", "/research/lab/logistic-map-demo/"):
         demand(pages[route].math >= 1, f"Missing rendered MathML: {route}")
+    references = {entry["id"] for entry in catalog["references"]}
+    demand(all("ref-" + ident in pages["/research/references/"].ids for ident in references), "Missing bibliography anchors")
     for route in ("/", "/about/", "/blog/", "/articles/", "/contact/", "/assets/research/portal.js", "/assets/research/portal.css"):
         demand(output_path(build, route).is_file(), f"Existing route or asset missing: {route}")
     sitemap = ET.parse(build / "sitemap.xml").getroot()
