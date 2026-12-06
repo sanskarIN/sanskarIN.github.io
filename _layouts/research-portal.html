@@ -2,6 +2,7 @@
 layout: page
 ---
 {% include research-portal/navigation.html %}
+{% if page.research_view == 'category' or page.research_key == 'publications' or page.research_key == 'notes' %}<p class="rp-meta"><a href="{{ page.url | append: 'feed.xml' | relative_url }}">Subscribe to this section (Atom)</a></p>{% endif %}
 {% assign portal = site.data.research_portal %}
 {% if page.research_view == 'category' %}
   {% assign category = portal.categories | where: 'id', page.research_key | first %}

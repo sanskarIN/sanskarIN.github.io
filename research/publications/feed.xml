@@ -1,0 +1,10 @@
+---
+layout: none
+permalink: /research/publications/feed.xml
+sitemap: false
+feed_title: "Research publications"
+feed_mode: kind
+feed_key: "publication"
+feed_home: /research/publications/
+---
+{% include research-portal/feed.xml %}

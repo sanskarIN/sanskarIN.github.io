@@ -1,0 +1,10 @@
+---
+layout: none
+permalink: /research/scientific-computing/feed.xml
+sitemap: false
+feed_title: "Scientific Computing"
+feed_mode: category
+feed_key: "scientific-computing"
+feed_home: /research/scientific-computing/
+---
+{% include research-portal/feed.xml %}

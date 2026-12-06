@@ -1,0 +1,10 @@
+---
+layout: none
+permalink: /research/projects/primedynamics/feed.xml
+sitemap: false
+feed_title: "PrimeDynamics"
+feed_mode: project
+feed_key: "primedynamics"
+feed_home: /research/projects/primedynamics/
+---
+{% include research-portal/feed.xml %}

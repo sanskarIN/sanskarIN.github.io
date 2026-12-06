@@ -1,0 +1,10 @@
+---
+layout: none
+permalink: /research/complexity-science/feed.xml
+sitemap: false
+feed_title: "Information and Complexity Science"
+feed_mode: category
+feed_key: "complexity-science"
+feed_home: /research/complexity-science/
+---
+{% include research-portal/feed.xml %}

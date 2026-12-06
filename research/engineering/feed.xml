@@ -1,0 +1,10 @@
+---
+layout: none
+permalink: /research/engineering/feed.xml
+sitemap: false
+feed_title: "Technology and Engineering"
+feed_mode: category
+feed_key: "engineering"
+feed_home: /research/engineering/
+---
+{% include research-portal/feed.xml %}

@@ -1,0 +1,10 @@
+---
+layout: none
+permalink: /research/artificial-intelligence/feed.xml
+sitemap: false
+feed_title: "Artificial Intelligence"
+feed_mode: category
+feed_key: "artificial-intelligence"
+feed_home: /research/artificial-intelligence/
+---
+{% include research-portal/feed.xml %}

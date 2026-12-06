@@ -8,6 +8,7 @@ on:
       - '_layouts/research-portal.html'
       - '_includes/research-portal/**'
       - '_includes/head.html'
+      - '_posts/**'
       - 'assets/research/**'
       - '.github/scripts/*research*.py'
       - '.github/scripts/tests/test_research*.py'

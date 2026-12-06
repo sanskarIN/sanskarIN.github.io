@@ -2,27 +2,9 @@
 layout: none
 permalink: /research/feed.xml
 sitemap: false
+feed_title: "Research"
+feed_mode: all
+feed_key: ""
+feed_home: /research/
 ---
-{%- assign research_posts = site.tags.research -%}
-{%- assign feed_updated = site.time -%}
-{%- assign feed_seconds = 0 -%}
-{%- for post in research_posts -%}
-  {%- assign changed = post.last_modified_at | default: post.date -%}
-  {%- assign seconds = changed | date: '%s' | plus: 0 -%}
-  {%- if seconds > feed_seconds -%}{%- assign feed_updated = changed -%}{%- assign feed_seconds = seconds -%}{%- endif -%}
-{%- endfor -%}
-<?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ site.lang }}">
-<title>Research · {{ site.title | xml_escape }}</title>
-<id>{{ '/research/' | absolute_url }}</id>
-<link rel="self" href="{{ '/research/feed.xml' | absolute_url }}"/>
-<link rel="alternate" href="{{ '/research/' | absolute_url }}"/>
-<updated>{{ feed_updated | date_to_xmlschema }}</updated>
-<author><name>{{ site.author.name | xml_escape }}</name></author>
-{% for post in research_posts limit: 30 %}
-<entry><title>{{ post.title | xml_escape }}</title><id>{{ post.url | absolute_url }}</id><link href="{{ post.url | absolute_url }}"/>
-<published>{{ post.date | date_to_xmlschema }}</published><updated>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</updated>
-<author><name>{{ post.author | default: site.author.name | xml_escape }}</name></author>
-<summary>{{ post.description | default: post.excerpt | strip_html | xml_escape }}</summary></entry>
-{% endfor %}
-</feed>
+{% include research-portal/feed.xml %}

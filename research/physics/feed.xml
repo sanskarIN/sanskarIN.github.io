@@ -1,0 +1,10 @@
+---
+layout: none
+permalink: /research/physics/feed.xml
+sitemap: false
+feed_title: "Physics"
+feed_mode: category
+feed_key: "physics"
+feed_home: /research/physics/
+---
+{% include research-portal/feed.xml %}
