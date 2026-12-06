@@ -139,6 +139,12 @@
   },
   {
     "type": "Page",
+    "title": "Logistic map trajectory explorer",
+    "url": "/research/lab/logistic-map-demo/",
+    "text": "Explore a bounded deterministic nonlinear recurrence and the effect of parameter and initial condition on finite trajectories."
+  },
+  {
+    "type": "Page",
     "title": "Mathematical Results",
     "url": "/research/mathematics/results/",
     "text": "Evidence-labelled statements, definitions, conjectures and proofs."
@@ -172,6 +178,12 @@
     "title": "PrimeDynamics",
     "url": "/research/projects/primedynamics/",
     "text": "Prime gaps, distribution, modular structures and additive relationships among prime numbers."
+  },
+  {
+    "type": "Page",
+    "title": "Primorial wheel explorer",
+    "url": "/research/lab/primorial-wheel-demo/",
+    "text": "Enumerate reduced residues of a small primorial and compute its cyclic gap distribution, including the wrap-around gap."
   },
   {
     "type": "Page",

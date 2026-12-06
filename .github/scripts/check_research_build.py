@@ -65,7 +65,7 @@ def audit(build, catalog):
             demand(path.is_file(), f"Broken research link: {route} -> {href}")
             if target.fragment and target.path in pages:
                 demand(unquote(target.fragment) in pages[target.path].ids, f"Broken research anchor: {href}")
-    for route in ("/research/lab/prime-gap-demo/", "/research/lab/binary-entropy-demo/"):
+    for route in ("/research/lab/prime-gap-demo/", "/research/lab/binary-entropy-demo/", "/research/lab/primorial-wheel-demo/", "/research/lab/logistic-map-demo/"):
         demand(pages[route].math >= 1, f"Missing rendered MathML: {route}")
     for route in ("/", "/about/", "/blog/", "/articles/", "/contact/", "/assets/research/portal.js", "/assets/research/portal.css"):
         demand(output_path(build, route).is_file(), f"Existing route or asset missing: {route}")

@@ -19,8 +19,8 @@ class CatalogTests(unittest.TestCase):
     def test_generate_in_empty_directory(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            self.assertEqual(generate(self.data, root), 27)
-            self.assertEqual(generate(self.data, root, check=True), 27)
+            self.assertEqual(generate(self.data, root), len(planned_routes(self.data)))
+            self.assertEqual(generate(self.data, root, check=True), len(planned_routes(self.data)))
 
     def test_duplicate_slug(self):
         self.data["records"].append(copy.deepcopy(self.data["records"][0]))
