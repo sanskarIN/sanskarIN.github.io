@@ -72,6 +72,15 @@ def validate(data, root=ROOT):
             require(valid_url(item["artifact_url"]), f"{ident}: unsafe artifact URL")
         if item["status"] in STRONG or item["status"] in {"Published", "Completed", "Reproduced"}:
             require(item.get("evidence") and item.get("artifact_url"), f"{ident}: evidence and artifact required")
+        if kind == "publication":
+            require(item.get("authors") and all(isinstance(a, str) and a.strip() for a in item["authors"]), f"{ident}: missing publication authors")
+            require(item.get("date") and item.get("publication_type"), f"{ident}: missing publication date or type")
+            if "doi" in item:
+                require(re.fullmatch(r"10\.\d{4,9}/\S+", item["doi"]), f"{ident}: invalid DOI format")
+        if kind == "dataset":
+            require(all(item.get(k) for k in ("version", "license", "format", "methodology", "limitations")), f"{ident}: missing dataset provenance")
+        if kind == "result":
+            require(item.get("statement") and item.get("statement_type") in {"Definition", "Axiom", "Lemma", "Proposition", "Theorem", "Corollary", "Conjecture", "Counterexample", "Remark", "Open problem"}, f"{ident}: missing mathematical statement")
         if item["status"] == "Formally Verified":
             require(all(item.get(k) for k in ("toolchain", "verification_command", "assumptions")), f"{ident}: missing verification provenance")
     return len(all_items)

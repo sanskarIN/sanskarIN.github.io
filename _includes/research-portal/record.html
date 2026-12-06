@@ -3,6 +3,18 @@
 <article class="rp-article">
   <p class="rp-meta">{{ item.kind | capitalize }} · {{ item.status | escape }}{% if item.date %} · <time datetime="{{ item.date | escape }}">{{ item.date | escape }}</time>{% endif %}</p>
   <ul class="rp-tags" aria-label="Research disciplines">{% for id in item.categories %}{% assign c = site.data.research_portal.categories | where: 'id', id | first %}<li><a href="{{ c.url | relative_url }}">{{ c.title | escape }}</a></li>{% endfor %}</ul>
+  {% if item.kind == 'publication' %}
+  {% include research-portal/citation.html record=item %}
+  {% endif %}
+  {% if item.statement %}
+  <section class="rp-section rp-statement" id="statement"><h2>{{ item.statement_type | escape }}</h2><p>{{ item.statement | escape }}</p>{% if item.proof %}<h3 id="proof">Proof or proof draft</h3><p>{{ item.proof | escape }}</p>{% endif %}</section>
+  {% endif %}
+  {% if item.kind == 'dataset' or item.kind == 'software' or item.kind == 'verification' %}
+  <section class="rp-section"><h2>Reproducibility metadata</h2>
+  <dl class="rp-metadata">
+  {% assign fields = 'version,license,format,methodology,limitations,toolchain,verification_command,assumptions,checksum' | split: ',' %}
+  {% for field in fields %}{% if item[field] %}<dt>{{ field | replace: '_', ' ' | capitalize }}</dt><dd>{{ item[field] | escape }}</dd>{% endif %}{% endfor %}
+  </dl></section>{% endif %}
   {% for part in item.sections %}<section class="rp-section"><h2 id="section-{{ forloop.index }}">{{ part[0] | escape }}</h2><p>{{ part[1] | escape }}</p></section>{% endfor %}
   {% if item.id == 'prime-gap-demo' %}{% include research-portal/experiments.html mode='prime' %}{% elsif item.id == 'binary-entropy-demo' %}{% include research-portal/experiments.html mode='entropy' %}{% endif %}
   {% if item.projects.size > 0 %}<section class="rp-section"><h2>Associated projects</h2><ul>{% for id in item.projects %}{% assign project = site.data.research_portal.records | where: 'id', id | first %}<li><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></li>{% endfor %}</ul></section>{% endif %}

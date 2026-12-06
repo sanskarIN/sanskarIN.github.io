@@ -1,0 +1,12 @@
+{% assign item = include.record %}
+<section class="rp-section" data-rp-citation data-title="{{ item.title | escape }}" data-authors="{{ item.authors | join: '|' | escape }}" data-date="{{ item.date | escape }}" data-url="{{ item.url | absolute_url | escape }}" data-doi="{{ item.doi | default: '' | escape }}">
+<h2>Citation</h2>
+<p>{{ item.authors | join: '; ' | escape }} ({{ item.date | escape }}). <cite>{{ item.title | escape }}</cite>. <a href="{{ item.url | relative_url }}">Public record</a>{% if item.doi %} · DOI: {{ item.doi | escape }}{% endif %}.</p>
+<div data-rp-citation-controls hidden>
+<label>Reference format<select data-rp-citation-format><option value="text">Plain text</option><option value="apa">APA-style</option><option value="ieee">IEEE-style</option><option value="bibtex">BibTeX</option></select></label>
+<label>Formatted reference<textarea data-rp-citation-output rows="5" readonly></textarea></label>
+<button class="button button--secondary" type="button" data-rp-citation-copy>Copy citation</button>
+<p role="status" data-rp-citation-status></p>
+</div>
+<p class="rp-meta">Generated from supplied metadata. Check author name order and venue information against the required citation standard.</p>
+</section>

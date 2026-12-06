@@ -10,3 +10,7 @@ test("invalid probability",()=>{for(const n of [-1,2,NaN,Infinity])assert.throws
 const record={title:"Prime gaps",text:"finite wheel",category:"mathematics scientific-computing",status:"Active",kind:"project",date:"2026-12-06"};
 test("all tokens required, title boost",()=>{assert.equal(rankRecord(record," PRIME wheel "),5);assert.equal(rankRecord(record,"missing"),-1);});
 test("combined filters and undated records",()=>{const f={category:"mathematics",status:"Active",kind:"project",year:"2026",q:"prime"};assert.ok(matchesRecord(record,f));assert.ok(!matchesRecord({...record,date:""},f));assert.ok(!matchesRecord(record,{...f,category:"physics"}));});
+
+const {citation}=require("../../../assets/research/portal.js");
+test("citation formats use only supplied metadata",()=>{const item={authors:"Example Author",title:"Example title",date:"2026-01-01",url:"https://example.org/example",doi:""};assert.match(citation(item,"bibtex"),/year = \{2026\}/);assert.match(citation(item,"apa"),/\(2026\)/);assert.match(citation(item,"ieee"),/\[Online\]/);assert.match(citation(item,"text"),/2026-01-01/);assert.doesNotMatch(citation(item,"bibtex"),/doi =/);});
+test("supplied DOI is used when present",()=>{const item={authors:"Example Author",title:"Example title",date:"2026-01-01",url:"https://example.org/example",doi:"10.1234/example"};assert.match(citation(item,"apa"),/https:\/\/doi.org\/10.1234\/example/);});
