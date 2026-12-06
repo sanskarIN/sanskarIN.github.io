@@ -346,7 +346,9 @@
       ],
       "visibility": "public",
       "projects": [],
-      "references": [],
+      "references": [
+        "lean4-source"
+      ],
       "url": "/research/projects/primedynamics/",
       "phases": [
         {
@@ -566,7 +568,11 @@
       ],
       "visibility": "public",
       "projects": [],
-      "references": [],
+      "references": [
+        "shannon-1948-i",
+        "shannon-1948-ii",
+        "may-1976"
+      ],
       "url": "/research/projects/complexitydynamics/",
       "phases": [
         {
@@ -864,7 +870,10 @@
         ]
       ],
       "visibility": "public",
-      "references": [],
+      "references": [
+        "shannon-1948-i",
+        "may-1976"
+      ],
       "url": "/research/open-problems/predictability-measures/"
     },
     {
@@ -928,7 +937,10 @@
         ]
       ],
       "visibility": "public",
-      "references": [],
+      "references": [
+        "shannon-1948-i",
+        "shannon-1948-ii"
+      ],
       "url": "/research/lab/binary-entropy-demo/"
     },
     {
@@ -1005,9 +1017,32 @@
       "kind": "experiment",
       "status": "Illustrative",
       "visibility": "public",
-      "references": [],
+      "references": [
+        "may-1976"
+      ],
       "url": "/research/lab/logistic-map-demo/"
     }
   ],
-  "references": []
+  "references": [
+    {
+      "id": "shannon-1948-i",
+      "citation": "Shannon, C. E. (1948). A mathematical theory of communication. Bell System Technical Journal, 27(3), 379–423.",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+    },
+    {
+      "id": "shannon-1948-ii",
+      "citation": "Shannon, C. E. (1948). A mathematical theory of communication (continued). Bell System Technical Journal, 27(4), 623–656.",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb00917.x"
+    },
+    {
+      "id": "may-1976",
+      "citation": "May, R. M. (1976). Simple mathematical models with very complicated dynamics. Nature, 261, 459–467.",
+      "url": "https://doi.org/10.1038/261459a0"
+    },
+    {
+      "id": "lean4-source",
+      "citation": "Lean 4 programming language and theorem prover. Official source repository.",
+      "url": "https://github.com/leanprover/lean4"
+    }
+  ]
 }
