@@ -1,0 +1,35 @@
+name: Research portal
+on:
+  pull_request:
+    paths:
+      - 'research/**'
+      - '_data/research_portal.json'
+      - '_layouts/research-portal.html'
+      - '_includes/research-portal/**'
+      - '_includes/head.html'
+      - 'assets/research/**'
+      - '.github/scripts/check_research_portal.py'
+      - '.github/scripts/tests/research-portal.test.cjs'
+      - '.github/workflows/research-portal.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'research/**'
+      - '_data/research_portal.json'
+      - '_includes/research-portal/**'
+      - '_layouts/research-portal.html'
+      - 'assets/research/**'
+      - '.github/scripts/check_research_portal.py'
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - run: python .github/scripts/check_research_portal.py
+      - run: node --test .github/scripts/tests/research-portal.test.cjs

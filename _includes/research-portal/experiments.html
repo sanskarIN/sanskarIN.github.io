@@ -1,0 +1,17 @@
+<section class="rp-section rp-experiment" data-rp-experiment="{{ include.mode }}">
+<h2>Interactive demonstration</h2>
+{% if include.mode == 'prime' %}
+<figure class="rp-math"><math display="block" aria-label="Gap g sub i equals p sub i plus one minus p sub i"><mrow><msub><mi>g</mi><mi>i</mi></msub><mo>=</mo><msub><mi>p</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>p</mi><mi>i</mi></msub></mrow></math><figcaption>Equation 1. Successive ordinary prime gaps.</figcaption></figure>
+{% else %}
+<figure class="rp-math"><math display="block" aria-label="H of p equals negative p log base two p minus one minus p times log base two one minus p"><mrow><mi>H</mi><mo>(</mo><mi>p</mi><mo>)</mo><mo>=</mo><mo>−</mo><mi>p</mi><msub><mi>log</mi><mn>2</mn></msub><mi>p</mi><mo>−</mo><mo>(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo>)</mo><msub><mi>log</mi><mn>2</mn></msub><mo>(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo>)</mo></mrow></math><figcaption>Equation 1. Binary entropy in bits; zero-log-zero terms are defined by continuity.</figcaption></figure>
+{% endif %}
+<form data-rp-run hidden>
+{% if include.mode == 'prime' %}<label>Inclusive upper bound (2–100,000)<input name="value" type="number" min="2" max="100000" step="1" value="1000" required></label>
+{% else %}<label>Probability (0–1)<input name="value" type="number" min="0" max="1" step="any" value="0.5" required></label>{% endif %}
+<button class="button button--primary" type="submit">Compute</button>
+</form>
+<noscript><p>Enable JavaScript to run this local demonstration. The mathematical definition and method remain available above.</p></noscript>
+<p data-rp-output role="status"></p>
+<figure data-rp-chart hidden><figcaption data-rp-chart-label></figcaption><svg data-rp-svg viewBox="0 0 640 220" aria-hidden="true"></svg></figure>
+<div class="rp-table-wrap" data-rp-table hidden><table><caption>Computed values (same data as visualization)</caption><thead><tr><th scope="col" data-rp-column>Value</th><th scope="col" data-rp-unit>Count</th></tr></thead><tbody></tbody></table></div>
+</section>

@@ -25,9 +25,21 @@
   },
   {
     "type": "Page",
+    "title": "Artificial Intelligence",
+    "url": "/research/artificial-intelligence/",
+    "text": "Research interests in artificial intelligence. Explore topics and associated public research records."
+  },
+  {
+    "type": "Page",
     "title": "Assets & Resources",
     "url": "/resources/",
     "text": "Browse and download PDF, PowerPoint, Markdown, HTML, Word and BibTeX resources from the blog."
+  },
+  {
+    "type": "Page",
+    "title": "Binary Shannon entropy explorer",
+    "url": "/research/lab/binary-entropy-demo/",
+    "text": "Evaluate the entropy of a Bernoulli distribution as its probability changes."
   },
   {
     "type": "Page",
@@ -46,6 +58,24 @@
     "title": "Color Contrast Checker",
     "url": "/lab/contrast/",
     "text": "Free, private WCAG 2.2 contrast checker: compare hex colors, preview text, and check AA and AAA contrast levels."
+  },
+  {
+    "type": "Page",
+    "title": "Comparing information and predictability measures",
+    "url": "/research/open-problems/predictability-measures/",
+    "text": "When do information measures distinguish predictable and unpredictable finite dynamical models?"
+  },
+  {
+    "type": "Page",
+    "title": "ComplexityDynamics",
+    "url": "/research/projects/complexitydynamics/",
+    "text": "Investigating relationships among complexity, information, computation, structure and predictability."
+  },
+  {
+    "type": "Page",
+    "title": "Computer Science",
+    "url": "/research/computer-science/",
+    "text": "Research interests in computer science. Explore topics and associated public research records."
   },
   {
     "type": "Page",
@@ -79,9 +109,21 @@
   },
   {
     "type": "Page",
+    "title": "Formal Verification",
+    "url": "/research/formal-verification/",
+    "text": "Machine-checkable proof artifacts and verification provenance."
+  },
+  {
+    "type": "Page",
     "title": "Home",
     "url": "/",
     "text": "Sanskar (sanskarIN) builds software, developer tools, and digital products in the open, with interests in open source, Android, web, games, and AI/ML."
+  },
+  {
+    "type": "Page",
+    "title": "Information and Complexity Science",
+    "url": "/research/complexity-science/",
+    "text": "Research interests in information and complexity science. Explore topics and associated public research records."
   },
   {
     "type": "Page",
@@ -97,6 +139,42 @@
   },
   {
     "type": "Page",
+    "title": "Mathematical Results",
+    "url": "/research/mathematics/results/",
+    "text": "Evidence-labelled statements, definitions, conjectures and proofs."
+  },
+  {
+    "type": "Page",
+    "title": "Mathematics",
+    "url": "/research/mathematics/",
+    "text": "Research interests in mathematics. Explore topics and associated public research records."
+  },
+  {
+    "type": "Page",
+    "title": "Open Research Questions",
+    "url": "/research/open-problems/",
+    "text": "Project-defined questions, not claims of solving recognized open problems."
+  },
+  {
+    "type": "Page",
+    "title": "Physics",
+    "url": "/research/physics/",
+    "text": "Research interests in physics. Explore topics and associated public research records."
+  },
+  {
+    "type": "Page",
+    "title": "Prime-gap explorer",
+    "url": "/research/lab/prime-gap-demo/",
+    "text": "Compute consecutive primes and their gap-frequency distribution up to a bounded integer."
+  },
+  {
+    "type": "Page",
+    "title": "PrimeDynamics",
+    "url": "/research/projects/primedynamics/",
+    "text": "Prime gaps, distribution, modular structures and additive relationships among prime numbers."
+  },
+  {
+    "type": "Page",
     "title": "Privacy Policy",
     "url": "/privacy/",
     "text": "Privacy policy for sanskarIN.github.io: no analytics, no tracking, and no cookies set by the site, plus what happens when you send an email."
@@ -109,6 +187,18 @@
   },
   {
     "type": "Page",
+    "title": "Publications",
+    "url": "/research/publications/",
+    "text": "Public research writing and publication metadata. Website publication does not establish peer review."
+  },
+  {
+    "type": "Page",
+    "title": "Reconstruction from cyclic prime-gap sequences",
+    "url": "/research/open-problems/wheel-reconstruction/",
+    "text": "Which finite windows of cyclic reduced-residue gap sequences distinguish starting positions?"
+  },
+  {
+    "type": "Page",
     "title": "Regex Tester",
     "url": "/lab/regex/",
     "text": "Browser-based regular expression tester with flags, capture groups, match positions, and a runtime limit. No data upload required."
@@ -117,7 +207,67 @@
     "type": "Page",
     "title": "Research",
     "url": "/research/",
-    "text": "Explore published research notes, experiments, technical investigations, reports and supporting documents."
+    "text": "Explore research projects, mathematics, computer science, complexity, AI, reproducible experiments, publications and research notes."
+  },
+  {
+    "type": "Page",
+    "title": "Research Archive",
+    "url": "/research/archive/",
+    "text": "Browse the complete public catalog and existing research posts."
+  },
+  {
+    "type": "Page",
+    "title": "Research Collaboration",
+    "url": "/research/collaboration/",
+    "text": "Research interests and privacy-conscious ways to discuss potential collaboration."
+  },
+  {
+    "type": "Page",
+    "title": "Research Datasets",
+    "url": "/research/datasets/",
+    "text": "Versioned public datasets, licenses, checksums and reproduction instructions."
+  },
+  {
+    "type": "Page",
+    "title": "Research Laboratory",
+    "url": "/research/lab/",
+    "text": "Bounded, reproducible browser demonstrations of established mathematical concepts."
+  },
+  {
+    "type": "Page",
+    "title": "Research Notes",
+    "url": "/research/notes/",
+    "text": "Public scientific notebook entries, observations and methodological notes."
+  },
+  {
+    "type": "Page",
+    "title": "Research Projects",
+    "url": "/research/projects/",
+    "text": "Research programs, methods, roadmaps and open questions."
+  },
+  {
+    "type": "Page",
+    "title": "Research References",
+    "url": "/research/references/",
+    "text": "Sources and citation identifiers for public research records."
+  },
+  {
+    "type": "Page",
+    "title": "Research Search",
+    "url": "/research/search/",
+    "text": "Search public catalog records and research posts by text, discipline, type, status and year."
+  },
+  {
+    "type": "Page",
+    "title": "Research Software",
+    "url": "/research/software/",
+    "text": "Research-specific computational tools and their reproducibility information."
+  },
+  {
+    "type": "Page",
+    "title": "Research Timeline",
+    "url": "/research/timeline/",
+    "text": "Dated public research records, ordered chronologically."
   },
   {
     "type": "Page",
@@ -133,9 +283,21 @@
   },
   {
     "type": "Page",
+    "title": "Scientific Computing",
+    "url": "/research/scientific-computing/",
+    "text": "Research interests in scientific computing. Explore topics and associated public research records."
+  },
+  {
+    "type": "Page",
     "title": "Support",
     "url": "/support/",
     "text": "Find technical support, report bugs, contribute to open-source projects, and discover ways to support Sanskar's work."
+  },
+  {
+    "type": "Page",
+    "title": "Technology and Engineering",
+    "url": "/research/engineering/",
+    "text": "Research interests in technology and engineering. Explore topics and associated public research records."
   },
   {
     "type": "Page",

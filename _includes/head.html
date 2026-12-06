@@ -71,4 +71,9 @@
 <link rel="apple-touch-icon" href="{{ '/assets/images/brand/apple-touch-icon.png' | relative_url }}">
 <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
 <link rel="alternate" type="application/atom+xml" href="{{ '/blog/feed.xml' | relative_url }}" title="{{ 'Blog · ' | append: site.title | escape }}">
+{% if page.url contains '/research/' %}
+<link rel="stylesheet" href="{{ '/assets/research/portal.css' | relative_url }}?v={{ asset_version }}">
+<script src="{{ '/assets/research/portal.js' | relative_url }}?v={{ asset_version }}" defer></script>
+<link rel="alternate" type="application/atom+xml" href="{{ '/research/feed.xml' | relative_url }}" title="Research · {{ site.title | escape }}">
+{% endif %}
 {% include structured-data.html %}
