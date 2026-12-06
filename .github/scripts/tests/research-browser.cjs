@@ -33,9 +33,14 @@ async function main() {
       await filter.locator('[name="q"]').fill("unlikely-nonexistent-query");
       await page.locator("[data-rp-empty]").waitFor({state:"visible"});
       assert.equal(await page.locator("[data-rp-item]:visible").count(),0);
+      const totalRecords=await page.locator("[data-rp-item]").count();
       await filter.locator('button[type="reset"]').click();
-      assert.ok(await page.locator("[data-rp-item]:visible").count()>=8);
+      await page.locator("[data-rp-empty]").waitFor({state:"hidden"});
+      assert.equal(await page.locator("[data-rp-item]:visible").count(),totalRecords);
+      assert.equal(await filter.locator('[name="project"]').inputValue(),"");
+      assert.equal(await filter.locator('[name="q"]').inputValue(),"");
       assert.ok(!new URL(page.url()).searchParams.has("q"));
+      assert.ok(!new URL(page.url()).searchParams.has("project"));
       const demos=[
         ["prime-gap-demo","10","4 primes"],
         ["binary-entropy-demo","0.5","1.00000000 bits"],

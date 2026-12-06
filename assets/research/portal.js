@@ -77,7 +77,8 @@ if (typeof document !== "undefined") {
     }
     form.addEventListener("submit",event=>{event.preventDefault();apply();});
     form.addEventListener("input",apply);
-    form.addEventListener("reset",()=>queueMicrotask(apply));
+    // The reset event fires before native controls are restored. Wait for the next task.
+    form.addEventListener("reset",()=>setTimeout(apply,0));
     form.hidden=false;apply();
   }
   const ns="http://www.w3.org/2000/svg";
