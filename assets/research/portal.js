@@ -3,8 +3,16 @@ function primeGaps(n){if(!Number.isInteger(n)||n<2||n>100000)throw new RangeErro
 function entropy(p){if(!Number.isFinite(p)||p<0||p>1)throw new RangeError("Choose a probability from 0 to 1.");return p===0||p===1?0:-p*Math.log2(p)-(1-p)*Math.log2(1-p);}
 function rankRecord(record,query){const words=query.normalize("NFKC").toLowerCase().trim().split(/\s+/).filter(Boolean);const title=record.title.normalize("NFKC").toLowerCase(),body=record.text.normalize("NFKC").toLowerCase();let score=0;for(const word of words){if(title.includes(word))score+=4;else if(body.includes(word))score+=1;else return -1;}return score;}
 function matchesRecord(record,filters){return (!filters.category||record.category.split(" ").includes(filters.category))&&(!filters.kind||record.kind===filters.kind)&&(!filters.status||record.status===filters.status)&&(!filters.year||record.date.slice(0,4)===filters.year)&&rankRecord(record,filters.q)>=0;}
-if (typeof module !== "undefined") module.exports = { primeGaps, entropy, rankRecord, matchesRecord };
+function citation(record,format){const authors=record.authors.split("|").filter(Boolean),year=record.date.slice(0,4),link=record.doi?"https://doi.org/"+record.doi:record.url;const escapeBib=s=>s.replace(/\\/g,"\\textbackslash{}").replace(/[{}%&#_$^~]/g,c=>({"{" :"\\{","}":"\\}","%":"\\%","&":"\\&","#":"\\#","_":"\\_","$":"\\$","^":"\\textasciicircum{}","~":"\\textasciitilde{}"}[c]));if(format==="bibtex"){const key=(authors[0]||"record").replace(/[^A-Za-z0-9]/g,"").slice(0,24)+year;return "@misc{"+key+",\n  author = {"+authors.map(escapeBib).join(" and ")+"},\n  title = {"+escapeBib(record.title)+"},\n  year = {"+year+"},\n  url = {"+escapeBib(link)+"}"+(record.doi?",\n  doi = {"+escapeBib(record.doi)+"}":"")+"\n}";}if(format==="ieee")return authors.join(", ")+', "'+record.title+'", '+year+". [Online]. Available: "+link;if(format==="apa")return authors.join("; ")+" ("+year+"). "+record.title+". "+link;return authors.join("; ")+" ("+record.date+"). "+record.title+". "+link;}
+if (typeof module !== "undefined") module.exports = { primeGaps, entropy, rankRecord, matchesRecord, citation };
 if (typeof document !== "undefined") {
+  for(const panel of document.querySelectorAll("[data-rp-citation]")){
+    const controls=panel.querySelector("[data-rp-citation-controls]"),format=panel.querySelector("[data-rp-citation-format]"),output=panel.querySelector("[data-rp-citation-output]"),status=panel.querySelector("[data-rp-citation-status]");
+    const refresh=()=>{output.value=citation(panel.dataset,format.value);status.textContent="";};
+    format.addEventListener("change",refresh);
+    panel.querySelector("[data-rp-citation-copy]").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(output.value);status.textContent="Citation copied.";}catch{output.focus();output.select();status.textContent="Citation selected; copy it manually.";}});
+    refresh();controls.hidden=false;
+  }
   for (const panel of document.querySelectorAll("[data-rp-catalog]")) {
     const form=panel.querySelector("[data-rp-filters]");
     if (!form) continue;
