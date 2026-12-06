@@ -1,0 +1,10 @@
+---
+layout: none
+permalink: /research/projects/complexitydynamics/feed.xml
+sitemap: false
+feed_title: "ComplexityDynamics"
+feed_mode: project
+feed_key: "complexitydynamics"
+feed_home: /research/projects/complexitydynamics/
+---
+{% include research-portal/feed.xml %}

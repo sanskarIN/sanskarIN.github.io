@@ -17,7 +17,7 @@ Validation:
 - bundle exec jekyll build (requires the GitHub Pages Gemfile dependencies)
 - python .github/scripts/check_research_build.py (checks the rendered output)
 
-Regenerate the existing global search index via python .github/scripts/generate_site_content.py after adding a route. Check nested routes and feeds in _site, keyboard navigation, mobile MathML overflow and screen-reader output before merging. The research Atom feed currently follows existing research-tagged posts only. No publication, dataset or proof is invented to fill an empty catalog.
+Regenerate the existing global search index via python .github/scripts/generate_site_content.py after adding a route. Check nested routes and feeds in _site, keyboard navigation, mobile MathML overflow and screen-reader output before merging. The research Atom feed includes dated public catalog records and research-tagged posts. Scoped feeds exist for publications, notes, disciplines and projects. No publication, dataset or proof is invented to fill an empty catalog.
 
 The laboratory now includes a primorial wheel explorer (first 1–6 primes, exact integer arithmetic, wrap-around gaps, totient and sum invariants) and a logistic recurrence explorer (1–250 iterations, floating-point arithmetic). Computed tables can be downloaded as CSV; the export contains displayed values, not a published dataset. Research search supports project filters and URL query parameters; category and archive views also have interactive controls. The research workflow runs on feature/research-* branches before a pull request is opened.
 
@@ -26,3 +26,7 @@ The laboratory now includes a primorial wheel explorer (first 1–6 primes, exac
 Records may declare structured equations with unique IDs, accessible labels and expression trees. Run `python .github/scripts/research_math.py` to compile safe, numbered static MathML; CI checks the committed generated data. The supported syntax includes fractions, roots, scripts, limits, operators, aligned tables, cases and matrices. It is intentionally a structured authoring format, not a complete TeX parser. Equations render without JavaScript or third-party services and are linkable by #eq-ID.
 
 Projects may declare phases with explicit status and evidence links. Completed phases require evidence; planned phases and pending public documentation are not results. Publication revision histories require version, actual revision date and summary; related record identifiers must resolve. Keep private drafts outside this public repository.
+
+## Research discovery and feeds
+
+Use explicit `research_categories` and `research_projects` arrays on existing research posts to associate them with catalog disciplines or projects; unclassified posts remain visible in the overall archive. Research search supports publication type and includes associated bibliography text. Only dated records enter Atom feeds; a feed may legitimately be empty. Category and project feeds do not infer associations from prose. All feed URLs are checked in the production build. Publication citation meta tags are emitted only for public publication records with authors and a date, and DOI metadata appears only when explicitly supplied.

@@ -1,0 +1,10 @@
+---
+layout: none
+permalink: /research/computer-science/feed.xml
+sitemap: false
+feed_title: "Computer Science"
+feed_mode: category
+feed_key: "computer-science"
+feed_home: /research/computer-science/
+---
+{% include research-portal/feed.xml %}

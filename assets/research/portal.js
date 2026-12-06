@@ -33,7 +33,7 @@ function experimentCsv(label,unit,rows) {
 
 function readFilters(query) {
   const params=new URLSearchParams(query), result={};
-  for(const key of ["q","category","kind","status","year","project","sort"]) {
+  for(const key of ["q","category","kind","status","year","project","publication","sort"]) {
     const value=params.get(key);
     if(value!==null&&value.length<=200)result[key]=value;
   }
@@ -42,14 +42,14 @@ function readFilters(query) {
 
 function serializeFilters(filters) {
   const params=new URLSearchParams();
-  for(const key of ["q","category","kind","status","year","project","sort"]){
+  for(const key of ["q","category","kind","status","year","project","publication","sort"]){
     const value=filters[key];
     if(value&&!(key==="sort"&&value==="relevance"))params.set(key,value);
   }
   return params.toString();
 }
 function rankRecord(record,query){const words=query.normalize("NFKC").toLowerCase().trim().split(/\s+/).filter(Boolean);const title=record.title.normalize("NFKC").toLowerCase(),body=record.text.normalize("NFKC").toLowerCase();let score=0;for(const word of words){if(title.includes(word))score+=4;else if(body.includes(word))score+=1;else return -1;}return score;}
-function matchesRecord(record,filters){return (!filters.category||record.category.split(" ").includes(filters.category))&&(!filters.project||(record.project||'').split(' ').includes(filters.project))&&(!filters.kind||record.kind===filters.kind)&&(!filters.status||record.status===filters.status)&&(!filters.year||record.date.slice(0,4)===filters.year)&&rankRecord(record,filters.q)>=0;}
+function matchesRecord(record,filters){return (!filters.category||record.category.split(" ").includes(filters.category))&&(!filters.project||(record.project||'').split(' ').includes(filters.project))&&(!filters.kind||record.kind===filters.kind)&&(!filters.status||record.status===filters.status)&&(!filters.year||record.date.slice(0,4)===filters.year)&&(!filters.publication||(record.publication||'').normalize('NFKC').toLowerCase().includes(filters.publication.normalize('NFKC').trim().toLowerCase()))&&rankRecord(record,filters.q)>=0;}
 function citation(record,format){const authors=record.authors.split("|").filter(Boolean),year=record.date.slice(0,4),link=record.doi?"https://doi.org/"+record.doi:record.url;const escapeBib=s=>s.replace(/\\/g,"\\textbackslash{}").replace(/[{}%&#_$^~]/g,c=>({"{" :"\\{","}":"\\}","%":"\\%","&":"\\&","#":"\\#","_":"\\_","$":"\\$","^":"\\textasciicircum{}","~":"\\textasciitilde{}"}[c]));if(format==="bibtex"){const key=(authors[0]||"record").replace(/[^A-Za-z0-9]/g,"").slice(0,24)+year;return "@misc{"+key+",\n  author = {"+authors.map(escapeBib).join(" and ")+"},\n  title = {"+escapeBib(record.title)+"},\n  year = {"+year+"},\n  url = {"+escapeBib(link)+"}"+(record.doi?",\n  doi = {"+escapeBib(record.doi)+"}":"")+"\n}";}if(format==="ieee")return authors.join(", ")+', "'+record.title+'", '+year+". [Online]. Available: "+link;if(format==="apa")return authors.join("; ")+" ("+year+"). "+record.title+". "+link;return authors.join("; ")+" ("+record.date+"). "+record.title+". "+link;}
 if (typeof module !== "undefined") module.exports = { primeGaps, entropy, rankRecord, matchesRecord, citation, wheelGaps, logisticTrajectory, experimentCsv, readFilters, serializeFilters };
 if (typeof document !== "undefined") {

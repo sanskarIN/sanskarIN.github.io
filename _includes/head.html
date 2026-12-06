@@ -76,4 +76,16 @@
 <script src="{{ '/assets/research/portal.js' | relative_url }}?v={{ asset_version }}" defer></script>
 <link rel="alternate" type="application/atom+xml" href="{{ '/research/feed.xml' | relative_url }}" title="Research · {{ site.title | escape }}">
 {% endif %}
+{% if page.research_view == 'record' %}
+  {% assign research_meta = site.data.research_portal.records | where: 'id', page.research_key | first %}
+  {% if research_meta.visibility == 'public' and research_meta.kind == 'publication' and research_meta.date and research_meta.authors.size > 0 %}
+  <meta name="citation_title" content="{{ research_meta.title | escape }}">
+  {% for author in research_meta.authors %}<meta name="citation_author" content="{{ author | escape }}">{% endfor %}
+  <meta name="citation_publication_date" content="{{ research_meta.date | date: '%Y/%m/%d' }}">
+  {% if research_meta.doi %}<meta name="citation_doi" content="{{ research_meta.doi | escape }}">{% endif %}
+  {% endif %}
+{% endif %}
+{% if page.research_view == 'category' or page.research_key == 'publications' or page.research_key == 'notes' or research_meta.kind == 'project' %}
+<link rel="alternate" type="application/atom+xml" href="{{ page.url | append: 'feed.xml' | relative_url }}" title="{{ page.title | escape }} feed">
+{% endif %}
 {% include structured-data.html %}

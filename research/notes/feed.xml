@@ -1,0 +1,10 @@
+---
+layout: none
+permalink: /research/notes/feed.xml
+sitemap: false
+feed_title: "Research notes"
+feed_mode: kind
+feed_key: "note"
+feed_home: /research/notes/
+---
+{% include research-portal/feed.xml %}

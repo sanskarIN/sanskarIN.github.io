@@ -72,6 +72,21 @@ def audit(build, catalog):
     sitemap = ET.parse(build / "sitemap.xml").getroot()
     locations = {node.text for node in sitemap.findall("{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
     demand(all(ORIGIN + route in locations for route in routes), "Research routes missing from sitemap")
+    feed_routes = ["/research/feed.xml", "/research/publications/feed.xml", "/research/notes/feed.xml"]
+    feed_routes += [item["url"] + "feed.xml" for item in catalog["categories"]]
+    feed_routes += [item["url"] + "feed.xml" for item in catalog["records"] if item["kind"] == "project"]
+    atom_ns = "{http://www.w3.org/2005/Atom}"
+    for feed_route in feed_routes:
+        scoped_feed = ET.parse(output_path(build, feed_route)).getroot()
+        demand(scoped_feed.tag == atom_ns + "feed", f"Malformed feed: {feed_route}")
+        demand(scoped_feed.findtext(atom_ns + "id") == ORIGIN + feed_route, f"Wrong feed identity: {feed_route}")
+        self_links = [node.get("href") for node in scoped_feed.findall(atom_ns + "link") if node.get("rel") == "self"]
+        demand(self_links == [ORIGIN + feed_route], f"Wrong feed self link: {feed_route}")
+        ids = [node.findtext(atom_ns + "id") for node in scoped_feed.findall(atom_ns + "entry")]
+        demand(all(ids) and len(ids) == len(set(ids)), f"Invalid feed entries: {feed_route}")
+    for project in ("/research/projects/primedynamics/", "/research/projects/complexitydynamics/"):
+        demand(pages[project].math >= 2, f"Missing structured equations: {project}")
+    print(f"Verified {len(feed_routes)} scoped Atom feeds and structured project equations.")
     feed = ET.parse(build / "research/feed.xml").getroot()
     atom = "{http://www.w3.org/2005/Atom}"
     demand(feed.tag == atom + "feed" and feed.find(atom + "updated") is not None, "Invalid research feed")

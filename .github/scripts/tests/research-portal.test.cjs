@@ -26,3 +26,6 @@ test("logistic rejects invalid inputs",()=>{for(const args of [[5,.2,1],[2,-1,1]
 test("CSV header and quote escaping",()=>assert.equal(experimentCsv('a"b','c',[[1,2]]),'"a""b","c"\r\n"1","2"\r\n'));
 test("search filters serialize and ignore unknown keys",()=>{const query=serializeFilters({q:"prime gap",project:"primedynamics",sort:"relevance"});assert.deepEqual(readFilters("?"+query+"&unknown=x"),{q:"prime gap",project:"primedynamics"});});
 test("project filter matches explicitly associated records",()=>{const f={q:"prime",project:"primedynamics"};assert.ok(matchesRecord({...record,project:"primedynamics"},f));assert.ok(!matchesRecord({...record,project:"complexitydynamics"},f));});
+
+test("publication type search is case insensitive and excludes untyped records",()=>{const f={q:"prime",publication:" PREPRINT "};assert.ok(matchesRecord({...record,publication:"Preprint"},f));assert.ok(!matchesRecord({...record,publication:"Technical report"},f));assert.ok(!matchesRecord(record,f));});
+test("publication filter survives shareable URL",()=>assert.deepEqual(readFilters("?"+serializeFilters({publication:"Technical report"})),{publication:"Technical report"}));

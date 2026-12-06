@@ -1,0 +1,56 @@
+{%- assign records = site.data.research_portal.records | where: 'visibility', 'public' | where_exp: 'entry', 'entry.date != nil' -%}
+{%- assign chosen_records = '' | split: '' -%}
+{%- for entry in records -%}
+  {%- assign chosen = false -%}
+  {%- if page.feed_mode == 'all' -%}{%- assign chosen = true -%}
+  {%- elsif page.feed_mode == 'kind' and entry.kind == page.feed_key -%}{%- assign chosen = true -%}
+  {%- elsif page.feed_mode == 'category' and entry.categories contains page.feed_key -%}{%- assign chosen = true -%}
+  {%- elsif page.feed_mode == 'project' -%}{%- if entry.id == page.feed_key or entry.projects contains page.feed_key -%}{%- assign chosen = true -%}{%- endif -%}
+  {%- endif -%}
+  {%- if chosen -%}{%- assign chosen_records = chosen_records | push: entry -%}{%- endif -%}
+{%- endfor -%}
+{%- assign chosen_posts = '' | split: '' -%}
+{%- for post in site.tags.research -%}
+  {%- assign chosen = false -%}
+  {%- if page.feed_mode == 'all' -%}{%- assign chosen = true -%}
+  {%- elsif page.feed_mode == 'kind' -%}
+    {%- if page.feed_key == 'publication' and post.research_details.publication_type -%}{%- assign chosen = true -%}
+    {%- elsif page.feed_key == 'note' and post.research_details.publication_type == nil -%}{%- assign chosen = true -%}{%- endif -%}
+  {%- elsif page.feed_mode == 'category' and post.research_categories contains page.feed_key -%}{%- assign chosen = true -%}
+  {%- elsif page.feed_mode == 'project' and post.research_projects contains page.feed_key -%}{%- assign chosen = true -%}
+  {%- endif -%}
+  {%- if chosen -%}{%- assign chosen_posts = chosen_posts | push: post -%}{%- endif -%}
+{%- endfor -%}
+{%- assign feed_seconds = 0 -%}
+{%- assign feed_updated = site.time -%}
+{%- for entry in chosen_records -%}
+  {%- assign changed = entry.updated | default: entry.date -%}{%- assign seconds = changed | date: '%s' | plus: 0 -%}
+  {%- if seconds > feed_seconds -%}{%- assign feed_updated = changed -%}{%- assign feed_seconds = seconds -%}{%- endif -%}
+{%- endfor -%}
+{%- for post in chosen_posts -%}
+  {%- assign changed = post.last_modified_at | default: post.date -%}{%- assign seconds = changed | date: '%s' | plus: 0 -%}
+  {%- if seconds > feed_seconds -%}{%- assign feed_updated = changed -%}{%- assign feed_seconds = seconds -%}{%- endif -%}
+{%- endfor -%}
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ site.lang }}">
+<title>{{ page.feed_title | xml_escape }} · {{ site.title | xml_escape }}</title>
+<id>{{ page.permalink | absolute_url }}</id>
+<link rel="self" href="{{ page.permalink | absolute_url }}"/>
+<link rel="alternate" href="{{ page.feed_home | absolute_url }}"/>
+<updated>{{ feed_updated | date_to_xmlschema }}</updated>
+<author><name>{{ site.author.name | xml_escape }}</name></author>
+{% assign ordered = chosen_records | sort: 'date' | reverse %}
+{% for entry in ordered limit: 30 %}
+<entry><title>{{ entry.title | xml_escape }}</title><id>{{ entry.url | absolute_url }}</id><link href="{{ entry.url | absolute_url }}"/>
+<published>{{ entry.date | date_to_xmlschema }}</published><updated>{{ entry.updated | default: entry.date | date_to_xmlschema }}</updated>
+{% for author in entry.authors %}<author><name>{{ author | xml_escape }}</name></author>{% endfor %}
+{% for category in entry.categories %}<category term="{{ category | xml_escape }}"/>{% endfor %}
+<summary>{{ entry.description | xml_escape }}</summary></entry>
+{% endfor %}
+{% for post in chosen_posts limit: 30 %}
+<entry><title>{{ post.title | xml_escape }}</title><id>{{ post.url | absolute_url }}</id><link href="{{ post.url | absolute_url }}"/>
+<published>{{ post.date | date_to_xmlschema }}</published><updated>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</updated>
+<author><name>{{ post.author | default: site.author.name | xml_escape }}</name></author>
+<summary>{{ post.description | default: post.excerpt | strip_html | xml_escape }}</summary></entry>
+{% endfor %}
+</feed>

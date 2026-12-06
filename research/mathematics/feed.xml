@@ -1,0 +1,10 @@
+---
+layout: none
+permalink: /research/mathematics/feed.xml
+sitemap: false
+feed_title: "Mathematics"
+feed_mode: category
+feed_key: "mathematics"
+feed_home: /research/mathematics/
+---
+{% include research-portal/feed.xml %}
