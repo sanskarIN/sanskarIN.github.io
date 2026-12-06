@@ -1,0 +1,37 @@
+---
+layout: page
+---
+{% include research-portal/navigation.html %}
+{% assign portal = site.data.research_portal %}
+{% if page.research_view == 'category' %}
+  {% assign category = portal.categories | where: 'id', page.research_key | first %}
+  <section class="rp-section"><h2>Research interests</h2><ul class="rp-tags">
+  {% for topic in category.topics %}<li>{{ topic | escape }}</li>{% endfor %}
+  </ul></section>
+  {% include research-portal/catalog.html category=category.id %}
+{% elsif page.research_view == 'record' %}
+  {% assign record = portal.records | where: 'id', page.research_key | first %}
+  {% include research-portal/record.html record=record %}
+{% else %}
+  {% case page.research_key %}
+  {% when 'projects' %}{% include research-portal/catalog.html kind='project' %}
+  {% when 'publications' %}{% include research-portal/catalog.html kind='publication' %}{% include research-portal/posts.html mode='publications' %}
+  {% when 'notes' %}{% include research-portal/catalog.html kind='note' %}{% include research-portal/posts.html mode='notes' %}
+  {% when 'mathematics/results' %}{% include research-portal/catalog.html kind='result' %}
+    <section class="rp-section"><h2>Evidence classification</h2><p>Observations, conjectures, computational tests, proof drafts, reviewed proofs, formal verification and peer review are distinct. Stronger labels require supporting public evidence.</p></section>
+  {% when 'formal-verification' %}{% include research-portal/catalog.html kind='verification' %}
+    <section class="rp-section"><h2>Verification requirements</h2><p>Record the exact statement, proof source, toolchain, command, logs and assumptions. A proof must check without unresolved placeholders before being described as formally verified.</p></section>
+  {% when 'lab' %}{% include research-portal/catalog.html kind='experiment' %}
+  {% when 'datasets' %}{% include research-portal/catalog.html kind='dataset' %}
+  {% when 'software' %}{% include research-portal/catalog.html kind='software' %}
+  {% when 'open-problems' %}{% include research-portal/catalog.html kind='problem' %}
+  {% when 'timeline' %}{% include research-portal/catalog.html dated=true %}{% include research-portal/posts.html mode='all' %}
+  {% when 'archive' %}{% include research-portal/catalog.html %}{% include research-portal/posts.html mode='all' %}
+  {% when 'search' %}{% include research-portal/catalog.html searchable=true posts=true %}
+  {% when 'references' %}
+    <section class="rp-section"><h2>Bibliography</h2>{% if portal.references.size == 0 %}<p>No approved bibliography records yet.</p>{% else %}<ol>{% for reference in portal.references %}<li id="ref-{{ reference.id | escape }}">{{ reference.citation | escape }}{% if reference.url %} — <a href="{{ reference.url | escape }}">Source</a>{% endif %}</li>{% endfor %}</ol>{% endif %}</section>
+  {% when 'collaboration' %}
+    <section class="rp-section"><h2>Potential research directions</h2><p>Number theory, formal methods, scientific computing and complexity science are areas for discussion. No collaboration agreements are asserted.</p><p>For research correspondence, use the existing <a href="{{ '/contact/' | relative_url }}">contact page</a>. Do not send confidential research through public issue trackers.</p></section>
+  {% endcase %}
+{% endif %}
+{{ content }}

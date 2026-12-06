@@ -1,0 +1,35 @@
+{% assign portal = site.data.research_portal %}
+{% assign visible_records = portal.records | where: 'visibility', 'public' %}
+{% if include.kind %}{% assign visible_records = visible_records | where: 'kind', include.kind %}{% endif %}
+{% if include.category %}{% assign category_records = '' | split: '' %}{% for item in visible_records %}{% if item.categories contains include.category %}{% assign category_records = category_records | push: item %}{% endif %}{% endfor %}{% assign visible_records = category_records %}{% endif %}
+{% if include.dated %}{% assign visible_records = visible_records | where_exp: 'item', 'item.date != nil' | sort: 'date' | reverse %}{% endif %}
+<section class="rp-section" data-rp-catalog>
+  <h2>{% if include.searchable %}Discover research{% elsif include.dated %}Dated catalog records{% elsif include.category %}Associated public records{% else %}Public catalog{% endif %}</h2>
+  {% if include.searchable %}
+  <form class="rp-filters" data-rp-filters hidden>
+    <label>Search text<input name="q" type="search" maxlength="200" placeholder="Title, topic, method…"></label>
+    <label>Discipline<select name="category"><option value="">All disciplines</option>{% for c in portal.categories %}<option value="{{ c.id | escape }}">{{ c.title | escape }}</option>{% endfor %}</select></label>
+    <label>Record type<select name="kind"><option value="">All types</option>{% for group in portal.statuses %}<option value="{{ group[0] | escape }}">{{ group[0] | capitalize }}</option>{% endfor %}<option value="post">Research post</option></select></label>
+    <label>Status<select name="status"><option value="">All statuses</option>{% assign all_status = '' | split: '' %}{% for group in portal.statuses %}{% assign all_status = all_status | concat: group[1] %}{% endfor %}{% assign all_status = all_status | uniq | sort %}{% for status in all_status %}<option>{{ status | escape }}</option>{% endfor %}<option>Site published</option></select></label>
+    <label>Year<input name="year" type="number" min="1900" max="9999" placeholder="Any year"></label>
+    <label>Sort<select name="sort"><option value="relevance">Relevance</option><option value="newest">Newest first</option><option value="title">Title</option></select></label>
+    <button class="button button--secondary" type="reset">Clear filters</button>
+  </form>
+  <p role="status" data-rp-count></p>
+  <noscript><p>All public records remain available below. Interactive filters require JavaScript.</p></noscript>
+  {% endif %}
+  <ul class="rp-grid" data-rp-items>
+    {% for item in visible_records %}
+    <li class="rp-card" data-rp-item data-kind="{{ item.kind | escape }}" data-category="{{ item.categories | join: ' ' | escape }}" data-status="{{ item.status | escape }}" data-date="{{ item.date | default: '' | escape }}" data-title="{{ item.title | escape }}" data-text="{{ item.title | append: ' ' | append: item.description | escape }} {{ item.keywords | join: ' ' | escape }} {% for part in item.sections %}{{ part | join: ' ' | escape }} {% endfor %}">
+      <p class="rp-meta">{{ item.kind | capitalize }} · {{ item.status | escape }}{% if item.date %} · {{ item.date | escape }}{% endif %}</p>
+      <h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3><p>{{ item.description | escape }}</p>
+    </li>
+    {% endfor %}
+    {% if include.posts %}{% for post in site.tags.research %}
+    <li class="rp-card" data-rp-item data-kind="post" data-category="" data-status="Site published" data-date="{{ post.date | date: '%Y-%m-%d' }}" data-title="{{ post.title | escape }}" data-text="{{ post.title | escape }} {{ post.description | escape }} {{ post.tags | join: ' ' | escape }} {{ post.research_details.category | default: '' | escape }} {{ post.research_details.publication_type | default: '' | escape }} {{ post.content | strip_html | normalize_whitespace | escape }}">
+      <p class="rp-meta">Research post · Site published · {{ post.date | date: '%Y-%m-%d' }}</p><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 32 | escape }}</p>
+    </li>{% endfor %}{% endif %}
+  </ul>
+  {% if visible_records.size == 0 and include.posts != true %}<p>No approved public catalog records in this section yet.</p>{% endif %}
+  {% if include.searchable %}<p data-rp-empty hidden>No matching public records. Try fewer filters.</p>{% endif %}
+</section>

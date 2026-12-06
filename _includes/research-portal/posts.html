@@ -1,0 +1,13 @@
+<section class="rp-section">
+<h2>{% if include.mode == 'publications' %}Existing publication-labelled research posts{% elsif include.mode == 'notes' %}Existing research posts without publication type{% else %}Existing research posts{% endif %}</h2>
+<p>Website publication is not equivalent to academic peer review.</p>
+{% assign shown = 0 %}
+<ul class="post-list">{% for post in site.tags.research %}
+  {% assign show = false %}
+  {% if include.mode == 'all' %}{% assign show = true %}
+  {% elsif include.mode == 'publications' and post.research_details.publication_type %}{% assign show = true %}
+  {% elsif include.mode == 'notes' and post.research_details.publication_type == nil %}{% assign show = true %}{% endif %}
+  {% if show %}{% assign shown = shown | plus: 1 %}<li>{% include post-card.html post=post heading=3 documents=true %}</li>{% endif %}
+{% endfor %}</ul>
+{% if shown == 0 %}<p>No matching published research posts yet.</p>{% endif %}
+</section>

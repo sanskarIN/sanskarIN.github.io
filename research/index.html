@@ -1,14 +1,25 @@
 ---
 layout: page
 title: Research
-eyebrow: Research archive
+heading: Research & Innovation
+eyebrow: Independent investigation
 body_class: page-research
-lead: Technical investigations, research notes and their supporting documents.
-description: Explore published research notes, experiments, technical investigations, reports and supporting documents.
+lead: Mathematical, computational and scientific research, with transparent evidence and reproducible methods.
+description: Explore research projects, mathematics, computer science, complexity, AI, reproducible experiments, publications and research notes.
 permalink: /research/
 schema_type: CollectionPage
 scripts: [reading-archive]
 ---
+{% include research-portal/navigation.html %}
+<section class="rp-section"><h2>Research philosophy</h2><p>Exploring mathematical, computational and scientific foundations through independent investigation, precise definitions, reproducible experiments and careful verification. Research interests are not claims of qualifications or completed discoveries.</p><p><a href="{{ '/research/search/' | relative_url }}">Search the research platform</a> · <a href="{{ '/research/feed.xml' | relative_url }}">Follow research updates (Atom)</a></p></section>
+{% include research-portal/catalog.html kind='project' %}
+<section class="rp-section"><h2>Research disciplines</h2><ul class="rp-grid">
+{% for c in site.data.research_portal.categories %}
+{% assign associated = 0 %}{% for item in site.data.research_portal.records %}{% if item.visibility == 'public' and item.categories contains c.id %}{% assign associated = associated | plus: 1 %}{% endif %}{% endfor %}
+<li class="rp-card"><p class="rp-meta">{% if associated > 0 %}{{ associated }} associated public record{% if associated != 1 %}s{% endif %}{% else %}Future research interests{% endif %}</p><h3><a href="{{ c.url | relative_url }}">{{ c.title | escape }}</a></h3><p>{{ c.topics | slice: 0, 4 | join: ' · ' | escape }}</p></li>
+{% endfor %}</ul></section>
+<section class="rp-section"><h2>Explore the research platform</h2><ul class="rp-grid">{% for item in site.data.research_portal.sections %}<li class="rp-card"><h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3><p>{{ item.description | escape }}</p></li>{% endfor %}</ul></section>
+
 {%- include accounts-config.html -%}
 {%- capture form_url -%}{{ site.repository_url }}/issues/new?template={{ site.data.blog.form }}{%- endcapture -%}
 {%- assign research_posts = site.tags.research -%}

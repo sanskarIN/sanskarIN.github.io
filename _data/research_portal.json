@@ -1,0 +1,521 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "mathematics",
+      "title": "Mathematics",
+      "topics": [
+        "Number theory",
+        "Prime numbers",
+        "Algebra",
+        "Linear algebra",
+        "Abstract algebra",
+        "Mathematical analysis",
+        "Calculus",
+        "Real analysis",
+        "Complex analysis",
+        "Discrete mathematics",
+        "Combinatorics",
+        "Probability theory",
+        "Statistics",
+        "Mathematical logic",
+        "Geometry",
+        "Topology",
+        "Graph theory",
+        "Dynamical systems",
+        "Mathematical optimization",
+        "Computational mathematics",
+        "Numerical analysis",
+        "Information theory",
+        "Mathematical foundations"
+      ],
+      "url": "/research/mathematics/",
+      "description": "Research interests in mathematics. Explore topics and associated public research records."
+    },
+    {
+      "id": "computer-science",
+      "title": "Computer Science",
+      "topics": [
+        "Theoretical computer science",
+        "Computational complexity",
+        "Algorithms",
+        "Data structures",
+        "Computability theory",
+        "Programming language theory",
+        "Compiler design",
+        "Formal methods",
+        "Type theory",
+        "Automated reasoning",
+        "Computer architecture",
+        "Operating systems",
+        "Distributed systems",
+        "Parallel computing",
+        "High-performance computing",
+        "Software engineering",
+        "Database systems",
+        "Computer graphics"
+      ],
+      "url": "/research/computer-science/",
+      "description": "Research interests in computer science. Explore topics and associated public research records."
+    },
+    {
+      "id": "artificial-intelligence",
+      "title": "Artificial Intelligence",
+      "topics": [
+        "Machine learning",
+        "Deep learning",
+        "Mathematical foundations of AI",
+        "Neural network architectures",
+        "Natural language processing",
+        "Computer vision",
+        "Multimodal intelligence",
+        "Generative models",
+        "Reinforcement learning",
+        "AI reasoning",
+        "AI interpretability",
+        "AI safety",
+        "Model optimization",
+        "Scientific machine learning",
+        "Efficient AI architectures"
+      ],
+      "url": "/research/artificial-intelligence/",
+      "description": "Research interests in artificial intelligence. Explore topics and associated public research records."
+    },
+    {
+      "id": "physics",
+      "title": "Physics",
+      "topics": [
+        "Theoretical physics",
+        "Mathematical physics",
+        "Computational physics",
+        "Classical mechanics",
+        "Quantum mechanics",
+        "Relativity",
+        "Thermodynamics",
+        "Statistical mechanics",
+        "Astrophysics",
+        "Cosmology",
+        "Physical simulation"
+      ],
+      "url": "/research/physics/",
+      "description": "Research interests in physics. Explore topics and associated public research records."
+    },
+    {
+      "id": "complexity-science",
+      "title": "Information and Complexity Science",
+      "topics": [
+        "Information theory",
+        "Complexity science",
+        "Predictability",
+        "Entropy",
+        "Emergent systems",
+        "Complex networks",
+        "Computational information",
+        "Chaos theory",
+        "Dynamical complexity",
+        "Self-organizing systems"
+      ],
+      "url": "/research/complexity-science/",
+      "description": "Research interests in information and complexity science. Explore topics and associated public research records."
+    },
+    {
+      "id": "scientific-computing",
+      "title": "Scientific Computing",
+      "topics": [
+        "Numerical methods",
+        "Mathematical simulation",
+        "Computational experiments",
+        "Symbolic computation",
+        "Scientific algorithms",
+        "High-performance scientific computing",
+        "Computational modeling",
+        "Formal mathematical verification",
+        "Experimental mathematics"
+      ],
+      "url": "/research/scientific-computing/",
+      "description": "Research interests in scientific computing. Explore topics and associated public research records."
+    },
+    {
+      "id": "engineering",
+      "title": "Technology and Engineering",
+      "topics": [
+        "Programming languages",
+        "Compiler engineering",
+        "Systems programming",
+        "Operating system engineering",
+        "Multimedia engineering",
+        "Audio engineering",
+        "Graphics engineering",
+        "Hardware acceleration",
+        "Software architecture",
+        "Computational infrastructure"
+      ],
+      "url": "/research/engineering/",
+      "description": "Research interests in technology and engineering. Explore topics and associated public research records."
+    }
+  ],
+  "sections": [
+    {
+      "id": "projects",
+      "title": "Research Projects",
+      "description": "Research programs, methods, roadmaps and open questions.",
+      "url": "/research/projects/"
+    },
+    {
+      "id": "publications",
+      "title": "Publications",
+      "description": "Public research writing and publication metadata. Website publication does not establish peer review.",
+      "url": "/research/publications/"
+    },
+    {
+      "id": "notes",
+      "title": "Research Notes",
+      "description": "Public scientific notebook entries, observations and methodological notes.",
+      "url": "/research/notes/"
+    },
+    {
+      "id": "mathematics/results",
+      "title": "Mathematical Results",
+      "description": "Evidence-labelled statements, definitions, conjectures and proofs.",
+      "url": "/research/mathematics/results/"
+    },
+    {
+      "id": "formal-verification",
+      "title": "Formal Verification",
+      "description": "Machine-checkable proof artifacts and verification provenance.",
+      "url": "/research/formal-verification/"
+    },
+    {
+      "id": "lab",
+      "title": "Research Laboratory",
+      "description": "Bounded, reproducible browser demonstrations of established mathematical concepts.",
+      "url": "/research/lab/"
+    },
+    {
+      "id": "datasets",
+      "title": "Research Datasets",
+      "description": "Versioned public datasets, licenses, checksums and reproduction instructions.",
+      "url": "/research/datasets/"
+    },
+    {
+      "id": "software",
+      "title": "Research Software",
+      "description": "Research-specific computational tools and their reproducibility information.",
+      "url": "/research/software/"
+    },
+    {
+      "id": "open-problems",
+      "title": "Open Research Questions",
+      "description": "Project-defined questions, not claims of solving recognized open problems.",
+      "url": "/research/open-problems/"
+    },
+    {
+      "id": "timeline",
+      "title": "Research Timeline",
+      "description": "Dated public research records, ordered chronologically.",
+      "url": "/research/timeline/"
+    },
+    {
+      "id": "archive",
+      "title": "Research Archive",
+      "description": "Browse the complete public catalog and existing research posts.",
+      "url": "/research/archive/"
+    },
+    {
+      "id": "collaboration",
+      "title": "Research Collaboration",
+      "description": "Research interests and privacy-conscious ways to discuss potential collaboration.",
+      "url": "/research/collaboration/"
+    },
+    {
+      "id": "search",
+      "title": "Research Search",
+      "description": "Search public catalog records and research posts by text, discipline, type, status and year.",
+      "url": "/research/search/"
+    },
+    {
+      "id": "references",
+      "title": "Research References",
+      "description": "Sources and citation identifiers for public research records.",
+      "url": "/research/references/"
+    }
+  ],
+  "statuses": {
+    "project": [
+      "Proposed",
+      "Exploratory",
+      "Active",
+      "Experimental",
+      "Under Verification",
+      "Under Review",
+      "Completed",
+      "Published",
+      "Archived"
+    ],
+    "problem": [
+      "Open",
+      "Exploratory",
+      "Under Investigation",
+      "Resolved"
+    ],
+    "publication": [
+      "Working Paper",
+      "Preprint",
+      "Published",
+      "Peer Reviewed"
+    ],
+    "note": [
+      "Observation",
+      "Research Note",
+      "Proof Draft"
+    ],
+    "result": [
+      "Observation",
+      "Conjecture",
+      "Computationally Tested",
+      "Proof Draft",
+      "Proof Reviewed",
+      "Formally Verified",
+      "Peer Reviewed"
+    ],
+    "verification": [
+      "Planned",
+      "Under Verification",
+      "Formally Verified"
+    ],
+    "experiment": [
+      "Illustrative",
+      "Reproduced"
+    ],
+    "dataset": [
+      "Published",
+      "Archived"
+    ],
+    "software": [
+      "Experimental",
+      "Published",
+      "Archived"
+    ],
+    "milestone": [
+      "Recorded"
+    ]
+  },
+  "records": [
+    {
+      "id": "primedynamics",
+      "kind": "project",
+      "title": "PrimeDynamics",
+      "description": "Prime gaps, distribution, modular structures and additive relationships among prime numbers.",
+      "categories": [
+        "mathematics",
+        "scientific-computing"
+      ],
+      "keywords": [
+        "number theory",
+        "primorial wheels",
+        "prime gaps",
+        "finite memory",
+        "reconstruction order"
+      ],
+      "status": "Active",
+      "sections": [
+        [
+          "Motivation",
+          "Study how arithmetic constraints shape the cyclic gap sequences of reduced residue systems."
+        ],
+        [
+          "Methodology",
+          "Define finite objects precisely, build reproducible computational experiments, compare candidate patterns, and separate empirical observations from deductive proofs."
+        ],
+        [
+          "Research phases",
+          "Phase I through Phase V and future phases may be documented after supporting materials are approved. No phase outcomes or completion claims are published here."
+        ],
+        [
+          "Formal verification",
+          "Investigate machine-checkable statements with explicit definitions, pinned proof-assistant versions and reproducible commands."
+        ],
+        [
+          "Publication policy",
+          "Detailed findings, proof drafts and computational datasets require approved public evidence before publication."
+        ]
+      ],
+      "visibility": "public",
+      "projects": [],
+      "references": [],
+      "url": "/research/projects/primedynamics/"
+    },
+    {
+      "id": "complexitydynamics",
+      "kind": "project",
+      "title": "ComplexityDynamics",
+      "description": "Investigating relationships among complexity, information, computation, structure and predictability.",
+      "categories": [
+        "mathematics",
+        "computer-science",
+        "complexity-science",
+        "scientific-computing"
+      ],
+      "keywords": [
+        "entropy",
+        "predictability",
+        "dynamical systems",
+        "information theory",
+        "computational complexity"
+      ],
+      "status": "Exploratory",
+      "sections": [
+        [
+          "Research direction",
+          "Identify precise definitions of complexity and information for mathematical models; compare what different measures capture."
+        ],
+        [
+          "Methodology",
+          "Start with finite deterministic systems, define observables and baseline models, then test hypotheses with reproducible computations and formal arguments."
+        ],
+        [
+          "Long-term roadmap",
+          "An approximately five-year horizon: foundations and literature; computational models; theoretical analysis; verification and reproducibility; synthesis and publication. This is a flexible research plan, not a forecast of results."
+        ],
+        [
+          "Evidence policy",
+          "No claims of discoveries, publications, partnerships or formal verification are made."
+        ]
+      ],
+      "visibility": "public",
+      "projects": [],
+      "references": [],
+      "url": "/research/projects/complexitydynamics/"
+    },
+    {
+      "id": "wheel-reconstruction",
+      "kind": "problem",
+      "title": "Reconstruction from cyclic prime-gap sequences",
+      "description": "Which finite windows of cyclic reduced-residue gap sequences distinguish starting positions?",
+      "categories": [
+        "mathematics",
+        "scientific-computing"
+      ],
+      "keywords": [
+        "primorial",
+        "cyclic words",
+        "reconstruction"
+      ],
+      "status": "Open",
+      "projects": [
+        "primedynamics"
+      ],
+      "sections": [
+        [
+          "Scope",
+          "A project-defined research question. Specify the modulus and equivalence of starting positions before defining a reconstruction threshold."
+        ],
+        [
+          "Approach",
+          "Compare exact enumeration on small moduli with structural arguments based on congruence classes. Record bounds, assumptions and counterexamples separately."
+        ]
+      ],
+      "visibility": "public",
+      "references": [],
+      "url": "/research/open-problems/wheel-reconstruction/"
+    },
+    {
+      "id": "predictability-measures",
+      "kind": "problem",
+      "title": "Comparing information and predictability measures",
+      "description": "When do information measures distinguish predictable and unpredictable finite dynamical models?",
+      "categories": [
+        "complexity-science",
+        "mathematics",
+        "computer-science"
+      ],
+      "keywords": [
+        "entropy",
+        "prediction",
+        "finite dynamics"
+      ],
+      "status": "Exploratory",
+      "projects": [
+        "complexitydynamics"
+      ],
+      "sections": [
+        [
+          "Scope",
+          "A project-defined research question, not a claim of a new theorem."
+        ],
+        [
+          "Approach",
+          "Specify an observation process, prediction horizon and baseline, then compare measures on controlled finite models."
+        ]
+      ],
+      "visibility": "public",
+      "references": [],
+      "url": "/research/open-problems/predictability-measures/"
+    },
+    {
+      "id": "prime-gap-demo",
+      "kind": "experiment",
+      "title": "Prime-gap explorer",
+      "description": "Compute consecutive primes and their gap-frequency distribution up to a bounded integer.",
+      "categories": [
+        "mathematics",
+        "scientific-computing"
+      ],
+      "keywords": [
+        "sieve",
+        "prime gaps",
+        "histogram"
+      ],
+      "status": "Illustrative",
+      "projects": [
+        "primedynamics"
+      ],
+      "sections": [
+        [
+          "Method",
+          "Use the sieve of Eratosthenes to enumerate primes up to an inclusive bound. Count successive differences without wrap-around."
+        ],
+        [
+          "Limitations",
+          "Finite ordinary prime gaps are not primorial wheel gaps and do not prove asymptotic or reconstruction claims."
+        ]
+      ],
+      "visibility": "public",
+      "references": [],
+      "url": "/research/lab/prime-gap-demo/"
+    },
+    {
+      "id": "binary-entropy-demo",
+      "kind": "experiment",
+      "title": "Binary Shannon entropy explorer",
+      "description": "Evaluate the entropy of a Bernoulli distribution as its probability changes.",
+      "categories": [
+        "complexity-science",
+        "mathematics"
+      ],
+      "keywords": [
+        "entropy",
+        "probability",
+        "information"
+      ],
+      "status": "Illustrative",
+      "projects": [
+        "complexitydynamics"
+      ],
+      "sections": [
+        [
+          "Method",
+          "Evaluate binary Shannon entropy in bits, with the continuous convention that zero times log zero equals zero."
+        ],
+        [
+          "Limitations",
+          "This is a distribution-level illustration, not a measure of algorithmic complexity or the predictability of a general dynamical system."
+        ]
+      ],
+      "visibility": "public",
+      "references": [],
+      "url": "/research/lab/binary-entropy-demo/"
+    }
+  ],
+  "references": []
+}

@@ -1,0 +1,15 @@
+<nav class="rp-nav" aria-label="Research breadcrumb">
+  <a href="{{ '/' | relative_url }}">Home</a><span aria-hidden="true"> / </span>
+  {% if page.url == '/research/' %}<span aria-current="page">Research</span>{% else %}
+  <a href="{{ '/research/' | relative_url }}">Research</a><span aria-hidden="true"> / </span>
+  {% if page.research_view == 'record' %}
+    {% assign current_record = site.data.research_portal.records | where: 'id', page.research_key | first %}
+    {% case current_record.kind %}{% when 'project' %}<a href="{{ '/research/projects/' | relative_url }}">Projects</a>{% when 'problem' %}<a href="{{ '/research/open-problems/' | relative_url }}">Open questions</a>{% when 'experiment' %}<a href="{{ '/research/lab/' | relative_url }}">Laboratory</a>{% else %}<a href="{{ '/research/archive/' | relative_url }}">Archive</a>{% endcase %}<span aria-hidden="true"> / </span>
+  {% endif %}
+  <span aria-current="page">{{ page.title | escape }}</span>{% endif %}
+</nav>
+<nav class="rp-nav rp-nav--sections" aria-label="Research sections">
+  <ul>{% for item in site.data.research_portal.sections %}
+    <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a></li>
+  {% endfor %}</ul>
+</nav>
