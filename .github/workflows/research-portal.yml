@@ -13,6 +13,7 @@ on:
       - '.github/scripts/*research*.py'
       - '.github/scripts/tests/test_research*.py'
       - '.github/scripts/tests/research-portal.test.cjs'
+      - '.github/scripts/tests/research-browser.cjs'
       - '.github/workflows/research-portal.yml'
   push:
     branches: [main, 'feature/research-*']
@@ -26,6 +27,7 @@ on:
       - '.github/scripts/*research*.py'
       - '.github/scripts/tests/test_research*.py'
       - '.github/scripts/tests/research-portal.test.cjs'
+      - '.github/scripts/tests/research-browser.cjs'
       - '.github/workflows/research-portal.yml'
       - 'search.json'
 permissions:
@@ -42,6 +44,7 @@ jobs:
       - run: python -m pip install --disable-pip-version-check PyYAML==6.0.3
       - run: python .github/scripts/generate_site_content.py --check
       - run: python .github/scripts/research_math.py --check
+      - run: python .github/scripts/research_feeds.py --check
       - run: python .github/scripts/check_research_portal.py
       - run: python .github/scripts/generate_research_routes.py --check
       - run: python -m unittest discover -s .github/scripts/tests -p 'test_research*.py' -v
@@ -52,3 +55,28 @@ jobs:
           bundler-cache: true
       - run: bundle exec jekyll build
       - run: python .github/scripts/check_research_build.py
+      - name: Install pinned browser testing tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/research-browser" --no-save --ignore-scripts playwright@1.56.1
+          node "$RUNNER_TEMP/research-browser/node_modules/playwright/cli.js" install chromium --with-deps
+      - name: Browser verification and measurements
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 --directory _site > "$RUNNER_TEMP/research-server.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in {1..30}; do
+            if curl --silent --fail http://127.0.0.1:8765/research/ > /dev/null; then break; fi
+            sleep 1
+          done
+          NODE_PATH="$RUNNER_TEMP/research-browser/node_modules" node .github/scripts/tests/research-browser.cjs
+  lean-examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Install pinned official Lean release
+        run: |
+          curl --fail --location --retry 2 --output "$RUNNER_TEMP/lean.tar.zst" https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
+      - run: python .github/scripts/check_research_lean.py

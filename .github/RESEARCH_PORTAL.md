@@ -4,9 +4,9 @@ The public catalog is _data/research_portal.json. All records in this public rep
 
 Add a unique slug, kind, title, description, categories, keywords, status, sections (heading/text pairs), projects, references and public visibility. Run python .github/scripts/generate_research_routes.py to generate route stubs from the catalog. The shared layout is selected automatically. The generator refuses to overwrite authored pages or silently delete orphan routes. Dates are optional and must be real ISO calendar dates; undated records are not timeline events.
 
-Use public evidence and an artifact URL for strong claims; for formally verified records also supply the toolchain, verification command and assumptions. These are metadata gates, not proof checks. Existing research posts retain their URLs, citation controls and submission workflow. Catalog publications accept authors, date, publication_type and an optional legitimate DOI. The template provides plain text, APA-style, IEEE-style and BibTeX citations. Dataset and result records have additional provenance requirements. Formal proof execution and version histories remain future extensions; do not invent missing fields or records.
+Use public evidence and an artifact URL for strong claims; for formally verified records also supply the toolchain, verification command and assumptions. These are metadata gates, not proof checks. Existing research posts retain their URLs, citation controls and submission workflow. Catalog publications accept authors, date, publication_type and an optional legitimate DOI. The template provides plain text, APA-style, IEEE-style and BibTeX citations. Dataset and result records have additional provenance requirements. Original research proofs require separate approved artifacts; publication version histories are supported; do not invent missing fields or records.
 
-The browser demonstrations are illustrative computations, not published research results. The prime sieve is capped at 100,000 and entropy accepts probabilities in [0,1]. Both run locally without third-party resources. MathML examples use native browser rendering; a general TeX authoring pipeline remains future work.
+The browser demonstrations are illustrative computations, not published research results. The prime sieve is capped at 100,000 and entropy accepts probabilities in [0,1]. Both run locally without third-party resources. MathML examples use native browser rendering; structured authoring is available, while full TeX compatibility remains future work.
 
 Validation:
 - python .github/scripts/check_research_portal.py
@@ -30,3 +30,11 @@ Projects may declare phases with explicit status and evidence links. Completed p
 ## Research discovery and feeds
 
 Use explicit `research_categories` and `research_projects` arrays on existing research posts to associate them with catalog disciplines or projects; unclassified posts remain visible in the overall archive. Research search supports publication type and includes associated bibliography text. Only dated records enter Atom feeds; a feed may legitimately be empty. Category and project feeds do not infer associations from prose. All feed URLs are checked in the production build. Publication citation meta tags are emitted only for public publication records with authors and a date, and DOI metadata appears only when explicitly supplied.
+
+## Executable verification and browser testing
+
+Run `python .github/scripts/research_feeds.py` whenever adding a discipline or public project; it generates scoped feed endpoints and rejects collisions. The research CI verifies the generated files.
+
+The public Lean file at research/formal-verification/examples/Basic.lean contains only established elementary facts. `python .github/scripts/check_research_lean.py` checks it using the official Lean 4.19.0 toolchain, rejects placeholders and unexpected axioms, and prints a reproducible report. It is not a verification claim about PrimeDynamics or ComplexityDynamics.
+
+The Chromium browser smoke suite exercises 375, 768 and 1440 px viewports, all four laboratory computations and CSV downloads, project search, URL state, and non-JavaScript readability. It reports local navigation timing and transfer size; these are CI measurements, not real-user or Lighthouse scores. Screen-reader testing and a full WCAG audit remain separate manual activities.
