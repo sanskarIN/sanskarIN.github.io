@@ -328,6 +328,10 @@
           "Define finite objects precisely, build reproducible computational experiments, compare candidate patterns, and separate empirical observations from deductive proofs."
         ],
         [
+          "Fundamental definitions",
+          "A primorial is the product of the first k primes. Reduced residues are the integers in one modulus period that are coprime to the modulus. Cyclic gaps include the wrap-around interval. Reconstruction questions concern how finite gap windows distinguish starting positions."
+        ],
+        [
           "Research phases",
           "Phase I through Phase V and future phases may be documented after supporting materials are approved. No phase outcomes or completion claims are published here."
         ],
@@ -343,7 +347,181 @@
       "visibility": "public",
       "projects": [],
       "references": [],
-      "url": "/research/projects/primedynamics/"
+      "url": "/research/projects/primedynamics/",
+      "phases": [
+        {
+          "id": "phase-1",
+          "title": "Phase I",
+          "status": "Documentation pending",
+          "description": "Public phase details require approved supporting material. No completion or result is asserted."
+        },
+        {
+          "id": "phase-2",
+          "title": "Phase II",
+          "status": "Documentation pending",
+          "description": "Public phase details require approved supporting material. No completion or result is asserted."
+        },
+        {
+          "id": "phase-3",
+          "title": "Phase III",
+          "status": "Documentation pending",
+          "description": "Public phase details require approved supporting material. No completion or result is asserted."
+        },
+        {
+          "id": "phase-4",
+          "title": "Phase IV",
+          "status": "Documentation pending",
+          "description": "Public phase details require approved supporting material. No completion or result is asserted."
+        },
+        {
+          "id": "phase-5",
+          "title": "Phase V",
+          "status": "Documentation pending",
+          "description": "Public phase details require approved supporting material. No completion or result is asserted."
+        }
+      ],
+      "equations": [
+        {
+          "id": "primorial",
+          "label": "Primorial of the first k primes",
+          "expression": {
+            "type": "row",
+            "children": [
+              {
+                "type": "identifier",
+                "text": "M"
+              },
+              {
+                "type": "operator",
+                "text": "="
+              },
+              {
+                "type": "underover",
+                "children": [
+                  {
+                    "type": "operator",
+                    "text": "∏"
+                  },
+                  {
+                    "type": "row",
+                    "children": [
+                      {
+                        "type": "identifier",
+                        "text": "i"
+                      },
+                      {
+                        "type": "operator",
+                        "text": "="
+                      },
+                      {
+                        "type": "number",
+                        "text": "1"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "identifier",
+                    "text": "k"
+                  }
+                ]
+              },
+              {
+                "type": "sub",
+                "children": [
+                  {
+                    "type": "identifier",
+                    "text": "p"
+                  },
+                  {
+                    "type": "identifier",
+                    "text": "i"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "cyclic-gap-sum",
+          "label": "Sum of cyclic gaps across one modulus",
+          "expression": {
+            "type": "row",
+            "children": [
+              {
+                "type": "underover",
+                "children": [
+                  {
+                    "type": "operator",
+                    "text": "∑"
+                  },
+                  {
+                    "type": "row",
+                    "children": [
+                      {
+                        "type": "identifier",
+                        "text": "i"
+                      },
+                      {
+                        "type": "operator",
+                        "text": "="
+                      },
+                      {
+                        "type": "number",
+                        "text": "1"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "row",
+                    "children": [
+                      {
+                        "type": "identifier",
+                        "text": "φ"
+                      },
+                      {
+                        "type": "operator",
+                        "text": "("
+                      },
+                      {
+                        "type": "identifier",
+                        "text": "M"
+                      },
+                      {
+                        "type": "operator",
+                        "text": ")"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "sub",
+                "children": [
+                  {
+                    "type": "identifier",
+                    "text": "g"
+                  },
+                  {
+                    "type": "identifier",
+                    "text": "i"
+                  }
+                ]
+              },
+              {
+                "type": "operator",
+                "text": "="
+              },
+              {
+                "type": "identifier",
+                "text": "M"
+              }
+            ]
+          }
+        }
+      ],
+      "related": [
+        "complexitydynamics"
+      ]
     },
     {
       "id": "complexitydynamics",
@@ -374,6 +552,10 @@
           "Start with finite deterministic systems, define observables and baseline models, then test hypotheses with reproducible computations and formal arguments."
         ],
         [
+          "Fundamental definitions",
+          "A deterministic system has a specified state transition. A prediction task also specifies an observation rule, horizon and loss. Shannon entropy measures uncertainty of a probability distribution, not arbitrary algorithmic complexity."
+        ],
+        [
           "Long-term roadmap",
           "An approximately five-year horizon: foundations and literature; computational models; theoretical analysis; verification and reproducibility; synthesis and publication. This is a flexible research plan, not a forecast of results."
         ],
@@ -385,7 +567,240 @@
       "visibility": "public",
       "projects": [],
       "references": [],
-      "url": "/research/projects/complexitydynamics/"
+      "url": "/research/projects/complexitydynamics/",
+      "phases": [
+        {
+          "id": "foundations",
+          "title": "Foundations and literature",
+          "status": "Planned",
+          "description": "Proposed roadmap direction, subject to research progress and evidence."
+        },
+        {
+          "id": "models",
+          "title": "Computational models",
+          "status": "Planned",
+          "description": "Proposed roadmap direction, subject to research progress and evidence."
+        },
+        {
+          "id": "theory",
+          "title": "Theoretical analysis",
+          "status": "Planned",
+          "description": "Proposed roadmap direction, subject to research progress and evidence."
+        },
+        {
+          "id": "verification",
+          "title": "Verification and reproducibility",
+          "status": "Planned",
+          "description": "Proposed roadmap direction, subject to research progress and evidence."
+        },
+        {
+          "id": "synthesis",
+          "title": "Synthesis and publication",
+          "status": "Planned",
+          "description": "Proposed roadmap direction, subject to research progress and evidence."
+        }
+      ],
+      "equations": [
+        {
+          "id": "binary-entropy",
+          "label": "Binary entropy in bits; endpoints use continuity",
+          "expression": {
+            "type": "row",
+            "children": [
+              {
+                "type": "identifier",
+                "text": "H"
+              },
+              {
+                "type": "operator",
+                "text": "("
+              },
+              {
+                "type": "identifier",
+                "text": "p"
+              },
+              {
+                "type": "operator",
+                "text": ")"
+              },
+              {
+                "type": "operator",
+                "text": "="
+              },
+              {
+                "type": "operator",
+                "text": "−"
+              },
+              {
+                "type": "identifier",
+                "text": "p"
+              },
+              {
+                "type": "sub",
+                "children": [
+                  {
+                    "type": "identifier",
+                    "text": "log"
+                  },
+                  {
+                    "type": "number",
+                    "text": "2"
+                  }
+                ]
+              },
+              {
+                "type": "identifier",
+                "text": "p"
+              },
+              {
+                "type": "operator",
+                "text": "−"
+              },
+              {
+                "type": "operator",
+                "text": "("
+              },
+              {
+                "type": "number",
+                "text": "1"
+              },
+              {
+                "type": "operator",
+                "text": "−"
+              },
+              {
+                "type": "identifier",
+                "text": "p"
+              },
+              {
+                "type": "operator",
+                "text": ")"
+              },
+              {
+                "type": "sub",
+                "children": [
+                  {
+                    "type": "identifier",
+                    "text": "log"
+                  },
+                  {
+                    "type": "number",
+                    "text": "2"
+                  }
+                ]
+              },
+              {
+                "type": "operator",
+                "text": "("
+              },
+              {
+                "type": "number",
+                "text": "1"
+              },
+              {
+                "type": "operator",
+                "text": "−"
+              },
+              {
+                "type": "identifier",
+                "text": "p"
+              },
+              {
+                "type": "operator",
+                "text": ")"
+              }
+            ]
+          }
+        },
+        {
+          "id": "logistic-map",
+          "label": "Logistic recurrence",
+          "expression": {
+            "type": "row",
+            "children": [
+              {
+                "type": "sub",
+                "children": [
+                  {
+                    "type": "identifier",
+                    "text": "x"
+                  },
+                  {
+                    "type": "row",
+                    "children": [
+                      {
+                        "type": "identifier",
+                        "text": "n"
+                      },
+                      {
+                        "type": "operator",
+                        "text": "+"
+                      },
+                      {
+                        "type": "number",
+                        "text": "1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "operator",
+                "text": "="
+              },
+              {
+                "type": "identifier",
+                "text": "r"
+              },
+              {
+                "type": "sub",
+                "children": [
+                  {
+                    "type": "identifier",
+                    "text": "x"
+                  },
+                  {
+                    "type": "identifier",
+                    "text": "n"
+                  }
+                ]
+              },
+              {
+                "type": "operator",
+                "text": "("
+              },
+              {
+                "type": "number",
+                "text": "1"
+              },
+              {
+                "type": "operator",
+                "text": "−"
+              },
+              {
+                "type": "sub",
+                "children": [
+                  {
+                    "type": "identifier",
+                    "text": "x"
+                  },
+                  {
+                    "type": "identifier",
+                    "text": "n"
+                  }
+                ]
+              },
+              {
+                "type": "operator",
+                "text": ")"
+              }
+            ]
+          }
+        }
+      ],
+      "related": [
+        "primedynamics"
+      ]
     },
     {
       "id": "wheel-reconstruction",
