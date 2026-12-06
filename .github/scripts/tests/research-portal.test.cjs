@@ -14,3 +14,15 @@ test("combined filters and undated records",()=>{const f={category:"mathematics"
 const {citation}=require("../../../assets/research/portal.js");
 test("citation formats use only supplied metadata",()=>{const item={authors:"Example Author",title:"Example title",date:"2026-01-01",url:"https://example.org/example",doi:""};assert.match(citation(item,"bibtex"),/year = \{2026\}/);assert.match(citation(item,"apa"),/\(2026\)/);assert.match(citation(item,"ieee"),/\[Online\]/);assert.match(citation(item,"text"),/2026-01-01/);assert.doesNotMatch(citation(item,"bibtex"),/doi =/);});
 test("supplied DOI is used when present",()=>{const item={authors:"Example Author",title:"Example title",date:"2026-01-01",url:"https://example.org/example",doi:"10.1234/example"};assert.match(citation(item,"apa"),/https:\/\/doi.org\/10.1234\/example/);});
+
+const {wheelGaps,logisticTrajectory,experimentCsv,readFilters,serializeFilters}=require("../../../assets/research/portal.js");
+test("wheel of 2 contains its wrap-around gap",()=>assert.deepEqual(wheelGaps(1),{modulus:2,totient:1,total:2,gaps:[[2,1]]}));
+test("wheel modulo 30 has the expected distribution",()=>assert.deepEqual(wheelGaps(3).gaps,[[2,3],[4,3],[6,2]]));
+test("wheel invariants for every allowed primorial",()=>{for(let k=1;k<=6;k++){const w=wheelGaps(k);assert.equal(w.gaps.reduce((s,[g,c])=>s+g*c,0),w.modulus);assert.equal(w.gaps.reduce((s,[g,c])=>s+c,0),w.totient);}assert.equal(wheelGaps(6).totient,5760);});
+test("wheel rejects unbounded input",()=>{for(const k of [0,7,1.5,NaN])assert.throws(()=>wheelGaps(k),RangeError);});
+test("logistic fixed point and exact special trajectory",()=>{assert.deepEqual(logisticTrajectory(4,.5,3),[[0,.5],[1,1],[2,0],[3,0]]);assert.ok(logisticTrajectory(2,.5,250).every(row=>row[1]===.5));});
+test("logistic bounded state and step count",()=>{const rows=logisticTrajectory(3.99,.2,250);assert.equal(rows.length,251);assert.ok(rows.every(row=>row[1]>=0&&row[1]<=1));});
+test("logistic rejects invalid inputs",()=>{for(const args of [[5,.2,1],[2,-1,1],[2,.2,251],[2,.2,1.2],[NaN,.2,1]])assert.throws(()=>logisticTrajectory(...args),RangeError);});
+test("CSV header and quote escaping",()=>assert.equal(experimentCsv('a"b','c',[[1,2]]),'"a""b","c"\r\n"1","2"\r\n'));
+test("search filters serialize and ignore unknown keys",()=>{const query=serializeFilters({q:"prime gap",project:"primedynamics",sort:"relevance"});assert.deepEqual(readFilters("?"+query+"&unknown=x"),{q:"prime gap",project:"primedynamics"});});
+test("project filter matches explicitly associated records",()=>{const f={q:"prime",project:"primedynamics"};assert.ok(matchesRecord({...record,project:"primedynamics"},f));assert.ok(!matchesRecord({...record,project:"complexitydynamics"},f));});

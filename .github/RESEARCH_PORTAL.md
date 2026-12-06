@@ -18,3 +18,5 @@ Validation:
 - python .github/scripts/check_research_build.py (checks the rendered output)
 
 Regenerate the existing global search index via python .github/scripts/generate_site_content.py after adding a route. Check nested routes and feeds in _site, keyboard navigation, mobile MathML overflow and screen-reader output before merging. The research Atom feed currently follows existing research-tagged posts only. No publication, dataset or proof is invented to fill an empty catalog.
+
+The laboratory now includes a primorial wheel explorer (first 1–6 primes, exact integer arithmetic, wrap-around gaps, totient and sum invariants) and a logistic recurrence explorer (1–250 iterations, floating-point arithmetic). Computed tables can be downloaded as CSV; the export contains displayed values, not a published dataset. Research search supports project filters and URL query parameters; category and archive views also have interactive controls. The research workflow runs on feature/research-* branches before a pull request is opened.

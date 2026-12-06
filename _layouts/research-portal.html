@@ -8,7 +8,7 @@ layout: page
   <section class="rp-section"><h2>Research interests</h2><ul class="rp-tags">
   {% for topic in category.topics %}<li>{{ topic | escape }}</li>{% endfor %}
   </ul></section>
-  {% include research-portal/catalog.html category=category.id %}
+  {% include research-portal/catalog.html category=category.id searchable=true %}
 {% elsif page.research_view == 'record' %}
   {% assign record = portal.records | where: 'id', page.research_key | first %}
   {% include research-portal/record.html record=record %}
@@ -25,8 +25,8 @@ layout: page
   {% when 'datasets' %}{% include research-portal/catalog.html kind='dataset' %}
   {% when 'software' %}{% include research-portal/catalog.html kind='software' %}
   {% when 'open-problems' %}{% include research-portal/catalog.html kind='problem' %}
-  {% when 'timeline' %}{% include research-portal/catalog.html dated=true %}{% include research-portal/posts.html mode='all' %}
-  {% when 'archive' %}{% include research-portal/catalog.html %}{% include research-portal/posts.html mode='all' %}
+  {% when 'timeline' %}{% include research-portal/catalog.html dated=true searchable=true %}{% include research-portal/posts.html mode='all' %}
+  {% when 'archive' %}{% include research-portal/catalog.html searchable=true posts=true %}
   {% when 'search' %}{% include research-portal/catalog.html searchable=true posts=true %}
   {% when 'references' %}
     <section class="rp-section"><h2>Bibliography</h2>{% if portal.references.size == 0 %}<p>No approved bibliography records yet.</p>{% else %}<ol>{% for reference in portal.references %}<li id="ref-{{ reference.id | escape }}">{{ reference.citation | escape }}{% if reference.url %} — <a href="{{ reference.url | escape }}">Source</a>{% endif %}</li>{% endfor %}</ol>{% endif %}</section>

@@ -515,6 +515,83 @@
       "visibility": "public",
       "references": [],
       "url": "/research/lab/binary-entropy-demo/"
+    },
+    {
+      "id": "primorial-wheel-demo",
+      "title": "Primorial wheel explorer",
+      "description": "Enumerate reduced residues of a small primorial and compute its cyclic gap distribution, including the wrap-around gap.",
+      "categories": [
+        "mathematics",
+        "scientific-computing"
+      ],
+      "keywords": [
+        "Euler totient",
+        "primorial",
+        "reduced residues",
+        "cyclic gaps",
+        "modular arithmetic"
+      ],
+      "projects": [
+        "primedynamics"
+      ],
+      "sections": [
+        [
+          "Definition",
+          "For modulus M, arrange integers a with 1 ≤ a < M and gcd(a,M)=1 in increasing order. Include the cyclic gap from the last residue to the first plus M."
+        ],
+        [
+          "Method",
+          "Multiply the first k primes, enumerate coprime residues with the Euclidean algorithm, and count cyclic differences. Check that the number of residues equals Euler's totient and all gaps sum to the modulus."
+        ],
+        [
+          "Limits",
+          "Use the first one to six primes (maximum modulus 30,030). This is an elementary finite computation, not an original theorem or a reconstruction-order calculation."
+        ]
+      ],
+      "kind": "experiment",
+      "status": "Illustrative",
+      "visibility": "public",
+      "references": [],
+      "url": "/research/lab/primorial-wheel-demo/"
+    },
+    {
+      "id": "logistic-map-demo",
+      "title": "Logistic map trajectory explorer",
+      "description": "Explore a bounded deterministic nonlinear recurrence and the effect of parameter and initial condition on finite trajectories.",
+      "categories": [
+        "complexity-science",
+        "mathematics",
+        "scientific-computing"
+      ],
+      "keywords": [
+        "logistic map",
+        "dynamical systems",
+        "nonlinear recurrence",
+        "predictability",
+        "numerical simulation"
+      ],
+      "projects": [
+        "complexitydynamics"
+      ],
+      "sections": [
+        [
+          "Definition",
+          "Starting from x₀ in [0,1], compute xₙ₊₁ = r xₙ(1 − xₙ) with r in [0,4]."
+        ],
+        [
+          "Method",
+          "Iterate using double-precision floating-point arithmetic for a chosen number of steps. Display the initial condition and every iterate in an ordered trajectory."
+        ],
+        [
+          "Limits",
+          "Finite numerical trajectories do not establish chaos, asymptotic behavior, Lyapunov exponents or a general theorem about predictability. Rounding and initial conditions matter."
+        ]
+      ],
+      "kind": "experiment",
+      "status": "Illustrative",
+      "visibility": "public",
+      "references": [],
+      "url": "/research/lab/logistic-map-demo/"
     }
   ],
   "references": []
