@@ -631,20 +631,6 @@
   },
   {
     "type": "Post",
-    "title": "campuscore-v1-0-0-release",
-    "url": "/blog/campuscore-v1-0-0-release/",
-    "date": "15 Oct 2026",
-    "tags": [
-      "campuscore",
-      "open-source",
-      "edtech",
-      "asp.net-core",
-      "react"
-    ],
-    "text": "CampusCore v1.0.0 is live! Explore an open-source, self-hosted student management system featuring attendance, grades, report cards, timetables, and academic administration. CampusCore v1.0.0 Officially Released I'm excited to announce the official release of CampusCore v1.0.0 , the first stable version of my open-source student and academic management system. CampusCore aims to simplify academic operations by bringing essential student, staff, and administrative workflows together in a modern application. Key Features - Student and guardian records - Enrollment, classes, sections, and academic years - Attendance and leave management - Marks, grades, and report cards - Timetables and announcements - Staff management and role-based"
-  },
-  {
-    "type": "Post",
     "title": "repodna-v1-4-0-release",
     "url": "/blog/repodna-v1-4-0-release/",
     "date": "15 Oct 2026",
