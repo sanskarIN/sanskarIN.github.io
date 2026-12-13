@@ -687,20 +687,6 @@
   },
   {
     "type": "Post",
-    "title": "sudokunova-v0-2-0-release",
-    "url": "/blog/sudokunova-v0-2-0-release/",
-    "date": "15 Oct 2026",
-    "tags": [
-      "sudokunova",
-      "open-source",
-      "kotlin-multiplatform",
-      "sudoku-game",
-      "cross-platform-development"
-    ],
-    "text": "SudokuNova v0.2.0 introduces expanded cross-platform builds, validated puzzle sharing, imported-game restoration, and release automation for the open-source Sudoku project. SudokuNova v0.2.0 Released — Cross-Platform Sudoku Development Continues Published: October 15, 2026 I'm announcing the release of SudokuNova v0.2.0, the next public milestone of my open-source, offline-first Sudoku project. SudokuNova aims to combine classic Sudoku gameplay with a modern user interface, robust puzzle validation, local data persistence, and an expanding cross-platform architecture. What Is SudokuNova? SudokuNova is an open-source Sudoku application developed using Kotlin, Jetpack Compose, Kotlin Multiplatform, and Compose Multiplatform. Its Android application provides a broader feature set, while"
-  },
-  {
-    "type": "Post",
     "title": "repodna-v1-3-3-release",
     "url": "/blog/repodna-v1-3-3-release/",
     "date": "15 Oct 2026",
