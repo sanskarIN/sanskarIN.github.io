@@ -589,20 +589,6 @@
   },
   {
     "type": "Post",
-    "title": "SudokuNova v0.2.1 Released — Windows Desktop Improvements",
-    "url": "/blog/sudokunova-v0-2-1-released-windows-desktop-improvements/",
-    "date": "15 Oct 2026",
-    "tags": [
-      "sudokunova",
-      "open-source",
-      "kotlin",
-      "windows",
-      "game-development"
-    ],
-    "text": "SudokuNova v0.2.1 adds native desktop menus, keyboard shortcuts, improved Windows installation, and a better desktop experience for the open-source Sudoku game. SudokuNova v0.2.1 Released — Windows Desktop Improvements SudokuNova v0.2.1 is officially available on GitHub! This update improves the desktop experience of SudokuNova, my open-source, offline-first Sudoku application built with Kotlin and Compose Multiplatform. What's new in v0.2.1? The release introduces several Windows-focused improvements. Native desktop menus: The new Game and Help menus provide convenient access to essential actions and project resources. Keyboard shortcuts: Use Ctrl+N for a new puzzle, Ctrl+Z to undo, Ctrl+M to toggle notes, and Ctrl+H to request"
-  },
-  {
-    "type": "Post",
     "title": "eyezen-v1-2-0-web-edition-release",
     "url": "/blog/eyezen-v1-2-0-web-edition-release/",
     "date": "15 Oct 2026",
