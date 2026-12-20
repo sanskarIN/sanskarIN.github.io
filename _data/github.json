@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:08:10Z",
+  "generated_at": "2026-12-20T10:14:02Z",
   "user": {
     "login": "sanskarIN",
     "url": "https://github.com/sanskarIN"
@@ -9,7 +9,7 @@
     "stars": 34,
     "forks": 11,
     "languages": 30,
-    "language_bytes": 65715162
+    "language_bytes": 65717764
   },
   "languages": [
     {
@@ -91,6 +91,94 @@
   ],
   "repositories": [
     {
+      "name": "scarp",
+      "full_name": "scarp-lang/scarp",
+      "owner": "scarp-lang",
+      "external": true,
+      "language_bytes": 5587122,
+      "url": "https://github.com/scarp-lang/scarp",
+      "description": "A next-generation programming language for software, systems, and intelligent computing.",
+      "homepage": "https://scarp-lang.github.io/",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 2,
+      "forks": 1,
+      "topics": [
+        "cli",
+        "compiler",
+        "compiler-design",
+        "developer-tools",
+        "interpreter",
+        "language-design"
+      ],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-25",
+      "pushed": "2026-12-19",
+      "language_names": [
+        "Assembly",
+        "C",
+        "Linker Script",
+        "PowerShell",
+        "Python",
+        "Rust",
+        "Shell"
+      ],
+      "languages": [
+        {
+          "name": "Rust",
+          "color": "#dea584",
+          "percent": 92.7
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percent": 5.6
+        },
+        {
+          "name": "PowerShell",
+          "color": "#012456",
+          "percent": 1.4
+        },
+        {
+          "name": "Other",
+          "color": "#8b949e",
+          "percent": 0.4,
+          "other": true
+        }
+      ]
+    },
+    {
+      "name": "sanskarIN.github.io",
+      "full_name": "sanskarIN/sanskarIN.github.io",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 641760,
+      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
+      "homepage": "https://sanskarin.github.io/",
+      "language": "HTML",
+      "language_color": "#e34c26",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": null,
+      "fork": false,
+      "archived": false,
+      "created": "2026-09-26",
+      "pushed": "2026-12-19",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Lean",
+        "PLpgSQL",
+        "Ruby",
+        "TypeScript"
+      ]
+    },
+    {
       "name": "RepoDNA",
       "full_name": "sanskarIN/RepoDNA",
       "owner": "sanskarIN",
@@ -150,94 +238,6 @@
           "percent": 1.6,
           "other": true
         }
-      ]
-    },
-    {
-      "name": "scarp",
-      "full_name": "scarp-lang/scarp",
-      "owner": "scarp-lang",
-      "external": true,
-      "language_bytes": 5584520,
-      "url": "https://github.com/scarp-lang/scarp",
-      "description": "A next-generation programming language for software, systems, and intelligent computing.",
-      "homepage": "https://scarp-lang.github.io/",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 2,
-      "forks": 1,
-      "topics": [
-        "cli",
-        "compiler",
-        "compiler-design",
-        "developer-tools",
-        "interpreter",
-        "language-design"
-      ],
-      "license": "Apache-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-10-25",
-      "pushed": "2026-12-18",
-      "language_names": [
-        "Assembly",
-        "C",
-        "Linker Script",
-        "PowerShell",
-        "Python",
-        "Rust",
-        "Shell"
-      ],
-      "languages": [
-        {
-          "name": "Rust",
-          "color": "#dea584",
-          "percent": 92.7
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "percent": 5.6
-        },
-        {
-          "name": "PowerShell",
-          "color": "#012456",
-          "percent": 1.4
-        },
-        {
-          "name": "Other",
-          "color": "#8b949e",
-          "percent": 0.4,
-          "other": true
-        }
-      ]
-    },
-    {
-      "name": "sanskarIN.github.io",
-      "full_name": "sanskarIN/sanskarIN.github.io",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 641760,
-      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
-      "homepage": "https://sanskarin.github.io/",
-      "language": "HTML",
-      "language_color": "#e34c26",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": null,
-      "fork": false,
-      "archived": false,
-      "created": "2026-09-26",
-      "pushed": "2026-12-18",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Lean",
-        "PLpgSQL",
-        "Ruby",
-        "TypeScript"
       ]
     },
     {
@@ -1454,19 +1454,12 @@
     }
   ],
   "activity": {
-    "total": 25310,
-    "start": "2025-12-14",
-    "end": "2026-12-19",
+    "total": 25311,
+    "start": "2025-12-21",
+    "end": "2026-12-20",
     "first_weekday": 0,
     "weeks": 53,
     "counts": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
       0,
       0,
       0,
@@ -1830,6 +1823,7 @@
       4,
       3,
       2,
+      1,
       0
     ],
     "levels": [
@@ -1917,13 +1911,6 @@
       0,
       0,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
       1,
       0,
       0,
@@ -2188,6 +2175,7 @@
       1,
       1,
       0,
+      1,
       1,
       1,
       1,
@@ -2207,59 +2195,55 @@
     ],
     "months": [
       {
-        "week": 0,
-        "label": "Dec"
-      },
-      {
-        "week": 3,
+        "week": 2,
         "label": "Jan"
       },
       {
-        "week": 7,
+        "week": 6,
         "label": "Feb"
       },
       {
-        "week": 11,
+        "week": 10,
         "label": "Mar"
       },
       {
-        "week": 16,
+        "week": 15,
         "label": "Apr"
       },
       {
-        "week": 20,
+        "week": 19,
         "label": "May"
       },
       {
-        "week": 25,
+        "week": 24,
         "label": "Jun"
       },
       {
-        "week": 29,
+        "week": 28,
         "label": "Jul"
       },
       {
-        "week": 33,
+        "week": 32,
         "label": "Aug"
       },
       {
-        "week": 38,
+        "week": 37,
         "label": "Sep"
       },
       {
-        "week": 42,
+        "week": 41,
         "label": "Oct"
       },
       {
-        "week": 46,
+        "week": 45,
         "label": "Nov"
       },
       {
-        "week": 51,
+        "week": 50,
         "label": "Dec"
       }
     ],
-    "active_days": 153,
+    "active_days": 154,
     "longest_streak": 77,
     "busiest": {
       "date": "2026-08-18",
