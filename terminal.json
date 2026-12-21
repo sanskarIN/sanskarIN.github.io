@@ -223,7 +223,7 @@
   ],
   "projects": {
     "total": 42,
-    "stars": 34,
+    "stars": 33,
     "featured": [
       {
         "name": "scarp",
@@ -258,7 +258,7 @@
         "url": "https://github.com/sanskarIN/LineLoom",
         "description": "LineLoom — Code Smarter. Build Faster. Stay Private.",
         "language": "TypeScript",
-        "stars": 4
+        "stars": 3
       },
       {
         "name": "latebrake",

@@ -1008,6 +1008,41 @@
   },
   {
     "type": "Project",
+    "title": "noticebridge-ai",
+    "url": "https://github.com/sanskarIN/noticebridge-ai",
+    "tags": [],
+    "text": "Understand what changed. Know what to do. Verify the evidence. Python"
+  },
+  {
+    "type": "Project",
+    "title": "storam",
+    "url": "https://github.com/sanskarIN/storam",
+    "tags": [],
+    "text": "A high-performance, storage-backed memory engine for scalable computing, AI workloads, and intelligent memory management. C++"
+  },
+  {
+    "type": "Project",
+    "title": "foliolane",
+    "url": "https://github.com/sanskarIN/foliolane",
+    "tags": [
+      "docmerge",
+      "pdf-merge",
+      "pdf-merger",
+      "pdf-merger-python",
+      "pdf-merger-tool",
+      "pdf-merger-windows-desktop"
+    ],
+    "text": "A modern, reliable, local-first document-merging application for very large multi-part books and document series. Python"
+  },
+  {
+    "type": "Project",
+    "title": "sanskarIN.github.io",
+    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+    "tags": [],
+    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
+  },
+  {
+    "type": "Project",
     "title": "scarp",
     "url": "https://github.com/scarp-lang/scarp",
     "tags": [
@@ -1019,13 +1054,6 @@
       "language-design"
     ],
     "text": "A next-generation programming language for software, systems, and intelligent computing. Rust"
-  },
-  {
-    "type": "Project",
-    "title": "sanskarIN.github.io",
-    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-    "tags": [],
-    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
   },
   {
     "type": "Project",
@@ -1057,13 +1085,6 @@
   },
   {
     "type": "Project",
-    "title": "storam",
-    "url": "https://github.com/sanskarIN/storam",
-    "tags": [],
-    "text": "A high-performance, storage-backed memory engine for scalable computing, AI workloads, and intelligent memory management. C++"
-  },
-  {
-    "type": "Project",
     "title": "KathaSvara",
     "url": "https://github.com/sanskarIN/KathaSvara",
     "tags": [],
@@ -1082,13 +1103,6 @@
     "url": "https://github.com/sanskarIN/BeatForge-Rhythm",
     "tags": [],
     "text": "BeatForge is an open-source Android rhythm game and beat-map creator featuring offline play, custom charts, challenges, accessibility options, statistics, replay tools and community-ready extensibility. TypeScript"
-  },
-  {
-    "type": "Project",
-    "title": "noticebridge-ai",
-    "url": "https://github.com/sanskarIN/noticebridge-ai",
-    "tags": [],
-    "text": "Understand what changed. Know what to do. Verify the evidence. Python"
   },
   {
     "type": "Project",
@@ -1131,20 +1145,6 @@
       "game-development"
     ],
     "text": "Latebrake — Race Beyond Limits. C++"
-  },
-  {
-    "type": "Project",
-    "title": "foliolane",
-    "url": "https://github.com/sanskarIN/foliolane",
-    "tags": [
-      "docmerge",
-      "pdf-merge",
-      "pdf-merger",
-      "pdf-merger-python",
-      "pdf-merger-tool",
-      "pdf-merger-windows-desktop"
-    ],
-    "text": "A modern, reliable, local-first document-merging application for very large multi-part books and document series. Python"
   },
   {
     "type": "Project",
