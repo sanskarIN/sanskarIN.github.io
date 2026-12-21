@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T10:14:02Z",
+  "generated_at": "2026-12-21T11:58:08Z",
   "user": {
     "login": "sanskarIN",
     "url": "https://github.com/sanskarIN"
   },
   "totals": {
     "repositories": 42,
-    "stars": 34,
+    "stars": 33,
     "forks": 11,
     "languages": 30,
     "language_bytes": 65717764
@@ -91,6 +91,117 @@
   ],
   "repositories": [
     {
+      "name": "noticebridge-ai",
+      "full_name": "sanskarIN/noticebridge-ai",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 4398969,
+      "url": "https://github.com/sanskarIN/noticebridge-ai",
+      "description": "Understand what changed. Know what to do. Verify the evidence.",
+      "homepage": "https://sanskarin.github.io/noticebridge-ai/",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-11-22",
+      "pushed": "2026-12-21",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "storam",
+      "full_name": "sanskarIN/storam",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 20607,
+      "url": "https://github.com/sanskarIN/storam",
+      "description": "A high-performance, storage-backed memory engine for scalable computing, AI workloads, and intelligent memory management.",
+      "homepage": null,
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-12-12",
+      "pushed": "2026-12-21",
+      "language_names": [
+        "C++",
+        "CMake"
+      ]
+    },
+    {
+      "name": "foliolane",
+      "full_name": "sanskarIN/foliolane",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 745959,
+      "url": "https://github.com/sanskarIN/foliolane",
+      "description": "A modern, reliable, local-first document-merging application for very large multi-part books and document series.",
+      "homepage": null,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "docmerge",
+        "pdf-merge",
+        "pdf-merger",
+        "pdf-merger-python",
+        "pdf-merger-tool",
+        "pdf-merger-windows-desktop"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "created": "2026-08-16",
+      "pushed": "2026-12-20",
+      "language_names": [
+        "PowerShell",
+        "Python"
+      ]
+    },
+    {
+      "name": "sanskarIN.github.io",
+      "full_name": "sanskarIN/sanskarIN.github.io",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 641760,
+      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
+      "homepage": "https://sanskarin.github.io/",
+      "language": "HTML",
+      "language_color": "#e34c26",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": null,
+      "fork": false,
+      "archived": false,
+      "created": "2026-09-26",
+      "pushed": "2026-12-20",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Lean",
+        "PLpgSQL",
+        "Ruby",
+        "TypeScript"
+      ]
+    },
+    {
       "name": "scarp",
       "full_name": "scarp-lang/scarp",
       "owner": "scarp-lang",
@@ -147,35 +258,6 @@
           "percent": 0.4,
           "other": true
         }
-      ]
-    },
-    {
-      "name": "sanskarIN.github.io",
-      "full_name": "sanskarIN/sanskarIN.github.io",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 641760,
-      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
-      "homepage": "https://sanskarin.github.io/",
-      "language": "HTML",
-      "language_color": "#e34c26",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": null,
-      "fork": false,
-      "archived": false,
-      "created": "2026-09-26",
-      "pushed": "2026-12-19",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Lean",
-        "PLpgSQL",
-        "Ruby",
-        "TypeScript"
       ]
     },
     {
@@ -274,30 +356,6 @@
       ]
     },
     {
-      "name": "storam",
-      "full_name": "sanskarIN/storam",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 20607,
-      "url": "https://github.com/sanskarIN/storam",
-      "description": "A high-performance, storage-backed memory engine for scalable computing, AI workloads, and intelligent memory management.",
-      "homepage": null,
-      "language": "C++",
-      "language_color": "#f34b7d",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": "Apache-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-12-12",
-      "pushed": "2026-12-17",
-      "language_names": [
-        "C++",
-        "CMake"
-      ]
-    },
-    {
       "name": "KathaSvara",
       "full_name": "sanskarIN/KathaSvara",
       "owner": "sanskarIN",
@@ -336,7 +394,7 @@
       "homepage": "https://sanskarin.github.io/LineLoom/",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 4,
+      "stars": 3,
       "forks": 0,
       "topics": [],
       "license": "MIT",
@@ -396,33 +454,6 @@
         "C#",
         "HTML",
         "JavaScript",
-        "TypeScript"
-      ]
-    },
-    {
-      "name": "noticebridge-ai",
-      "full_name": "sanskarIN/noticebridge-ai",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 4398969,
-      "url": "https://github.com/sanskarIN/noticebridge-ai",
-      "description": "Understand what changed. Know what to do. Verify the evidence.",
-      "homepage": "https://sanskarin.github.io/noticebridge-ai/",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "license": "Apache-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-11-22",
-      "pushed": "2026-12-15",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Python",
         "TypeScript"
       ]
     },
@@ -607,37 +638,6 @@
           "percent": 4.0,
           "other": true
         }
-      ]
-    },
-    {
-      "name": "foliolane",
-      "full_name": "sanskarIN/foliolane",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 745959,
-      "url": "https://github.com/sanskarIN/foliolane",
-      "description": "A modern, reliable, local-first document-merging application for very large multi-part books and document series.",
-      "homepage": null,
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "docmerge",
-        "pdf-merge",
-        "pdf-merger",
-        "pdf-merger-python",
-        "pdf-merger-tool",
-        "pdf-merger-windows-desktop"
-      ],
-      "license": "MIT",
-      "fork": false,
-      "archived": false,
-      "created": "2026-08-16",
-      "pushed": "2026-12-13",
-      "language_names": [
-        "PowerShell",
-        "Python"
       ]
     },
     {
@@ -1454,9 +1454,9 @@
     }
   ],
   "activity": {
-    "total": 25311,
+    "total": 25315,
     "start": "2025-12-21",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "first_weekday": 0,
     "weeks": 53,
     "counts": [
@@ -1821,10 +1821,11 @@
       24,
       19,
       4,
-      3,
+      2,
       2,
       1,
-      0
+      1,
+      4
     ],
     "levels": [
       0,
@@ -2191,7 +2192,8 @@
       1,
       1,
       1,
-      0
+      1,
+      1
     ],
     "months": [
       {
@@ -2243,7 +2245,7 @@
         "label": "Dec"
       }
     ],
-    "active_days": 154,
+    "active_days": 156,
     "longest_streak": 77,
     "busiest": {
       "date": "2026-08-18",
