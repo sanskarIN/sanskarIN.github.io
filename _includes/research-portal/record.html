@@ -1,6 +1,7 @@
 {% assign item = include.record %}
 {% if item.visibility == 'public' %}
 <article class="rp-article">
+  {% if include.project_guide %}{% include research-portal/project-guide.html project=item %}{% endif %}
   <p class="rp-meta">{{ item.kind | capitalize }} · {{ item.status | escape }}{% if item.date %} · <time datetime="{{ item.date | escape }}">{{ item.date | escape }}</time>{% endif %}</p>
   <ul class="rp-tags" aria-label="Research disciplines">{% for id in item.categories %}{% assign c = site.data.research_portal.categories | where: 'id', id | first %}<li><a href="{{ c.url | relative_url }}">{{ c.title | escape }}</a></li>{% endfor %}</ul>
   {% if item.kind == 'project' %}<p class="rp-meta"><a href="{{ item.url | append: 'feed.xml' | relative_url }}">Subscribe to project updates (Atom)</a></p>{% endif %}
@@ -27,7 +28,10 @@
   {% if item.related.size > 0 %}<section class="rp-section"><h2>Related investigations</h2><ul>{% for id in item.related %}{% assign other = site.data.research_portal.records | where: 'id', id | first %}<li><a href="{{ other.url | relative_url }}">{{ other.title | escape }}</a></li>{% endfor %}</ul></section>{% endif %}
   {% if item.id == 'prime-gap-demo' %}{% include research-portal/experiments.html mode='prime' %}{% elsif item.id == 'binary-entropy-demo' %}{% include research-portal/experiments.html mode='entropy' %}{% elsif item.id == 'primorial-wheel-demo' %}{% include research-portal/experiments.html mode='wheel' %}{% elsif item.id == 'logistic-map-demo' %}{% include research-portal/experiments.html mode='logistic' %}{% endif %}
   {% if item.projects.size > 0 %}<section class="rp-section"><h2>Associated projects</h2><ul>{% for id in item.projects %}{% assign project = site.data.research_portal.records | where: 'id', id | first %}<li><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></li>{% endfor %}</ul></section>{% endif %}
-  {% if item.kind == 'project' %}<section class="rp-section"><h2>Related research records</h2><ul>{% for related in site.data.research_portal.records %}{% if related.visibility == 'public' and related.projects contains item.id %}<li><a href="{{ related.url | relative_url }}">{{ related.title | escape }}</a> — {{ related.status | escape }}</li>{% endif %}{% endfor %}</ul></section>{% endif %}
+  {% if item.kind == 'project' %}
+    {% capture related_records %}{% for related in site.data.research_portal.records %}{% if related.visibility == 'public' and related.projects contains item.id %}<li><a href="{{ related.url | relative_url }}">{{ related.title | escape }}</a> — {{ related.status | escape }}</li>{% endif %}{% endfor %}{% endcapture %}
+    {% if related_records != '' or include.project_guide != true %}<section class="rp-section"><h2>Related research records</h2><ul>{{ related_records }}</ul></section>{% endif %}
+  {% endif %}
   {% if item.references.size > 0 %}<section class="rp-section"><h2>References</h2><ul>{% for id in item.references %}{% assign reference = site.data.research_portal.references | where: 'id', id | first %}<li><a href="{{ '/research/references/' | relative_url }}#ref-{{ id | escape }}">{{ reference.citation | escape }}</a></li>{% endfor %}</ul></section>{% endif %}
   {% if item.evidence %}<section class="rp-section"><h2>Evidence</h2><p>{{ item.evidence | escape }}</p></section>{% endif %}
   {% if item.artifact_url %}<p><a href="{{ item.artifact_url | escape }}">Public supporting artifact</a></p>{% endif %}

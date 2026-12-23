@@ -26,6 +26,39 @@ async function main() {
         assert.ok(metrics.page <= metrics.viewport + 2, "Horizontal page overflow: "+path+" at "+width+" "+JSON.stringify(metrics));
         console.log(JSON.stringify({path,width,...metrics}));
       }
+      for (const [slug, status, methodText, resource] of [
+        ["primedynamics", "Active", "reproducible experiments", "/research/lab/prime-gap-demo/"],
+        ["axiom-mind", "Exploratory", "counterexamples", "/research/formal-verification/"],
+      ]) {
+        const route = "/research/projects/" + slug + "/";
+        await page.goto(base + route);
+        const jumps = page.getByRole("navigation", {name:"Project quick links"});
+        assert.deepEqual(await jumps.getByRole("link").allTextContents(), ["Overview", "Status and evidence", "Resources"]);
+        assert.equal(await page.getByRole("navigation", {name:"Research sections"}).count(), 0);
+        assert.equal(await page.locator("#project-overview h2").innerText(), "At a glance");
+        assert.match(await page.locator("#project-overview").innerText(), new RegExp(methodText));
+        assert.match(await page.locator("#project-evidence").innerText(), new RegExp("Project status: " + status));
+        const resources = page.locator("#project-resources");
+        assert.equal(await resources.getByRole("link", {name:"Back to Research"}).getAttribute("href"), "/research/");
+        assert.equal(await resources.getByRole("link", {name:"search the research catalog"}).getAttribute("href"), "/research/search/");
+        assert.equal(await resources.locator('a[href="' + resource + '"]').count(), 1);
+        assert.equal(await page.getByRole("link", {name:"Subscribe to project updates (Atom)"}).getAttribute("href"), route + "feed.xml");
+        assert.equal((await page.request.get(base + resource)).status(), 200);
+        assert.ok(await page.locator("#section-1").count(), "legacy section anchor retained");
+        if (slug === "axiom-mind") {
+          assert.equal(await page.getByRole("heading", {name:"Related research records"}).count(),0);
+        } else {
+          assert.equal(await page.locator("#eq-primorial").count(),1);
+          assert.equal(await page.locator("#phase-phase-1").count(),1);
+          assert.equal(await page.getByRole("heading",{name:"Related research records"}).count(),1);
+        }
+        await jumps.getByRole("link", {name:"Status and evidence"}).focus();
+        await page.keyboard.press("Enter");
+        await page.waitForURL("**/#project-evidence");
+      }
+      await page.goto(base + "/research/projects/complexitydynamics/");
+      assert.equal(await page.getByRole("navigation", {name:"Project quick links"}).count(), 0);
+      assert.equal(await page.getByRole("navigation", {name:"Research sections"}).count(), 1);
       await page.goto(base+"/research/");
       const quickLinks = page.getByRole("navigation", {name:"Research quick links"});
       assert.deepEqual(await quickLinks.getByRole("link").allTextContents(), ["Projects","Publications","Search research"]);
