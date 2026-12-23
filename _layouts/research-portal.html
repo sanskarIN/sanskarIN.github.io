@@ -1,7 +1,11 @@
 ---
 layout: page
 ---
-{% include research-portal/navigation.html %}
+{% assign project_guide = false %}
+{% if page.research_view == 'record' %}
+  {% if page.research_key == 'primedynamics' or page.research_key == 'axiom-mind' %}{% assign project_guide = true %}{% endif %}
+{% endif %}
+{% include research-portal/navigation.html breadcrumb_only=project_guide %}
 {% if page.research_view == 'category' or page.research_key == 'publications' or page.research_key == 'notes' %}<p class="rp-meta"><a href="{{ page.url | append: 'feed.xml' | relative_url }}">Subscribe to this section (Atom)</a></p>{% endif %}
 {% assign portal = site.data.research_portal %}
 {% if page.research_view == 'category' %}
@@ -12,7 +16,7 @@ layout: page
   {% include research-portal/catalog.html category=category.id searchable=true %}
 {% elsif page.research_view == 'record' %}
   {% assign record = portal.records | where: 'id', page.research_key | first %}
-  {% include research-portal/record.html record=record %}
+  {% include research-portal/record.html record=record project_guide=project_guide %}
 {% else %}
   {% case page.research_key %}
   {% when 'projects' %}{% include research-portal/catalog.html kind='project' %}

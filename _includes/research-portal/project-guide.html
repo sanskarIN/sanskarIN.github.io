@@ -1,0 +1,45 @@
+{% assign guide_project = include.project %}
+<nav class="rp-landing-jumps" aria-label="Project quick links">
+  <ul>
+    <li><a href="#project-overview">Overview</a></li>
+    <li><a href="#project-evidence">Status and evidence</a></li>
+    <li><a href="#project-resources">Resources</a></li>
+  </ul>
+</nav>
+
+<section class="rp-section" id="project-overview" aria-labelledby="project-overview-heading">
+  <h2 id="project-overview-heading">At a glance</h2>
+  {% if guide_project.id == 'primedynamics' %}
+  <p>PrimeDynamics looks at patterns in the spaces between numbers in repeating arithmetic lists. It asks what a short stretch of gaps can tell us about where we started in the list.</p>
+  <h3 id="project-method">How the work is done</h3>
+  <p>Start with carefully defined examples, test candidate patterns with reproducible experiments, and keep what the experiments show separate from what a proof establishes.</p>
+  {% else %}
+  <p>Axiom Mind asks when a reasoning method gives consistent answers to equivalent questions, and what helps it work on problems it has not seen before.</p>
+  <h3 id="project-method">How the work is done</h3>
+  <p>Start with precise definitions and small examples. Look for counterexamples, then pursue proofs or reproducible experiments when they can answer the question.</p>
+  {% endif %}
+</section>
+
+<section class="rp-section" id="project-evidence" aria-labelledby="project-evidence-heading">
+  <h2 id="project-evidence-heading">Status and evidence</h2>
+  <p><strong>Project status:</strong> {{ guide_project.status | escape }}.</p>
+  {% if guide_project.id == 'primedynamics' %}
+  <p>The public record includes definitions, notation, and illustrative demos. The demos are not proofs, and the phase listings do not announce completed phases or verified project results.</p>
+  {% else %}
+  <p>This public record describes questions and plans for investigating them. It does not report a theorem, a verified finding, a model, or a publication.</p>
+  {% endif %}
+</section>
+
+<section class="rp-section" id="project-resources" aria-labelledby="project-resources-heading">
+  <h2 id="project-resources-heading">Where to go next</h2>
+  <ul>
+    {% if guide_project.id == 'primedynamics' %}
+    <li><a href="#section-3">Read the definitions</a>.</li>
+    <li><a href="{{ '/research/lab/prime-gap-demo/' | relative_url }}">Try the illustrative prime-gap explorer</a>.</li>
+    {% else %}
+    <li><a href="#section-1">Read the research questions</a>.</li>
+    <li><a href="{{ '/research/formal-verification/' | relative_url }}">Explore the site's formal verification resources</a> (not project results).</li>
+    {% endif %}
+    <li><a href="{{ '/research/' | relative_url }}">Back to Research</a> or <a href="{{ '/research/search/' | relative_url }}">search the research catalog</a>.</li>
+  </ul>
+</section>
