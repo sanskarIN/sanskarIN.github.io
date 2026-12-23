@@ -330,6 +330,9 @@ test('templates have named controls and server-rendered publication metadata', (
     assert.match(markup, /id="archive-results"/);
     assert.match(markup, /data-archive-year-group/);
     assert.match(markup, /include archive-item-attributes.html post=post/);
-    assert.match(markup, /include post-card.html post=post heading=4 documents=true/);
+    const yearHeading = markup.match(/<h([2-5]) id="(?:articles|research)-\{\{ year\.name \}\}"/);
+    assert.ok(yearHeading, page + ' archive year heading is required');
+    assert.ok(markup.includes('include post-card.html post=post heading=' +
+      (Number(yearHeading[1]) + 1) + ' documents=true'), page + ' post card nests under its year');
   }
 });

@@ -809,6 +809,42 @@
       ]
     },
     {
+      "id": "axiom-mind",
+      "kind": "project",
+      "title": "Axiom Mind",
+      "description": "Explores the mathematics of intelligence: when reasoning stays consistent and when it works beyond familiar examples.",
+      "categories": [
+        "mathematics",
+        "computer-science",
+        "artificial-intelligence"
+      ],
+      "keywords": [
+        "mathematical foundations of intelligence",
+        "reasoning consistency",
+        "generalization",
+        "formal reasoning"
+      ],
+      "status": "Exploratory",
+      "sections": [
+        [
+          "Research questions",
+          "When does a reasoning system give consistent answers to equivalent problems? What assumptions let a method work on problems it has not seen before?"
+        ],
+        [
+          "Approach",
+          "Start with precise definitions and small examples. Look for counterexamples, then develop proofs or reproducible experiments where the questions call for them."
+        ],
+        [
+          "Evidence status",
+          "This page describes research goals. It does not announce a theorem, verified result, model, or publication."
+        ]
+      ],
+      "visibility": "public",
+      "projects": [],
+      "references": [],
+      "url": "/research/projects/axiom-mind/"
+    },
+    {
       "id": "wheel-reconstruction",
       "kind": "problem",
       "title": "Reconstruction from cyclic prime-gap sequences",

@@ -8,8 +8,10 @@
   {% endif %}
   <span aria-current="page">{{ page.title | escape }}</span>{% endif %}
 </nav>
+{% unless include.breadcrumb_only %}
 <nav class="rp-nav rp-nav--sections" aria-label="Research sections">
   <ul>{% for item in site.data.research_portal.sections %}
     <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a></li>
   {% endfor %}</ul>
 </nav>
+{% endunless %}

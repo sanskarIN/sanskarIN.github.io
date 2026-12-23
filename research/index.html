@@ -1,24 +1,27 @@
 ---
 layout: page
 title: Research
-heading: Research & Innovation
-eyebrow: Independent investigation
+heading: Research
+eyebrow: Independent research
 body_class: page-research
-lead: Mathematical, computational and scientific research, with transparent evidence and reproducible methods.
+lead: Explore what I’m investigating in mathematics, computing and AI, and read the work I’ve published so far.
 description: Explore research projects, mathematics, computer science, complexity, AI, reproducible experiments, publications and research notes.
 permalink: /research/
 schema_type: CollectionPage
 scripts: [reading-archive]
 ---
-{% include research-portal/navigation.html %}
-<section class="rp-section"><h2>Research philosophy</h2><p>Exploring mathematical, computational and scientific foundations through independent investigation, precise definitions, reproducible experiments and careful verification. Research interests are not claims of qualifications or completed discoveries.</p><p><a href="{{ '/research/search/' | relative_url }}">Search the research platform</a> · <a href="{{ '/research/feed.xml' | relative_url }}">Follow research updates (Atom)</a></p></section>
-{% include research-portal/catalog.html kind='project' %}
-<section class="rp-section"><h2>Research disciplines</h2><ul class="rp-grid">
-{% for c in site.data.research_portal.categories %}
-{% assign associated = 0 %}{% for item in site.data.research_portal.records %}{% if item.visibility == 'public' and item.categories contains c.id %}{% assign associated = associated | plus: 1 %}{% endif %}{% endfor %}
-<li class="rp-card"><p class="rp-meta">{% if associated > 0 %}{{ associated }} associated public record{% if associated != 1 %}s{% endif %}{% else %}Future research interests{% endif %}</p><h3><a href="{{ c.url | relative_url }}">{{ c.title | escape }}</a></h3><p>{{ c.topics | slice: 0, 4 | join: ' · ' | escape }}</p></li>
-{% endfor %}</ul></section>
-<section class="rp-section"><h2>Explore the research platform</h2><ul class="rp-grid">{% for item in site.data.research_portal.sections %}<li class="rp-card"><h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3><p>{{ item.description | escape }}</p></li>{% endfor %}</ul></section>
+<div class="rp-landing">
+{% include research-portal/navigation.html breadcrumb_only=true %}
+<nav class="rp-landing-jumps" aria-label="Research quick links">
+  <ul>
+    <li><a href="#research-projects">Projects</a></li>
+    <li><a href="#research-publications">Publications</a></li>
+    <li><a href="{{ '/research/search/' | relative_url }}">Search research</a></li>
+  </ul>
+</nav>
+
+{% include research-portal/catalog.html kind='project' heading='Projects' heading_id='research-projects' summary='Current investigations and the questions they start with.' %}
+<p class="rp-landing-project-directory"><a href="{{ '/research/projects/' | relative_url }}">All research projects</a><a href="#research-explore">Explore topics and tools</a></p>
 
 {%- include accounts-config.html -%}
 {%- capture form_url -%}{{ site.repository_url }}/issues/new?template={{ site.data.blog.form }}{%- endcapture -%}
@@ -30,26 +33,20 @@ scripts: [reading-archive]
     {%- assign documents = documents | plus: post.attachments.size -%}
   {%- endif -%}
 {%- endfor -%}
-<div class="button-row">
-  {% if accounts_on %}
-  <a class="button button--primary" href="{{ '/account/write/' | relative_url }}?type=research">{% include icon.html name="pencil" %}Write a research post</a>
-  {% else %}
-  {% include link.html url=form_url label="Submit research with GitHub" class="button button--primary" %}
-  {% endif %}
-  <a class="button button--secondary" href="{{ '/resources/' | relative_url }}">Assets &amp; resources</a>
-  <a class="button button--ghost" href="{{ '/articles/' | relative_url }}">All articles</a>
-  <button class="button button--ghost" type="button" aria-haspopup="dialog" {% include search-attributes.html %} hidden>{% include icon.html name="search" %}Search</button>
-</div>
+<section class="rp-section" id="research-publications" aria-labelledby="research-publications-heading">
+<h2 id="research-publications-heading">Publications</h2>
+<p>Read public research writing and browse its supporting files. Site publication is not peer review.</p>
+<p class="rp-publication-links"><a href="{{ '/research/publications/' | relative_url }}">Publication directory</a><a href="{{ '/research/feed.xml' | relative_url }}">Follow updates (Atom)</a></p>
 <p class="note">{{ research_count }} published research post{% if research_count != 1 %}s{% endif %} &middot; {{ documents }} downloadable resource{% if documents != 1 %}s{% endif %}.</p>
 {%- if research_count > 0 %}
   {%- assign years = research_posts | group_by_exp: "post", "post.date | date: '%Y'" %}
 {% include archive-filter.html noun="research post" %}
 <section class="page-section" aria-labelledby="latest-research" data-research-latest data-archive-supplement>
-  <h2 id="latest-research">Latest research</h2>
-  {% include post-card.html post=research_posts.first documents=true %}
+  <h3 id="latest-research">Latest research</h3>
+  <p><a href="{{ research_posts.first.url | relative_url }}">{{ research_posts.first.title | escape }}</a> <span class="rp-meta">· {{ research_posts.first.date | date: '%-d %b %Y' }}</span></p>
 </section>
 <section class="page-section" id="archive-results" aria-labelledby="research-archive" data-archive-results>
-  <h2 id="research-archive">Research archive</h2>
+  <h3 id="research-archive">Publication archive</h3>
   <p class="note" data-archive-empty hidden>No research posts match these filters. Clear filters to browse the complete archive.</p>
   <ul class="tag-list" aria-label="Browse research by year" data-research-years data-archive-supplement>
     {%- for year in years %}
@@ -58,10 +55,10 @@ scripts: [reading-archive]
   </ul>
   {%- for year in years %}
   <section class="post-year" aria-labelledby="research-{{ year.name }}" data-research-year data-archive-year-group="{{ year.name | escape }}">
-    <h3 id="research-{{ year.name }}">{{ year.name }} <span class="post-year__count" data-archive-year-count>&middot; {{ year.items.size }} post{% if year.items.size != 1 %}s{% endif %}</span></h3>
+    <h4 id="research-{{ year.name }}">{{ year.name }} <span class="post-year__count" data-archive-year-count>&middot; {{ year.items.size }} post{% if year.items.size != 1 %}s{% endif %}</span></h4>
     <ul class="post-list">
       {%- for post in year.items %}
-      <li data-research-language="{{ post.content_language | default: 'und' | escape }}" {% include archive-item-attributes.html post=post %}>{% include post-card.html post=post heading=4 documents=true %}</li>
+      <li data-research-language="{{ post.content_language | default: 'und' | escape }}" {% include archive-item-attributes.html post=post %}>{% include post-card.html post=post heading=5 documents=true %}</li>
       {%- endfor %}
     </ul>
   </section>
@@ -69,13 +66,26 @@ scripts: [reading-archive]
 </section>
 {%- else %}
 <section class="page-section">
-  <h2>No published research yet</h2>
+  <h3>No published research yet</h3>
   <p>Research posts appear here after publication. Start with a question, explain the evidence, and share your findings and limitations.</p>
 </section>
 {%- endif %}
+</section>
+
+{% include research-portal/explore.html %}
+
 <section class="page-section" aria-labelledby="research-guidelines">
   <h2 id="research-guidelines">Publishing research</h2>
   <p>Share original technical research, experiments, surveys, or reproducible investigations. The website's publication review is not academic peer review.</p>
+<div class="button-row">
+  {% if accounts_on %}
+  <a class="button button--primary" href="{{ '/account/write/' | relative_url }}?type=research">{% include icon.html name="pencil" %}Write a research post</a>
+  {% else %}
+  {% include link.html url=form_url label="Submit research with GitHub" class="button button--primary" %}
+  {% endif %}
+  <a class="button button--secondary" href="{{ '/resources/' | relative_url }}">Assets &amp; resources</a>
+  <a class="button button--ghost" href="{{ '/articles/' | relative_url }}">All articles</a>
+</div>
   <ol class="principles">
     <li><div><h3>Define the question</h3><p>Provide a clear title and abstract, background, research question and scope.</p></div></li>
     <li><div><h3>Document the evidence</h3><p>Explain methods, sources, experimental conditions and results. Distinguish observations from interpretations and include limitations.</p></div></li>
@@ -83,3 +93,4 @@ scripts: [reading-archive]
     <li><div><h3>Submit and revise</h3><p>Select Publish in Research in the account editor, or include the research tag in the GitHub issue form. Valid research submissions automatically create a pull request for maintainer review before publication. Choose the article language, optional subtitle, publication details (type, category, version and counts) and custom URL slug before publication; approved edits retain the original article URL.</p></div></li>
   </ol>
 </section>
+</div>

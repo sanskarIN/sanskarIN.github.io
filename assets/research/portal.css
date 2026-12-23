@@ -2,3 +2,56 @@
 .rp-statement{border-inline-start:3px solid var(--color-accent);padding:1rem;overflow-wrap:anywhere}.rp-metadata{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.5rem 1rem}.rp-metadata dt{font-weight:600}.rp-metadata dd{overflow-wrap:anywhere}.rp-section [data-rp-citation-controls]{display:grid;gap:.75rem;margin-block:1rem}.rp-section [data-rp-citation-controls] label{display:grid;gap:.3rem}.rp-section [data-rp-citation-controls] select,.rp-section [data-rp-citation-controls] textarea{width:100%;font:inherit;padding:.5rem;background:var(--color-bg);color:var(--color-text);border:var(--border)}@media(max-width:32rem){.rp-metadata{grid-template-columns:1fr}}
 .rp-outline{margin-block:1.25rem;padding:1rem;border:var(--border);border-radius:var(--radius-sm)}.rp-outline ol{margin:.5rem 0 0;padding-inline-start:1.4rem}.rp-outline li+li{margin-top:.3rem}.rp-experiment [data-rp-export]{margin-block:.5rem}.rp-article .rp-section{scroll-margin-top:1rem}.rp-filters input:focus-visible,.rp-filters select:focus-visible{outline-offset:2px}
 .rp-phases{list-style:none;padding:0;border-inline-start:2px solid var(--color-accent);margin-block:1rem}.rp-phases li{padding:.75rem 1rem}.rp-phases li+li{border-top:var(--border)}.rp-phases h3{font-size:1.1rem}.rp-phases p{margin:.3rem 0}.rp-math:focus-visible{outline-offset:3px}.rp-math math{max-width:none}.rp-math figcaption{overflow-wrap:anywhere}
+
+/* A compact, keyboard-friendly entry point; other research routes keep their layouts. */
+.rp-landing [id] { scroll-margin-top: 5rem; }
+.rp-landing-jumps { margin-block: 1rem 1.5rem; }
+.rp-landing-jumps ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.rp-landing-jumps li { flex: 0 1 auto; }
+.rp-landing-jumps a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: .45rem .8rem;
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+.rp-landing-jumps a:hover,
+.rp-explore-group:hover { border-color: var(--color-accent); }
+.rp-landing-jumps a:focus-visible,
+.rp-explore-group summary:focus-visible { outline-offset: 3px; }
+#research-projects { margin-bottom: 0; }
+#research-projects .rp-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.rp-landing-project-directory { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin-block: .85rem 0; }
+.rp-publication-links { display: flex; flex-wrap: wrap; gap: .45rem 1rem; }
+.rp-explore-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: .65rem;
+  align-items: start;
+}
+.rp-explore-group {
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  min-width: 0;
+}
+.rp-explore-group summary {
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: .65rem .85rem;
+  cursor: pointer;
+  font-weight: 650;
+  border-radius: var(--radius-sm);
+}
+.rp-explore-group[open] > summary { border-bottom: var(--border); }
+.rp-explore-links { display: grid; gap: .5rem; margin: 0; padding: .8rem .85rem .85rem 2rem; }
+.rp-explore-disciplines { grid-template-columns: 1fr; padding: .85rem; }
