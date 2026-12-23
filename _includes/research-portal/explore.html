@@ -1,0 +1,55 @@
+<section class="rp-section" id="research-explore" aria-labelledby="research-explore-heading">
+  <h2 id="research-explore-heading">Explore</h2>
+  <p>Browse research tools, evidence and records by topic.</p>
+  {% assign portal_sections = site.data.research_portal.sections %}
+  {% assign evidence_sections = 'notes,mathematics/results,formal-verification,references' | split: ',' %}
+  {% assign tool_sections = 'lab,datasets,software,open-problems' | split: ',' %}
+  {% assign primary_sections = 'projects,publications,search' | split: ',' %}
+  <div class="rp-explore-groups">
+    <details class="rp-explore-group">
+      <summary>Notes, results and references</summary>
+      <ul class="rp-explore-links">
+        {% for item in portal_sections %}{% if evidence_sections contains item.id %}
+        <li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>
+        {% endif %}{% endfor %}
+      </ul>
+    </details>
+    <details class="rp-explore-group">
+      <summary>Tools, datasets and open questions</summary>
+      <ul class="rp-explore-links">
+        {% for item in portal_sections %}{% if tool_sections contains item.id %}
+        <li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>
+        {% endif %}{% endfor %}
+      </ul>
+    </details>
+    <details class="rp-explore-group">
+      <summary>Timeline, catalog archive and collaboration</summary>
+      <ul class="rp-explore-links">
+        {% for item in portal_sections %}
+        {% unless primary_sections contains item.id or evidence_sections contains item.id or tool_sections contains item.id %}
+        <li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>
+        {% endunless %}
+        {% endfor %}
+      </ul>
+    </details>
+    <details class="rp-explore-group">
+      <summary>Research by discipline</summary>
+      <ul class="rp-grid rp-explore-disciplines">
+        {% for category in site.data.research_portal.categories %}
+        {% assign associated = 0 %}
+        {% for item in site.data.research_portal.records %}
+          {% if item.visibility == 'public' and item.categories contains category.id %}
+            {% assign associated = associated | plus: 1 %}
+          {% endif %}
+        {% endfor %}
+        <li class="rp-card">
+          <h3><a href="{{ category.url | relative_url }}">{{ category.title | escape }}</a></h3>
+          <p class="rp-meta">{% if associated > 0 %}{{ associated }} associated public record{% if associated != 1 %}s{% endif %}{% else %}Future research interests{% endif %}</p>
+          <p>{{ category.topics | slice: 0, 4 | join: ' · ' | escape }}</p>
+        </li>
+        {% endfor %}
+      </ul>
+    </details>
+  </div>
+  <p class="rp-meta">Projects distinguish research questions and proposed methods from established results.</p>
+</section>

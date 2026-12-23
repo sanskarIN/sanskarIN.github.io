@@ -37,6 +37,12 @@
   },
   {
     "type": "Page",
+    "title": "Axiom Mind",
+    "url": "/research/projects/axiom-mind/",
+    "text": "Explores the mathematics of intelligence: when reasoning stays consistent and when it works beyond familiar examples."
+  },
+  {
+    "type": "Page",
     "title": "Binary Shannon entropy explorer",
     "url": "/research/lab/binary-entropy-demo/",
     "text": "Evaluate the entropy of a Bernoulli distribution as its probability changes."

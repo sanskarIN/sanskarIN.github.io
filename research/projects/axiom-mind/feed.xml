@@ -1,0 +1,10 @@
+---
+layout: none
+permalink: /research/projects/axiom-mind/feed.xml
+sitemap: false
+feed_title: "Axiom Mind"
+feed_mode: project
+feed_key: "axiom-mind"
+feed_home: /research/projects/axiom-mind/
+---
+{% include research-portal/feed.xml %}

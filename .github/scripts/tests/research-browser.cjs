@@ -3,6 +3,7 @@ const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const fs = require("node:fs/promises");
 const base = process.env.RESEARCH_URL || "http://127.0.0.1:8765";
+const portal = require("../../../_data/research_portal.json");
 
 async function main() {
   const browser = await chromium.launch({headless: true});
@@ -12,7 +13,7 @@ async function main() {
       const context = await browser.newContext({viewport:{width,height:900},acceptDownloads:true,reducedMotion:"reduce"});
       const page = await context.newPage();
       page.on("pageerror", error => failures.push(error.message));
-      for (const path of ["/research/","/research/projects/primedynamics/","/research/projects/complexitydynamics/","/research/search/"]) {
+      for (const path of ["/research/","/research/projects/primedynamics/","/research/projects/complexitydynamics/","/research/projects/axiom-mind/","/research/search/"]) {
         const response = await page.goto(base + path);
         assert.equal(response.status(),200,path);
         assert.equal(await page.locator("h1").count(),1,path);
@@ -25,6 +26,56 @@ async function main() {
         assert.ok(metrics.page <= metrics.viewport + 2, "Horizontal page overflow: "+path+" at "+width+" "+JSON.stringify(metrics));
         console.log(JSON.stringify({path,width,...metrics}));
       }
+      await page.goto(base+"/research/");
+      const quickLinks = page.getByRole("navigation", {name:"Research quick links"});
+      assert.deepEqual(await quickLinks.getByRole("link").allTextContents(), ["Projects","Publications","Search research"]);
+      const projects = page.locator("#research-projects");
+      const projectLinks = projects.locator("h3 a");
+      const publicProjects = portal.records.filter(item => item.kind === "project" && item.visibility === "public");
+      assert.equal(await projectLinks.count(), publicProjects.length);
+      for (const project of publicProjects) {
+        assert.equal(await projects.getByRole("link", {name:project.title, exact:true}).getAttribute("href"), project.url);
+      }
+      assert.equal(await projects.getByRole("link", {name:"Axiom Mind"}).count(), 1);
+      assert.equal(await page.getByRole("navigation", {name:"Research sections"}).count(), 0);
+      await quickLinks.getByRole("link", {name:"Projects"}).focus();
+      await page.keyboard.press("Enter");
+      assert.equal(new URL(page.url()).hash, "#research-projects");
+      const publications = page.locator("#research-publications");
+      const archive = publications.locator("#archive-results");
+      assert.equal(await publications.getByRole("link", {name:"Follow updates (Atom)"}).getAttribute("href"), "/research/feed.xml");
+      assert.match(await publications.locator(":scope > .note").innerText(), /[0-9]+ published research posts? · [0-9]+ downloadable resources?/);
+      const archiveFilter = publications.locator("[data-archive-filter]");
+      await archiveFilter.waitFor({state:"visible"});
+      const originalCount = await archive.locator("[data-archive-item]:visible").count();
+      assert.ok(originalCount > 0);
+      await archiveFilter.locator("[data-archive-q]").fill("unlikely-nonexistent-publication");
+      await archive.locator("[data-archive-empty]").waitFor({state:"visible"});
+      assert.equal(await archive.locator("[data-archive-item]:visible").count(),0);
+      assert.equal(new URL(page.url()).searchParams.get("archive-q"),"unlikely-nonexistent-publication");
+      await archiveFilter.locator("[data-archive-reset]").click();
+      await archive.locator("[data-archive-empty]").waitFor({state:"hidden"});
+      assert.equal(await archive.locator("[data-archive-item]:visible").count(), originalCount);
+      assert.equal(new URL(page.url()).searchParams.has("archive-q"), false);
+      const explore = page.locator("#research-explore");
+      for (const target of portal.sections.filter(item => !["projects","publications","search"].includes(item.id))) {
+        assert.equal(await explore.locator(`a[href="${target.url}"]`).count(), 1, target.url);
+      }
+      for (const category of portal.categories) {
+        assert.equal(await explore.locator(`a[href="${category.url}"]`).count(), 1, category.url);
+      }
+      const summary = explore.locator("summary").first();
+      await summary.focus();
+      await page.keyboard.press("Enter");
+      assert.ok(await explore.locator("details[open]").count());
+      await explore.getByRole("link", {name:"Research Notes", exact:true}).waitFor({state:"visible"});
+      await page.keyboard.press("Space");
+      assert.equal(await explore.locator("details[open]").count(), 0);
+
+      await page.goto(base+"/research/search/?project=axiom-mind&q=generalization");
+      await page.locator("[data-rp-filters]").waitFor({state:"visible"});
+      assert.equal(await page.locator("[data-rp-item]:visible").count(), 1);
+      await page.locator("[data-rp-item]:visible").getByRole("link", {name:"Axiom Mind"}).waitFor({state:"visible"});
       await page.goto(base+"/research/search/?project=primedynamics");
       const filter=page.locator("[data-rp-filters]");
       await filter.waitFor({state:"visible"});
@@ -72,13 +123,19 @@ async function main() {
     }
     const noJs=await browser.newContext({javaScriptEnabled:false,viewport:{width:375,height:900}});
     const page=await noJs.newPage();
+    await page.goto(base+"/research/");
+    await page.locator("#research-projects").getByRole("link",{name:"Axiom Mind"}).waitFor({state:"visible"});
+    const fallbackExplore = page.locator("#research-explore");
+    await fallbackExplore.locator("summary").first().focus();
+    await page.keyboard.press("Enter");
+    await fallbackExplore.getByRole("link",{name:"Research Notes",exact:true}).waitFor({state:"visible"});
     await page.goto(base+"/research/projects/primedynamics/");
     assert.ok(await page.locator("math").count()>=2);
     await page.goto(base+"/research/search/");
     assert.ok(await page.locator("[data-rp-item]:visible").count()>=8);
     await noJs.close();
     assert.deepEqual(failures,[]);
-    console.log("Browser checks passed: 3 viewports, 4 experiments, CSV downloads, search and no-JavaScript content.");
+    console.log("Browser checks passed: 3 viewports, 4 experiments, CSV downloads, landing navigation, publication filtering, Axiom Mind search and no-JavaScript content.");
   } finally {await browser.close();}
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

@@ -3,8 +3,9 @@
 {% if include.kind %}{% assign visible_records = visible_records | where: 'kind', include.kind %}{% endif %}
 {% if include.category %}{% assign category_records = '' | split: '' %}{% for item in visible_records %}{% if item.categories contains include.category %}{% assign category_records = category_records | push: item %}{% endif %}{% endfor %}{% assign visible_records = category_records %}{% endif %}
 {% if include.dated %}{% assign visible_records = visible_records | where_exp: 'item', 'item.date != nil' | sort: 'date' | reverse %}{% endif %}
-<section class="rp-section" data-rp-catalog{% if page.research_key == 'search' %} data-rp-share{% endif %}>
-  <h2>{% if include.searchable %}Discover research{% elsif include.dated %}Dated catalog records{% elsif include.category %}Associated public records{% else %}Public catalog{% endif %}</h2>
+<section class="rp-section"{% if include.heading_id %} id="{{ include.heading_id | escape }}" aria-labelledby="{{ include.heading_id | escape }}-heading"{% endif %} data-rp-catalog{% if page.research_key == 'search' %} data-rp-share{% endif %}>
+  <h2{% if include.heading_id %} id="{{ include.heading_id | escape }}-heading"{% endif %}>{% if include.heading %}{{ include.heading | escape }}{% elsif include.searchable %}Discover research{% elsif include.dated %}Dated catalog records{% elsif include.category %}Associated public records{% else %}Public catalog{% endif %}</h2>
+  {% if include.summary %}<p>{{ include.summary | escape }}</p>{% endif %}
   {% if include.searchable %}
   <form class="rp-filters" data-rp-filters hidden>
     <label>Search text<input name="q" type="search" maxlength="200" placeholder="Title, topic, method…"></label>
