@@ -26,6 +26,19 @@ async function main() {
         assert.ok(metrics.page <= metrics.viewport + 2, "Horizontal page overflow: "+path+" at "+width+" "+JSON.stringify(metrics));
         console.log(JSON.stringify({path,width,...metrics}));
       }
+      const datasetsLanding = await page.goto(base + "/dataset/");
+      assert.equal(datasetsLanding.status(), 200);
+      assert.equal(await page.getByRole("heading", {level:1,name:"Datasets"}).count(), 1);
+      const datasetDirectory = page.getByRole("region", {name:"Featured datasets"});
+      for (const [slug,title,hub] of [
+        ["cpptitan","CppTitan","https://huggingface.co/datasets/sanskarIN/CppTitan"],
+        ["scarp-ai-data","Scarp AI Data","https://huggingface.co/datasets/ScarpLang/scarp-ai-data"],
+      ]) {
+        assert.equal(await datasetDirectory.getByRole("link", {name:"Read the " + title + " guide"}).getAttribute("href"), "/research/datasets/" + slug + "/");
+        assert.equal(await datasetDirectory.getByRole("link", {name:"Browse " + title + " on Hugging Face"}).getAttribute("href"), hub);
+      }
+      assert.equal(await page.getByRole("link", {name:"Explore the research dataset catalog"}).getAttribute("href"), "/research/datasets/");
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2), "Datasets landing overflows at " + width);
       await page.goto(base + "/research/datasets/");
       for (const [slug, title, excerpt, artifact] of [
         ["cpptitan", "CppTitan", "clamp_to_zero", "https://huggingface.co/datasets/sanskarIN/CppTitan"],
