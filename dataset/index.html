@@ -1,0 +1,53 @@
+---
+layout: page
+title: Datasets
+eyebrow: Open data projects
+lead: Explore CppTitan and Scarp AI Data, what you can inspect today, and what is still in development.
+description: Browse CppTitan and Scarp AI Data. Find their Hugging Face repositories, project guides, and the limits of each public review snapshot.
+permalink: /dataset/
+schema_type: CollectionPage
+---
+{% assign featured_ids = 'cpptitan,scarp-ai-data' | split: ',' %}
+{% assign public_datasets = site.data.research_portal.records | where: 'kind', 'dataset' | where: 'visibility', 'public' %}
+<section class="page-section" aria-labelledby="dataset-directory-title">
+  <h2 id="dataset-directory-title">Featured datasets</h2>
+  <ul class="feature-grid" role="list">
+    {% for dataset_id in featured_ids %}
+    {% assign dataset = public_datasets | where: 'id', dataset_id | first %}
+    {% if dataset %}
+    <li class="feature">
+      <h3 class="feature__title">{{ dataset.title | escape }}</h3>
+      {% if dataset.id == 'cpptitan' %}
+      <p class="feature__text"><strong>Public review snapshot</strong> · Published by Sanskar on Hugging Face</p>
+      <p class="feature__text">A C++ source corpus in development for repository-level coding tasks. The preview lets you trace selected implementation, example, and test files to pinned upstream revisions and review their license notices.</p>
+      {% elsif dataset.id == 'scarp-ai-data' %}
+      <p class="feature__text"><strong>Public review packages</strong> · Published by the ScarpLang organization</p>
+      <p class="feature__text">Scarp programs and behavior records for reviewing how the compiler handles examples. Where a record includes compiler evidence, compare its intended result with the observed run on the pinned toolchain.</p>
+      {% endif %}
+      <p class="feature__text"><a href="{{ dataset.url | relative_url }}">Read the {{ dataset.title | escape }} guide</a></p>
+      {% if dataset.artifact_url %}
+      <p class="feature__text"><a href="{{ dataset.artifact_url | escape }}">Browse {{ dataset.title | escape }} on Hugging Face</a></p>
+      {% endif %}
+    </li>
+    {% endif %}
+    {% endfor %}
+  </ul>
+</section>
+<section class="page-section" aria-labelledby="dataset-evidence-title">
+  <h2 id="dataset-evidence-title">What you can verify</h2>
+  <h3>CppTitan: trace the source before using it</h3>
+  <p>The first review snapshot contains 382 files from 11 projects pinned to upstream revisions. Use the <a href="https://huggingface.co/datasets/sanskarIN/CppTitan/blob/3d6378659bfee5032211421f2bca9d2e866654c3/cpp-titan-review-manifest.json">pinned CppTitan manifest</a> to identify the snapshot, and the <a href="https://huggingface.co/datasets/sanskarIN/CppTitan/blob/3d6378659bfee5032211421f2bca9d2e866654c3/LICENSE-NOTICES.txt">upstream license notices</a> to check attribution and terms. Inspecting provenance does not demonstrate that those files compile or run.</p>
+  <h3>Scarp AI Data: distinguish a test claim from a run</h3>
+  <p>Suppose a record says a sample should print <code>5</code> followed by a newline. That is the expected result. An observed result needs a receipt from the pinned compiler and command; the example alone does not prove it ran. Begin with the <a href="https://huggingface.co/datasets/ScarpLang/scarp-ai-data/commit/4cd7d49ecfc11716d25389fe36b9489c91db7599">pinned Scarp AI Data review commit</a>. The <a href="https://github.com/scarp-lang/scarp-ai-data">read-only GitHub archive</a> preserves the source history and pull requests separately.</p>
+</section>
+<section class="page-section" aria-labelledby="dataset-use-title">
+  <h2 id="dataset-use-title">Before you reuse a dataset</h2>
+  <p>These snapshots are available to inspect, not approved training splits. Check the exact dataset revision, source provenance, and applicable terms before reuse. A source file being public does not establish permission to train on it, and a review does not establish benchmark performance.</p>
+  <ul>
+    <li><a href="{{ '/research/datasets/' | relative_url }}">Explore the research dataset catalog</a> for guides and provenance notes.</li>
+    {% assign hub_profile = site.data.social.profiles.huggingface %}
+    {% if hub_profile.url and hub_profile.url != '' %}
+    <li><a href="{{ hub_profile.url | escape }}">Visit Sanskar's Hugging Face profile</a>.</li>
+    {% endif %}
+  </ul>
+</section>

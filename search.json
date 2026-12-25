@@ -109,6 +109,12 @@
   },
   {
     "type": "Page",
+    "title": "Datasets",
+    "url": "/dataset/",
+    "text": "Browse CppTitan and Scarp AI Data. Find their Hugging Face repositories, project guides, and the limits of each public review snapshot."
+  },
+  {
+    "type": "Page",
     "title": "Developer Lab",
     "url": "/lab/",
     "text": "Explore Sanskar's Developer Lab: free, privacy-conscious, browser-based utilities for developers."

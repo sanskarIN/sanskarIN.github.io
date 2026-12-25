@@ -25,6 +25,8 @@ main:
     url: /articles/
   - title: Research
     url: /research/
+  - title: Datasets
+    url: /dataset/
   - title: Assets
     url: /resources/
   - title: Kahani
@@ -57,6 +59,7 @@ header:
     urls:
       - /Kahani/
       - /support/
+  - url: /dataset/
   - url: /contact/
 
 legal:
