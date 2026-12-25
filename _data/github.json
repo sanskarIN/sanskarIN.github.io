@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-24T11:40:20Z",
+  "generated_at": "2026-12-25T11:38:04Z",
   "user": {
     "login": "sanskarIN",
     "url": "https://github.com/sanskarIN"
   },
   "totals": {
-    "repositories": 42,
-    "stars": 33,
+    "repositories": 43,
+    "stars": 34,
     "forks": 12,
     "languages": 30,
-    "language_bytes": 66564898
+    "language_bytes": 68476513
   },
   "languages": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "percent": 24.6
+      "percent": 24.5
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "percent": 20.7
+      "percent": 21.7
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "percent": 14.7
+      "percent": 14.4
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "percent": 11.9
+      "percent": 11.6
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "percent": 8.9
+      "percent": 8.7
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percent": 5.6
+      "percent": 5.5
     },
     {
       "name": "Other",
@@ -90,6 +90,305 @@
     "latebrake"
   ],
   "repositories": [
+    {
+      "name": "noticebridge-ai",
+      "full_name": "sanskarIN/noticebridge-ai",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 4440722,
+      "url": "https://github.com/sanskarIN/noticebridge-ai",
+      "description": "Understand what changed. Know what to do. Verify the evidence.",
+      "homepage": "https://sanskarin.github.io/noticebridge-ai/",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-11-22",
+      "pushed": "2026-12-25",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "mathematical-research",
+      "full_name": "sanskarIN/mathematical-research",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 813548,
+      "url": "https://github.com/sanskarIN/mathematical-research",
+      "description": "Open mathematical research, formal proofs, conjectures, computational experiments, and machine-verified theorems using Lean 4.",
+      "homepage": null,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "formal-verification",
+        "lean4",
+        "mathematics",
+        "number-theory",
+        "reproducible-research"
+      ],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-12-25",
+      "pushed": "2026-12-25",
+      "language_names": [
+        "C++",
+        "Lean",
+        "PowerShell",
+        "Python",
+        "Rust",
+        "TeX"
+      ]
+    },
+    {
+      "name": "storam",
+      "full_name": "sanskarIN/storam",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 45999,
+      "url": "https://github.com/sanskarIN/storam",
+      "description": "A high-performance, storage-backed memory engine for scalable computing, AI workloads, and intelligent memory management.",
+      "homepage": null,
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-12-12",
+      "pushed": "2026-12-25",
+      "language_names": [
+        "C++",
+        "CMake"
+      ]
+    },
+    {
+      "name": "scarp",
+      "full_name": "scarp-lang/scarp",
+      "owner": "scarp-lang",
+      "external": true,
+      "language_bytes": 5872786,
+      "url": "https://github.com/scarp-lang/scarp",
+      "description": "A next-generation programming language for software, systems, and intelligent computing.",
+      "homepage": "https://scarp-lang.github.io/",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 2,
+      "forks": 1,
+      "topics": [
+        "cli",
+        "compiler",
+        "compiler-design",
+        "developer-tools",
+        "interpreter",
+        "language-design"
+      ],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-25",
+      "pushed": "2026-12-25",
+      "language_names": [
+        "Assembly",
+        "C",
+        "Linker Script",
+        "PowerShell",
+        "Python",
+        "Rust",
+        "Shell"
+      ],
+      "languages": [
+        {
+          "name": "Rust",
+          "color": "#dea584",
+          "percent": 92.8
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percent": 5.5
+        },
+        {
+          "name": "PowerShell",
+          "color": "#012456",
+          "percent": 1.4
+        },
+        {
+          "name": "Other",
+          "color": "#8b949e",
+          "percent": 0.4,
+          "other": true
+        }
+      ]
+    },
+    {
+      "name": "latebrake",
+      "full_name": "sanskarIN/latebrake",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 14356045,
+      "url": "https://github.com/sanskarIN/latebrake",
+      "description": "Latebrake — Race Beyond Limits.",
+      "homepage": "https://sanskarin.github.io/latebrake/",
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "stars": 2,
+      "forks": 0,
+      "topics": [
+        "3d-game",
+        "car-simulation",
+        "cpp",
+        "cpp20",
+        "driving-simulator",
+        "game-development"
+      ],
+      "license": "BSD-3-Clause",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-19",
+      "pushed": "2026-12-25",
+      "language_names": [
+        "Batchfile",
+        "C#",
+        "C++",
+        "CMake",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "PowerShell",
+        "Python",
+        "TypeScript"
+      ],
+      "languages": [
+        {
+          "name": "C++",
+          "color": "#f34b7d",
+          "percent": 84.6
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percent": 7.9
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percent": 3.7
+        },
+        {
+          "name": "Other",
+          "color": "#8b949e",
+          "percent": 3.8,
+          "other": true
+        }
+      ]
+    },
+    {
+      "name": "frametrellis",
+      "full_name": "sanskarIN/frametrellis",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 3223642,
+      "url": "https://github.com/sanskarIN/frametrellis",
+      "description": "Open-source video editor.",
+      "homepage": "https://sanskarin.github.io/frametrellis/",
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "stars": 5,
+      "forks": 3,
+      "topics": [
+        "cmake",
+        "cpp",
+        "cpp20",
+        "desktop-application",
+        "docker",
+        "ffmpeg"
+      ],
+      "license": "GPL-3.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-11",
+      "pushed": "2026-12-25",
+      "language_names": [
+        "C",
+        "C++",
+        "CMake",
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "Inno Setup",
+        "JavaScript",
+        "PowerShell",
+        "Python",
+        "QML",
+        "Shell"
+      ],
+      "languages": [
+        {
+          "name": "C++",
+          "color": "#f34b7d",
+          "percent": 70.3
+        },
+        {
+          "name": "QML",
+          "color": "#44a51c",
+          "percent": 11.4
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percent": 11.2
+        },
+        {
+          "name": "Other",
+          "color": "#8b949e",
+          "percent": 7.2,
+          "other": true
+        }
+      ]
+    },
+    {
+      "name": "sanskarIN.github.io",
+      "full_name": "sanskarIN/sanskarIN.github.io",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 653561,
+      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
+      "homepage": "https://sanskarin.github.io/",
+      "language": "HTML",
+      "language_color": "#e34c26",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": null,
+      "fork": false,
+      "archived": false,
+      "created": "2026-09-26",
+      "pushed": "2026-12-24",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Lean",
+        "PLpgSQL",
+        "Ruby",
+        "TypeScript"
+      ]
+    },
     {
       "name": "RepoDNA",
       "full_name": "sanskarIN/RepoDNA",
@@ -153,94 +452,6 @@
       ]
     },
     {
-      "name": "scarp",
-      "full_name": "scarp-lang/scarp",
-      "owner": "scarp-lang",
-      "external": true,
-      "language_bytes": 5797441,
-      "url": "https://github.com/scarp-lang/scarp",
-      "description": "A next-generation programming language for software, systems, and intelligent computing.",
-      "homepage": "https://scarp-lang.github.io/",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 2,
-      "forks": 1,
-      "topics": [
-        "cli",
-        "compiler",
-        "compiler-design",
-        "developer-tools",
-        "interpreter",
-        "language-design"
-      ],
-      "license": "Apache-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-10-25",
-      "pushed": "2026-12-24",
-      "language_names": [
-        "Assembly",
-        "C",
-        "Linker Script",
-        "PowerShell",
-        "Python",
-        "Rust",
-        "Shell"
-      ],
-      "languages": [
-        {
-          "name": "Rust",
-          "color": "#dea584",
-          "percent": 92.7
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "percent": 5.5
-        },
-        {
-          "name": "PowerShell",
-          "color": "#012456",
-          "percent": 1.4
-        },
-        {
-          "name": "Other",
-          "color": "#8b949e",
-          "percent": 0.4,
-          "other": true
-        }
-      ]
-    },
-    {
-      "name": "sanskarIN.github.io",
-      "full_name": "sanskarIN/sanskarIN.github.io",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 653561,
-      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
-      "homepage": "https://sanskarin.github.io/",
-      "language": "HTML",
-      "language_color": "#e34c26",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": null,
-      "fork": false,
-      "archived": false,
-      "created": "2026-09-26",
-      "pushed": "2026-12-24",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Lean",
-        "PLpgSQL",
-        "Ruby",
-        "TypeScript"
-      ]
-    },
-    {
       "name": "BeatForge-Rhythm",
       "full_name": "sanskarIN/BeatForge-Rhythm",
       "owner": "sanskarIN",
@@ -263,33 +474,6 @@
         "C#",
         "HTML",
         "JavaScript",
-        "TypeScript"
-      ]
-    },
-    {
-      "name": "noticebridge-ai",
-      "full_name": "sanskarIN/noticebridge-ai",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 4398969,
-      "url": "https://github.com/sanskarIN/noticebridge-ai",
-      "description": "Understand what changed. Know what to do. Verify the evidence.",
-      "homepage": "https://sanskarin.github.io/noticebridge-ai/",
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "license": "Apache-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-11-22",
-      "pushed": "2026-12-23",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Python",
         "TypeScript"
       ]
     },
@@ -409,156 +593,6 @@
         "Python",
         "Rust",
         "TypeScript"
-      ]
-    },
-    {
-      "name": "storam",
-      "full_name": "sanskarIN/storam",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 31432,
-      "url": "https://github.com/sanskarIN/storam",
-      "description": "A high-performance, storage-backed memory engine for scalable computing, AI workloads, and intelligent memory management.",
-      "homepage": null,
-      "language": "C++",
-      "language_color": "#f34b7d",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": "Apache-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-12-12",
-      "pushed": "2026-12-22",
-      "language_names": [
-        "C++",
-        "CMake"
-      ]
-    },
-    {
-      "name": "latebrake",
-      "full_name": "sanskarIN/latebrake",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 13389643,
-      "url": "https://github.com/sanskarIN/latebrake",
-      "description": "Latebrake — Race Beyond Limits.",
-      "homepage": "https://sanskarin.github.io/latebrake/",
-      "language": "C++",
-      "language_color": "#f34b7d",
-      "stars": 2,
-      "forks": 0,
-      "topics": [
-        "3d-game",
-        "car-simulation",
-        "cpp",
-        "cpp20",
-        "driving-simulator",
-        "game-development"
-      ],
-      "license": "BSD-3-Clause",
-      "fork": false,
-      "archived": false,
-      "created": "2026-10-19",
-      "pushed": "2026-12-22",
-      "language_names": [
-        "Batchfile",
-        "C#",
-        "C++",
-        "CMake",
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "PowerShell",
-        "Python",
-        "TypeScript"
-      ],
-      "languages": [
-        {
-          "name": "C++",
-          "color": "#f34b7d",
-          "percent": 84.4
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "percent": 7.7
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "percent": 4.0
-        },
-        {
-          "name": "Other",
-          "color": "#8b949e",
-          "percent": 4.0,
-          "other": true
-        }
-      ]
-    },
-    {
-      "name": "frametrellis",
-      "full_name": "sanskarIN/frametrellis",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 3223642,
-      "url": "https://github.com/sanskarIN/frametrellis",
-      "description": "Open-source video editor.",
-      "homepage": "https://sanskarin.github.io/frametrellis/",
-      "language": "C++",
-      "language_color": "#f34b7d",
-      "stars": 5,
-      "forks": 3,
-      "topics": [
-        "cmake",
-        "cpp",
-        "cpp20",
-        "desktop-application",
-        "docker",
-        "ffmpeg"
-      ],
-      "license": "GPL-3.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-10-11",
-      "pushed": "2026-12-22",
-      "language_names": [
-        "C",
-        "C++",
-        "CMake",
-        "CSS",
-        "Dockerfile",
-        "HTML",
-        "Inno Setup",
-        "JavaScript",
-        "PowerShell",
-        "Python",
-        "QML",
-        "Shell"
-      ],
-      "languages": [
-        {
-          "name": "C++",
-          "color": "#f34b7d",
-          "percent": 70.3
-        },
-        {
-          "name": "QML",
-          "color": "#44a51c",
-          "percent": 11.4
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "percent": 11.2
-        },
-        {
-          "name": "Other",
-          "color": "#8b949e",
-          "percent": 7.2,
-          "other": true
-        }
       ]
     },
     {
@@ -1454,9 +1488,9 @@
     }
   ],
   "activity": {
-    "total": 25490,
+    "total": 25561,
     "start": "2025-12-21",
-    "end": "2026-12-24",
+    "end": "2026-12-25",
     "first_weekday": 0,
     "weeks": 53,
     "counts": [
@@ -1828,7 +1862,8 @@
       25,
       36,
       53,
-      59
+      73,
+      57
     ],
     "levels": [
       0,
@@ -2199,6 +2234,7 @@
       1,
       1,
       1,
+      1,
       1
     ],
     "months": [
@@ -2251,7 +2287,7 @@
         "label": "Dec"
       }
     ],
-    "active_days": 159,
+    "active_days": 160,
     "longest_streak": 77,
     "busiest": {
       "date": "2026-08-18",
