@@ -1,0 +1,88 @@
+<section class="page-section" aria-labelledby="evaluation-title">
+  <h2 id="evaluation-title">
+    Plan an independent evaluation
+  </h2>
+  <p>
+    A good evaluation answers a named question with a declared sample and denominator. The examples below are protocol design, not current scores.
+  </p>
+
+  <h3>State the question before selecting the metric</h3>
+  <p>
+    Do you want repository edits that preserve behavior, compilable Scarp examples, useful explanations, or reliable detection of invalid programs?
+  </p>
+  <dl>
+    <dt>Choose a contract</dt>
+    <dd>
+      Tie each test to the promised capability. For example, a generated program must pass behavioral tests, while a claimed diagnostic explanation must match a valid rejection case.
+    </dd>
+    <dt>Exclude only by rule</dt>
+    <dd>
+      Write eligibility rules before scoring. Do not quietly drop tasks whose results are broken, slow, or unexpectedly hard.
+    </dd>
+    <dt>Report scope</dt>
+    <dd>
+      Name the language version, platform, task families, and what is deliberately outside the benchmark.
+    </dd>
+  </dl>
+
+  <h3>Freeze whole families early</h3>
+  <p>
+    A test is not independent just because it uses a new filename, project fork, different variable name, or alternate constants.
+  </p>
+  <dl>
+    <dt>Choose a split</dt>
+    <dd>
+      Group exact and near matches before assigning families. Keep test derivations from one change together with the source and related fixtures.
+    </dd>
+    <dt>Keep the holdout sealed</dt>
+    <dd>
+      Do not tune prompts, repair candidate outputs, or select model settings by repeatedly checking the same blind set.
+    </dd>
+    <dt>Report scope</dt>
+    <dd>
+      Describe overlap checks and known gaps. Neither exact hashing nor one family label proves the absence of contamination.
+    </dd>
+  </dl>
+
+  <h3>Show a scorecard with denominators</h3>
+  <p>
+    A model can compile most emitted programs but preserve behavior on relatively few.
+  </p>
+  <dl>
+    <dt>Compile rate</dt>
+    <dd>
+      Compiled attempts divided by all eligible code-generation attempts.
+    </dd>
+    <dt>End-to-end rate</dt>
+    <dd>
+      Behaviorally correct attempts divided by all those same eligible attempts. A compile-only success cannot count as a behaviorally correct run.
+    </dd>
+    <dt>Conditional rate</dt>
+    <dd>
+      Optionally report correct results among compiled attempts, labeled with the smaller denominator.
+    </dd>
+    <dt>Invalid-case handling</dt>
+    <dd>
+      Record false acceptance among known-invalid cases and separately record abstentions and runner failures.
+    </dd>
+  </dl>
+
+  <h3>Explain uncertainty instead of giving a single ranking</h3>
+  <p>
+    Small, related examples inflate confidence if every row is treated as independent.
+  </p>
+  <dl>
+    <dt>Choose a summary</dt>
+    <dd>
+      Report counts by task type and family as well as overall totals. A single family can contribute many correlated variants.
+    </dd>
+    <dt>Preserve failures</dt>
+    <dd>
+      Keep enough public details to reproduce a category of error without publishing private material or exposing a held-out item that must remain sealed.
+    </dd>
+    <dt>Report scope</dt>
+    <dd>
+      Separate missing evidence from measured failures and avoid generalizing beyond the declared sample.
+    </dd>
+  </dl>
+</section>

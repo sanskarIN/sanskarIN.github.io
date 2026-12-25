@@ -5,10 +5,52 @@ const fs = require("node:fs/promises");
 const base = process.env.RESEARCH_URL || "http://127.0.0.1:8765";
 const portal = require("../../../_data/research_portal.json");
 
+const handbookSections = [
+  ["compare", "Choose a dataset"],
+  ["cpptitan-handbook", "CppTitan handbook"],
+  ["scarp-handbook", "Scarp AI Data handbook"],
+  ["review-checklist", "Review checklist"],
+  ["cpp-casebook-title", "CppTitan review casebook"],
+  ["scarp-casebook-title", "Scarp replay casebook"],
+  ["admission-title", "From candidate to admitted material"],
+  ["evaluation-title", "Plan an independent evaluation"],
+  ["receipts-title", "Document a reproducible review receipt"],
+];
+
+async function checkHandbook(page, width) {
+  const toc = page.getByRole("navigation", {name:"On this page"});
+  const links = toc.getByRole("link");
+  assert.deepEqual(await links.allTextContents(), handbookSections.map(([, title]) => title));
+  for (const [id, title] of handbookSections) {
+    assert.equal(await toc.getByRole("link", {name:title,exact:true}).getAttribute("href"), "#" + id, title);
+    const heading = page.locator("h2#" + id);
+    assert.equal(await heading.count(), 1, id);
+    assert.equal((await heading.innerText()).trim(), title, id);
+    assert.ok(await heading.isVisible(), id);
+  }
+  const canonical = await page.locator('link[rel="canonical"]').getAttribute("href");
+  assert.equal(new URL(canonical, base).pathname, "/dataset/");
+  const measure = await page.evaluate(() => ({
+    actual:document.documentElement.scrollWidth, viewport:document.documentElement.clientWidth
+  }));
+  assert.ok(measure.actual <= measure.viewport + 2,
+    "Dataset handbook overflow at " + width + ": " + JSON.stringify(measure));
+}
+
 async function main() {
   const browser = await chromium.launch({headless: true});
   const failures = [];
   try {
+    const phoneContext = await browser.newContext({
+      viewport:{width:320,height:900}, javaScriptEnabled:false, reducedMotion:"reduce"
+    });
+    try {
+      const phonePage = await phoneContext.newPage();
+      assert.equal((await phonePage.goto(base + "/dataset/")).status(), 200);
+      await checkHandbook(phonePage, 320);
+      assert.equal(await phonePage.getByRole("heading",{level:1,name:"Datasets"}).count(), 1);
+      assert.equal((await phonePage.request.get(base + "/research/datasets/")).status(), 200);
+    } finally { await phoneContext.close(); }
     for (const width of [375, 768, 1440]) {
       const context = await browser.newContext({viewport:{width,height:900},acceptDownloads:true,reducedMotion:"reduce"});
       const page = await context.newPage();
@@ -28,6 +70,15 @@ async function main() {
       }
       const datasetsLanding = await page.goto(base + "/dataset/");
       assert.equal(datasetsLanding.status(), 200);
+      await checkHandbook(page, width);
+      if (width === 375) {
+        const scarpJump = page.getByRole("navigation", {name:"On this page"})
+          .getByRole("link", {name:"Scarp AI Data handbook", exact:true});
+        await scarpJump.focus();
+        await page.keyboard.press("Enter");
+        await page.waitForURL("**/dataset/#scarp-handbook");
+        assert.equal(new URL(page.url()).hash, "#scarp-handbook");
+      }
       assert.equal(await page.getByRole("heading", {level:1,name:"Datasets"}).count(), 1);
       const datasetDirectory = page.getByRole("region", {name:"Featured datasets"});
       for (const [slug,title,hub] of [

@@ -1,0 +1,117 @@
+<section class="page-section" aria-labelledby="compare">
+  <h2 id="compare">Choose a dataset</h2>
+  <h3>Repository context</h3>
+  <p>CppTitan is the starting point for C++ source inspection, where ownership, build flags, and neighboring files affect whether a change is correct.</p>
+
+  <h3>Compiler behavior</h3>
+  <p>Scarp AI Data is the starting point for an example with a language toolchain and a testable outcome. Expected results and observed receipts are distinct.</p>
+
+  <h3>Training or blind evaluation</h3>
+  <p>Neither preview is ready for that use. A future split needs explicit admission, family isolation, and a documented evaluation protocol.</p>
+</section>
+
+<section class="page-section" aria-labelledby="cpptitan-handbook">
+  <h2 id="cpptitan-handbook">CppTitan handbook</h2>
+  <h3>Start with the public manifest</h3>
+  <p>Record the immutable revision and snapshot artifact. Use the snapshot manifest to identify the batch, then inspect individual source provenance and notices before reusing an excerpt.</p>
+
+  <h3>Trace a file in context</h3>
+  <p>Find the upstream revision and path. A header can document the contract, the source implements it, and callers and tests expose which behaviors are relied on. An isolated excerpt need not be a runnable example.</p>
+
+  <h3>Read ownership as a lifetime question</h3>
+  <p>A view such as std::span borrows its elements. A repository task should show where the storage lives and where the view escapes. A valid signature alone cannot rule out a dangling view.</p>
+
+  <h3>Record exactly what was checked</h3>
+  <p>Accepting a translation unit, linking a target, and passing a behavioral test are separate observations. The first public snapshot does not claim those checks were performed on its source files.</p>
+
+  <h3>Protect evaluation from overlap</h3>
+  <p>Put a fork, a vendored component, and near-duplicate exercises in the same family. Plan to hold out whole families rather than randomly splitting source lines or files.</p>
+
+  <h3>Do not infer rights from file counts</h3>
+  <p>The dataset-wide license is not selected. Inspect file-level license and attribution evidence; unclear origin or terms are reasons to hold a candidate, not to guess.</p>
+  <h3 id="cpp-worked-example">Worked example: move from a fragment to an API contract</h3>
+  <p>This short synthetic function illustrates a task shape. It is not a released CppTitan row or the published repository schema.</p>
+  <pre><code>constexpr int clamp_to_zero(int x) {
+    return x &lt; 0 ? 0 : x;
+}</code></pre>
+  <p>The declared intent is to preserve a nonnegative value and replace negative values with zero. A wrong solution that always returns zero would pass a negative-input test but fail a positive-input test. Include zero itself to make the boundary explicit.</p>
+  <ul>
+    <li><strong>Task evidence:</strong> The example may express a behavior in a test without claiming the test was run.</li>
+    <li><strong>Project evidence:</strong> A repository-level version would need the caller, API declaration, relevant compiler options, and expected behavior across the change.</li>
+    <li><strong>Performance evidence:</strong> A faster output claim would require a reproducible workload and baseline in addition to checking behavior.</li>
+  </ul>
+</section>
+
+<section class="page-section" aria-labelledby="scarp-handbook">
+  <h2 id="scarp-handbook">Scarp AI Data handbook</h2>
+  <h3>Treat a record as a testable claim</h3>
+  <p>A behavior case needs source, input, a compiler, and a defined outcome. A syntax check cannot establish runtime output, and a test description is not evidence that it ran.</p>
+
+  <h3>Fix the toolchain identity</h3>
+  <p>Record the compiler version and artifact digest, platform, flags, and invocation. A version label is useful for reading, but it does not prove that two binaries contain identical bytes.</p>
+
+  <h3>Keep output streams separate</h3>
+  <p>Capture compile status, runtime status, stdout, and stderr independently. An empty line and end-of-input are not interchangeable. Compare exact output only when the record declares an exact-byte contract.</p>
+
+  <h3>Keep related cases together</h3>
+  <p>Renaming a variable, changing a literal, or reformatting the same exercise does not create an independent task. Hold out whole problem families before tuning or evaluating.</p>
+
+  <h3>Publish denominators</h3>
+  <p>Report compilation over all eligible attempts and end-to-end behavior over that same denominator. If also reporting pass rate among compilable outputs, label that smaller population separately.</p>
+
+  <h3>Count abstentions explicitly</h3>
+  <p>For invalid examples, distinguish incorrectly labeling code as valid from refusing to decide. A verifier that abstains on everything should not look useful merely because it made no false acceptances.</p>
+  <h3 id="scarp-worked-example">Worked example: a one-line identifier repair</h3>
+  <p>These are teaching examples, not released records or compiler runs. The intended positive output is 5 followed by a newline.</p>
+  <figure>
+    <figcaption>Original illustration</figcaption>
+    <pre><code>bind count: integer = 3;
+print(count + 2);</code></pre>
+  </figure>
+  <figure>
+    <figcaption>Change only the identifier to introduce an error</figcaption>
+    <pre><code>bind count: integer = 3;
+print(missing_count + 2);</code></pre>
+  </figure>
+  <p>Replace <code>missing_count</code> with <code>count</code>. The intended failure is a compile-time rejection; the exact status, text, and output bytes are not observations until a pinned replay records them.</p>
+
+  <h3>Record outline, not the published data schema</h3>
+  <dl>
+    <dt>Family</dt>
+    <dd>Group the valid, invalid, and repaired variants under the same family identifier.</dd>
+    <dt>Source</dt>
+    <dd>Keep relative source paths, exact bytes, the entry file, and the import layout if it is a multi-file case.</dd>
+    <dt>Invocation</dt>
+    <dd>Keep arguments, working directory, explicit stdin policy, and runner bounds.</dd>
+    <dt>Expectation</dt>
+    <dd>Say whether the intended result is compile failure, runtime success, exit status, or a match against an output rule.</dd>
+    <dt>Observation</dt>
+    <dd>Preserve an actual receipt separately. For these unexecuted examples, leave it unset.</dd>
+    <dt>Publication decision</dt>
+    <dd>Record provenance, notices, and permitted use at each stage rather than inheriting a folder label.</dd>
+  </dl>
+
+  <h3>Replay step by step</h3>
+  <ol>
+    <li>Choose an immutable review revision and find the public record ID. Check that its example and artifacts are the ones the receipt names.</li>
+    <li>Use a separate workspace with no credentials or unrelated files. Re-create the source layout and compare the compiler identity before invoking it.</li>
+    <li>Supply only the recorded arguments and input. Keep compile failures, runtime failures, and infrastructure failures separately labeled.</li>
+    <li>Compare exact bytes when the contract demands them. If normalization is permitted, record the rule and keep the raw result as evidence.</li>
+    <li>Report the platform used and any deviations. A different compiler version is a new compatibility observation, not a reproduction of the original.</li>
+  </ol>
+</section>
+
+<section class="page-section" aria-labelledby="review-checklist">
+  <h2 id="review-checklist">Review checklist</h2>
+  <h3>Identify the exact artifact</h3>
+  <p>Save the immutable hosted revision and public record identifier. Compare a published digest when it exists. Matching bytes establish identity, not correctness.</p>
+
+  <h3>Check upstream terms</h3>
+  <p>Read the relevant notices and verify actual file origin. Access to a README or snapshot is not blanket permission to publish or train on every file.</p>
+
+  <h3>Replay the specific statement</h3>
+  <p>Use a bounded isolated workspace, reproduce the recorded inputs and command, and distinguish a tool failure from a program result. Do not silently repair the test to make it pass.</p>
+
+  <h3>Report missing evidence</h3>
+  <p>Use unknown rather than invented metadata. Exclude secrets, private paths, and uncleared material from public reports. Keep a reviewed preview separate from a training admission decision.</p>
+</section>

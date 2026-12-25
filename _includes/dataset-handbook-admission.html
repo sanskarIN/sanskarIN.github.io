@@ -1,0 +1,103 @@
+<section class="page-section" aria-labelledby="admission-title">
+  <h2 id="admission-title">
+    From candidate to admitted material
+  </h2>
+  <p>
+    The stages below are a proposed review workflow. Passing an earlier stage never grants permissions or guarantees results at a later one.
+  </p>
+
+  <h3>1. Freeze the source</h3>
+  <p>
+    Record the public upstream repository, immutable revision, relative path, role, and byte digest.
+  </p>
+  <dl>
+    <dt>Advance when</dt>
+    <dd>
+      An independent reviewer can locate the same source bytes and distinguish implementation, example, and test material.
+    </dd>
+    <dt>Hold when</dt>
+    <dd>
+      A floating branch, incomplete archive, or ambiguous generated origin makes exact provenance uncertain.
+    </dd>
+    <dt>Retain</dt>
+    <dd>
+      Keep the acquisition rule and exclusion reason so the decision can be reviewed later.
+    </dd>
+  </dl>
+
+  <h3>2. Review rights and safety of publication</h3>
+  <p>
+    Check that the specific material can be shared under its terms. Inspect file headers and notable imported subtrees separately.
+  </p>
+  <dl>
+    <dt>Advance when</dt>
+    <dd>
+      The permission basis and required notices are recorded and appropriate to the intended purpose.
+    </dd>
+    <dt>Hold when</dt>
+    <dd>
+      The file contains credentials, personal information, private paths, unexplained imported code, or terms that are unclear for the proposed use.
+    </dd>
+    <dt>Retain</dt>
+    <dd>
+      Keep the source citation and attribution; do not publicly copy suspected secret material into a rejection report.
+    </dd>
+  </dl>
+
+  <h3>3. Find repeated families</h3>
+  <p>
+    Compare raw and normalized content where useful, then group related projects or tasks.
+  </p>
+  <dl>
+    <dt>Advance when</dt>
+    <dd>
+      Known duplicates and near-duplicates can be explained and families can be assigned consistently.
+    </dd>
+    <dt>Hold when</dt>
+    <dd>
+      A copied example, vendor subtree, or renamed task could appear on opposite sides of a proposed split.
+    </dd>
+    <dt>Retain</dt>
+    <dd>
+      Record grouping rules and what was not compared. Exact hashing alone does not measure near-duplicate overlap.
+    </dd>
+  </dl>
+
+  <h3>4. Record the verification level</h3>
+  <p>
+    Keep source inspection, parsing, compilation, execution, and performance measurement as distinct labels.
+  </p>
+  <dl>
+    <dt>Advance when</dt>
+    <dd>
+      The evidence matches the claim: for example, an executable test includes a pinned command and result rather than merely a compile log.
+    </dd>
+    <dt>Hold when</dt>
+    <dd>
+      The check is blocked, incomparable, or missing its toolchain. Missing evidence remains unknown.
+    </dd>
+    <dt>Retain</dt>
+    <dd>
+      Keep the specific check type, environment, and relevant exit or validation result, not a generic 'verified' label.
+    </dd>
+  </dl>
+
+  <h3>5. Decide the publication role</h3>
+  <p>
+    Separate public review, candidate training, holdout evaluation, rejected, and intentionally withheld material.
+  </p>
+  <dl>
+    <dt>Advance when</dt>
+    <dd>
+      The relevant rights, provenance, and task-evidence gates pass for the declared role.
+    </dd>
+    <dt>Hold when</dt>
+    <dd>
+      The same content cannot be assigned to independent training and blind evaluation without leakage, or the requested role exceeds the evidence.
+    </dd>
+    <dt>Retain</dt>
+    <dd>
+      Publish the admission decision and the scope of what it permits; do not redefine older review snapshots retroactively.
+    </dd>
+  </dl>
+</section>
