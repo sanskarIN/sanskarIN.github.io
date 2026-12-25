@@ -1057,6 +1057,72 @@
         "may-1976"
       ],
       "url": "/research/lab/logistic-map-demo/"
+    },
+    {
+      "id": "cpptitan",
+      "kind": "dataset",
+      "title": "CppTitan",
+      "description": "C++ corpus review snapshot maintained on Sanskar’s personal Hugging Face account.",
+      "categories": [
+        "computer-science",
+        "artificial-intelligence"
+      ],
+      "keywords": [
+        "Hugging Face",
+        "code datasets",
+        "CppTitan"
+      ],
+      "status": "Published",
+      "visibility": "public",
+      "url": "/research/datasets/cpptitan/",
+      "projects": [],
+      "references": [],
+      "sections": [
+        [
+          "About this dataset",
+          "C++ corpus review snapshot maintained on Sanskar’s personal Hugging Face account."
+        ]
+      ],
+      "artifact_url": "https://huggingface.co/datasets/sanskarIN/CppTitan",
+      "evidence": "Public Hugging Face review snapshot, commit 3d6378659bfee5032211421f2bca9d2e866654c3.",
+      "version": "Review snapshot (3d63786)",
+      "license": "No blanket dataset license specified; see the included upstream notices.",
+      "format": "Parquet, manifest and license notices",
+      "methodology": "Selected C++ sources with recorded provenance and labeled tests.",
+      "limitations": "Published for review; not a training-ready release."
+    },
+    {
+      "id": "scarp-ai-data",
+      "kind": "dataset",
+      "title": "Scarp AI Data",
+      "description": "Scarp language review collection hosted by the ScarpLang organization.",
+      "categories": [
+        "computer-science",
+        "artificial-intelligence"
+      ],
+      "keywords": [
+        "Hugging Face",
+        "code datasets",
+        "Scarp AI Data"
+      ],
+      "status": "Published",
+      "visibility": "public",
+      "url": "/research/datasets/scarp-ai-data/",
+      "projects": [],
+      "references": [],
+      "sections": [
+        [
+          "About this dataset",
+          "Scarp language review collection hosted by the ScarpLang organization."
+        ]
+      ],
+      "artifact_url": "https://huggingface.co/datasets/ScarpLang/scarp-ai-data",
+      "evidence": "Public Hugging Face review snapshot, commit 4cd7d49ecfc11716d25389fe36b9489c91db7599.",
+      "version": "Review snapshot (4cd7d49)",
+      "license": "Check the terms and notices for each artifact before reuse.",
+      "format": "ZIP review bundle",
+      "methodology": "Review records distributed as a versioned archive by ScarpLang.",
+      "limitations": "Published for review; not a training-ready release."
     }
   ],
   "references": [

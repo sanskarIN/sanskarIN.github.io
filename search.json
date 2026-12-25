@@ -97,6 +97,12 @@
   },
   {
     "type": "Page",
+    "title": "CppTitan",
+    "url": "/research/datasets/cpptitan/",
+    "text": "C++ corpus review snapshot maintained on Sanskar’s personal Hugging Face account."
+  },
+  {
+    "type": "Page",
     "title": "Credits",
     "url": "/credits/",
     "text": "Credits and website information for sanskarIN.github.io: technology stack, fonts, icons, hosting, copyright, and licensing."
@@ -292,6 +298,12 @@
     "title": "Sanskar",
     "url": "/sanskar/",
     "text": "Explore Sanskar's developer portfolio, featured open-source projects, engineering interests, research and public developer profiles."
+  },
+  {
+    "type": "Page",
+    "title": "Scarp AI Data",
+    "url": "/research/datasets/scarp-ai-data/",
+    "text": "Scarp language review collection hosted by the ScarpLang organization."
   },
   {
     "type": "Page",
