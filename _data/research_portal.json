@@ -828,15 +828,15 @@
       "sections": [
         [
           "Research questions",
-          "When does a reasoning system give consistent answers to equivalent problems? What assumptions let a method work on problems it has not seen before?"
+          "When two questions have the same meaning, does a reasoning method give the same answer? When should it answer, and when should it say it cannot decide?"
         ],
         [
-          "Approach",
-          "Start with precise definitions and small examples. Look for counterexamples, then develop proofs or reproducible experiments where the questions call for them."
+          "How to evaluate a method",
+          "Compare equivalent versions of a question against the same known answer. Measure how often the method answers, how often those answers are wrong, and whether changing the wording changes the decision. Try unfamiliar examples separately."
         ],
         [
-          "Evidence status",
-          "This page describes research goals. It does not announce a theorem, verified result, model, or publication."
+          "Scope and public evidence",
+          "Axiom Mind is exploratory. This page describes research questions and a proposed evaluation method; it does not announce a benchmark result, theorem, trained model, or paper."
         ]
       ],
       "visibility": "public",
@@ -1079,8 +1079,20 @@
       "references": [],
       "sections": [
         [
-          "About this dataset",
-          "C++ corpus review snapshot maintained on Sanskar’s personal Hugging Face account."
+          "Why C++ needs its own corpus",
+          "CppTitan is a C++-only corpus project for building stronger coding models. The goal is to teach more than snippet completion: models should be able to understand headers and implementations together, make a change that fits a repository, and explain why its tests pass."
+        ],
+        [
+          "What you can review today",
+          "The first public snapshot contains 382 files from 11 pinned upstream projects, with an estimated 109,081 code-bearing lines. Implementation and test files are labeled separately. It is a review snapshot, not a benchmark or a training-ready split. The source files were not compiled or executed as part of that review."
+        ],
+        [
+          "Provenance, licensing, and quality",
+          "The manifest records each source file's upstream revision and path, checksum, attribution, and license evidence. Exact and normalized duplicate checks help catch copied content. Before training, related repositories, forks, and task families should stay together so near-duplicates do not cross into evaluation. Syntax, build, and execution evidence will be recorded separately."
+        ],
+        [
+          "Targets, not releases",
+          "The first release target is 2 GB. The longer-term goals are 1 TB, 2 TB for a stable v1.0.0, and a possible 5 TB expansion. These are targets, not current sizes. Rights, reproducibility, and useful coverage take priority over volume."
         ]
       ],
       "artifact_url": "https://huggingface.co/datasets/sanskarIN/CppTitan",
@@ -1089,7 +1101,10 @@
       "license": "No blanket dataset license specified; see the included upstream notices.",
       "format": "Parquet, manifest and license notices",
       "methodology": "Selected C++ sources with recorded provenance and labeled tests.",
-      "limitations": "Published for review; not a training-ready release."
+      "limitations": "Published for review; not a training-ready release.",
+      "related": [
+        "scarp-ai-data"
+      ]
     },
     {
       "id": "scarp-ai-data",
@@ -1112,8 +1127,20 @@
       "references": [],
       "sections": [
         [
-          "About this dataset",
-          "Scarp language review collection hosted by the ScarpLang organization."
+          "Why Scarp needs purpose-built data",
+          "Scarp AI Data collects examples and structured tasks for the Scarp programming language. The aim is to help future coding models write, explain, and repair Scarp programs, and to test whether they understand Scarp rather than guessing from similar syntax."
+        ],
+        [
+          "What a compiler-backed record contains",
+          "A behavior case can include source code, the exact compiler version, the input, and an expected result or diagnostic. Compiler pins make the evidence reproducible. A case checked on one prerelease is not proof that it behaves the same way on every version."
+        ],
+        [
+          "What is available today",
+          "Hugging Face hosts the published review packages and source snapshots. The original GitHub repository is a read-only archive for source history and pull requests; the Hugging Face snapshots are not a full copy of Git history."
+        ],
+        [
+          "Review first, training later",
+          "Public visibility does not establish reuse rights. A future training split needs record-level licensing and admission checks. Evaluation should remain separate from training, with related tasks grouped to avoid leakage. The current review bundles are not an approved training split."
         ]
       ],
       "artifact_url": "https://huggingface.co/datasets/ScarpLang/scarp-ai-data",
@@ -1122,7 +1149,10 @@
       "license": "Check the terms and notices for each artifact before reuse.",
       "format": "ZIP review bundle",
       "methodology": "Review records distributed as a versioned archive by ScarpLang.",
-      "limitations": "Published for review; not a training-ready release."
+      "limitations": "Published for review; not a training-ready release.",
+      "related": [
+        "cpptitan"
+      ]
     }
   ],
   "references": [

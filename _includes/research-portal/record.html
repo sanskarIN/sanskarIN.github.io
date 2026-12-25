@@ -5,6 +5,7 @@
   <p class="rp-meta">{{ item.kind | capitalize }} · {{ item.status | escape }}{% if item.date %} · <time datetime="{{ item.date | escape }}">{{ item.date | escape }}</time>{% endif %}</p>
   <ul class="rp-tags" aria-label="Research disciplines">{% for id in item.categories %}{% assign c = site.data.research_portal.categories | where: 'id', id | first %}<li><a href="{{ c.url | relative_url }}">{{ c.title | escape }}</a></li>{% endfor %}</ul>
   {% if item.kind == 'project' %}<p class="rp-meta"><a href="{{ item.url | append: 'feed.xml' | relative_url }}">Subscribe to project updates (Atom)</a></p>{% endif %}
+  {% if item.kind == 'dataset' and item.artifact_url %}<p><a class="button button--secondary" href="{{ item.artifact_url | escape }}">View dataset: {{ item.title | escape }}</a></p>{% endif %}
   {% if item.updated %}<p class="rp-meta">Last revised <time datetime="{{ item.updated | escape }}">{{ item.updated | escape }}</time></p>{% endif %}
   {% if item.kind == 'publication' %}
   {% include research-portal/citation.html record=item %}
@@ -34,7 +35,7 @@
   {% endif %}
   {% if item.references.size > 0 %}<section class="rp-section"><h2>References</h2><ul>{% for id in item.references %}{% assign reference = site.data.research_portal.references | where: 'id', id | first %}<li><a href="{{ '/research/references/' | relative_url }}#ref-{{ id | escape }}">{{ reference.citation | escape }}</a></li>{% endfor %}</ul></section>{% endif %}
   {% if item.evidence %}<section class="rp-section"><h2>Evidence</h2><p>{{ item.evidence | escape }}</p></section>{% endif %}
-  {% if item.artifact_url %}<p><a href="{{ item.artifact_url | escape }}">Public supporting artifact</a></p>{% endif %}
+  {% if item.artifact_url and item.kind != 'dataset' %}<p><a href="{{ item.artifact_url | escape }}">Public supporting artifact</a></p>{% endif %}
   <p class="rp-meta">Status describes the public record, not an independent academic endorsement.</p>
 </article>
 {% else %}<p>This record is not publicly available.</p>{% endif %}

@@ -11,12 +11,13 @@
   <h2 id="project-overview-heading">At a glance</h2>
   {% if guide_project.id == 'primedynamics' %}
   <p>PrimeDynamics looks at patterns in the spaces between numbers in repeating arithmetic lists. It asks what a short stretch of gaps can tell us about where we started in the list.</p>
+  <p><a href="https://github.com/sanskarIN/mathematical-research/tree/main/number-theory/PrimeDynamics">Browse PrimeDynamics on GitHub</a></p>
   <h3 id="project-method">How the work is done</h3>
   <p>Start with carefully defined examples, test candidate patterns with reproducible experiments, and keep what the experiments show separate from what a proof establishes.</p>
   {% else %}
-  <p>Axiom Mind asks when a reasoning method gives consistent answers to equivalent questions, and what helps it work on problems it has not seen before.</p>
+  <p>Axiom Mind asks whether a reasoning method gives consistent answers to equivalent questions and recognizes when it should abstain.</p>
   <h3 id="project-method">How the work is done</h3>
-  <p>Start with precise definitions and small examples. Look for counterexamples, then pursue proofs or reproducible experiments when they can answer the question.</p>
+  <p>Compare equivalent questions with known answers. Check correctness, consistency, and the decision not to answer separately.</p>
   {% endif %}
 </section>
 
@@ -24,7 +25,7 @@
   <h2 id="project-evidence-heading">Status and evidence</h2>
   <p><strong>Project status:</strong> {{ guide_project.status | escape }}.</p>
   {% if guide_project.id == 'primedynamics' %}
-  <p>The public record includes definitions, notation, and illustrative demos. The demos are not proofs, and the phase listings do not announce completed phases or verified project results.</p>
+  <p>This site provides definitions, notation, and illustrative demos. The public GitHub checkpoint contains Lean sources, a proof-status guide, and reproduction instructions. The demos are not proofs, and no phase is marked complete here.</p>
   {% else %}
   <p>This public record describes questions and plans for investigating them. It does not report a theorem, a verified finding, a model, or a publication.</p>
   {% endif %}
@@ -35,6 +36,8 @@
   <ul>
     {% if guide_project.id == 'primedynamics' %}
     <li><a href="#section-3">Read the definitions</a>.</li>
+    <li><a href="https://github.com/sanskarIN/mathematical-research/blob/main/number-theory/PrimeDynamics/PROOF_STATUS.md">Read the public PrimeDynamics proof status</a>.</li>
+    <li><a href="https://github.com/sanskarIN/mathematical-research/blob/main/number-theory/PrimeDynamics/REPRODUCIBILITY.md">Reproduce the public PrimeDynamics checkpoint</a>.</li>
     <li><a href="{{ '/research/lab/prime-gap-demo/' | relative_url }}">Try the illustrative prime-gap explorer</a>.</li>
     {% else %}
     <li><a href="#section-1">Read the research questions</a>.</li>
