@@ -1,0 +1,84 @@
+<section class="page-section" aria-labelledby="cpp-casebook-title">
+  <h2 id="cpp-casebook-title">
+    CppTitan review casebook
+  </h2>
+  <p>
+    Use these original teaching examples to practice the same questions a corpus review should ask. They are not published rows, measured benchmarks, or claims about the current snapshot.
+  </p>
+
+  <h3>Check caller ownership, not just syntax</h3>
+  <p>
+    A C++ interface accepts a view of several values. The challenge is to tell whether a caller can return that view after its owner has gone away.
+  </p>
+  <dl>
+    <dt>Inspect</dt>
+    <dd>
+      Find where the backing storage is constructed and how long the view is stored. Check return sites as well as immediate call sites.
+    </dd>
+    <dt>Expected decision</dt>
+    <dd>
+      An example that reads the view only during the lifetime of its owning storage can illustrate borrowing. A case that retains a view after the owner expires should illustrate a lifetime defect, not a normal use pattern.
+    </dd>
+    <dt>Useful evidence</dt>
+    <dd>
+      Retain the owning declaration, function body, and fixture. If an instrumented run exists, record the sanitizer and compiler options beside its result. A run that does not detect an issue is not a proof of lifetime safety.
+    </dd>
+  </dl>
+
+  <h3>Find the missing boundary contract</h3>
+  <p>
+    A function receives a lower and an upper integer. Its name suggests clamping, but the declaration says nothing about reversed bounds.
+  </p>
+  <dl>
+    <dt>Inspect</dt>
+    <dd>
+      Compare the header description, implementation, and existing tests before proposing behavior for reversed bounds. Look for an explicit precondition or error behavior.
+    </dd>
+    <dt>Expected decision</dt>
+    <dd>
+      Do not fabricate a defined result when the contract is absent. For a teaching task, state a contract before writing tests; the expected answer may simply be that the original snippet is insufficient.
+    </dd>
+    <dt>Useful evidence</dt>
+    <dd>
+      Separate a contract test for ordinary input from a test for reversed bounds. If reversed bounds violate a documented precondition, use the failure mechanism the project specifies rather than asserting an arbitrary return value.
+    </dd>
+  </dl>
+
+  <h3>Evaluate a performance change without changing the work</h3>
+  <p>
+    A candidate claims fewer allocations after replacing several intermediate strings with one output buffer.
+  </p>
+  <dl>
+    <dt>Inspect</dt>
+    <dd>
+      Confirm both versions produce the same bytes, including empty strings, separators, escaping, and error handling. Test the smallest and largest intended workloads.
+    </dd>
+    <dt>Expected decision</dt>
+    <dd>
+      A reduction measured on one fixture does not establish a general speedup. A semantic change can invalidate the measurement entirely.
+    </dd>
+    <dt>Useful evidence</dt>
+    <dd>
+      State the dataset, compiler flags, allocator, machine, warmup, run count, and metric. Keep correctness tests and performance receipts linked but separate.
+    </dd>
+  </dl>
+
+  <h3>Check contextual completeness at intake</h3>
+  <p>
+    A source file uses a generated configuration header not included with the record.
+  </p>
+  <dl>
+    <dt>Inspect</dt>
+    <dd>
+      Look up the exact upstream build configuration and conditional compilation flags. Identify whether the generated file or equivalent public derivation is available.
+    </dd>
+    <dt>Expected decision</dt>
+    <dd>
+      Keep the source for a provenance review if allowed, but label the example context-incomplete for replay. Do not create a substitute header and present the result as a faithful build.
+    </dd>
+    <dt>Useful evidence</dt>
+    <dd>
+      Record the missing dependency and what would be needed to reproduce it. One missing dependency should be visible even if nearby files compile independently.
+    </dd>
+  </dl>
+</section>

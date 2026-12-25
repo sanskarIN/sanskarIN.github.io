@@ -1,0 +1,68 @@
+<section class="page-section" aria-labelledby="receipts-title">
+  <h2 id="receipts-title">
+    Document a reproducible review receipt
+  </h2>
+  <p>
+    A concise receipt helps another reader repeat one claim. It is not a scorecard, approval for training, or permission to use unrelated files.
+  </p>
+
+  <h3>Start with identity</h3>
+  <p>
+    Cite one immutable dataset revision, artifact name, and public record ID.
+  </p>
+  <dl>
+    <dt>Record</dt>
+    <dd>
+      Include the exact tool or source revision needed to locate the file, and include the advertised digest when one exists.
+    </dd>
+    <dt>Interpret</dt>
+    <dd>
+      A matching digest confirms you examined the intended bytes. It does not show they were safe to run or correct.
+    </dd>
+  </dl>
+
+  <h3>Describe the procedure</h3>
+  <p>
+    Give the platform, relevant toolchain version and digest, command, input method, and limits.
+  </p>
+  <dl>
+    <dt>Record</dt>
+    <dd>
+      Where possible, record arguments separately rather than as a shell line whose quoting is ambiguous. Describe unrelated inputs as excluded.
+    </dd>
+    <dt>Interpret</dt>
+    <dd>
+      A platform or toolchain substitution is a separate observation unless the contract specifically permits it.
+    </dd>
+  </dl>
+
+  <h3>Report observed and expected separately</h3>
+  <p>
+    State what the record asked the run to prove and what the run actually returned.
+  </p>
+  <dl>
+    <dt>Record</dt>
+    <dd>
+      Capture status and relevant output, the comparison rule, and whether a failure came from the program, the compiler, or the runner.
+    </dd>
+    <dt>Interpret</dt>
+    <dd>
+      A run can be valid evidence of an unexpected result. It should not be rewritten into a passing outcome.
+    </dd>
+  </dl>
+
+  <h3>Provide a public-safe summary</h3>
+  <p>
+    Write enough for reviewers to reproduce the result without revealing private details.
+  </p>
+  <dl>
+    <dt>Record</dt>
+    <dd>
+      Use public identifiers and relative paths. Preserve required notices for any redistributed snippets, and do not include credentials or private input.
+    </dd>
+    <dt>Interpret</dt>
+    <dd>
+      If the artifact cannot be shared, report the evidence gap. Redaction is preferable to exposing private material as proof.
+    </dd>
+  </dl>
+</section>

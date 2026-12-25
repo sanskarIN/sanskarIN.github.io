@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'research/**'
+      - 'dataset/**'
+      - '_includes/dataset-handbook*.html'
       - '_data/research_portal.json'
       - '_data/research_equations.json'
       - '_layouts/research-portal.html'
@@ -19,6 +21,8 @@ on:
     branches: [main, 'feature/research-*']
     paths:
       - 'research/**'
+      - 'dataset/**'
+      - '_includes/dataset-handbook*.html'
       - '_data/research_portal.json'
       - '_data/research_equations.json'
       - '_includes/research-portal/**'

@@ -7,6 +7,7 @@ description: Browse CppTitan and Scarp AI Data. Find their Hugging Face reposito
 permalink: /dataset/
 schema_type: CollectionPage
 ---
+{% include dataset-handbook-nav.html %}
 {% assign featured_ids = 'cpptitan,scarp-ai-data' | split: ',' %}
 {% assign public_datasets = site.data.research_portal.records | where: 'kind', 'dataset' | where: 'visibility', 'public' %}
 <section class="page-section" aria-labelledby="dataset-directory-title">
@@ -40,6 +41,14 @@ schema_type: CollectionPage
   <h3>Scarp AI Data: distinguish a test claim from a run</h3>
   <p>Suppose a record says a sample should print <code>5</code> followed by a newline. That is the expected result. An observed result needs a receipt from the pinned compiler and command; the example alone does not prove it ran. Begin with the <a href="https://huggingface.co/datasets/ScarpLang/scarp-ai-data/commit/4cd7d49ecfc11716d25389fe36b9489c91db7599">pinned Scarp AI Data review commit</a>. The <a href="https://github.com/scarp-lang/scarp-ai-data">read-only GitHub archive</a> preserves the source history and pull requests separately.</p>
 </section>
+<div class="prose">
+  {% include dataset-handbook.html %}
+  {% include dataset-handbook-cpp-review.html %}
+  {% include dataset-handbook-scarp-review.html %}
+  {% include dataset-handbook-admission.html %}
+  {% include dataset-handbook-evaluation.html %}
+  {% include dataset-handbook-receipts.html %}
+</div>
 <section class="page-section" aria-labelledby="dataset-use-title">
   <h2 id="dataset-use-title">Before you reuse a dataset</h2>
   <p>These snapshots are available to inspect, not approved training splits. Check the exact dataset revision, source provenance, and applicable terms before reuse. A source file being public does not establish permission to train on it, and a review does not establish benchmark performance.</p>

@@ -1,0 +1,84 @@
+<section class="page-section" aria-labelledby="scarp-casebook-title">
+  <h2 id="scarp-casebook-title">
+    Scarp replay casebook
+  </h2>
+  <p>
+    Build each review around one checkable claim. These examples describe test design; this site does not report that they ran.
+  </p>
+
+  <h3>An empty line is not the end of input</h3>
+  <p>
+    An interactive task reads a line and distinguishes a blank answer from immediately closed stdin.
+  </p>
+  <dl>
+    <dt>Inputs</dt>
+    <dd>
+      Prepare one fixture containing a newline and another containing zero bytes. Keep the exact input encoding and any platform-specific translation visible.
+    </dd>
+    <dt>Expected decision</dt>
+    <dd>
+      Name the expected outcome for both fixtures before running. Do not infer the EOF policy from a host shell or editor.
+    </dd>
+    <dt>Useful evidence</dt>
+    <dd>
+      Capture the input length, exit status, and both output streams. Record any timeout separately, because a program waiting for input did not produce an EOF result.
+    </dd>
+  </dl>
+
+  <h3>A language rejection is not a runner error</h3>
+  <p>
+    A task intentionally refers to a name that has not been declared.
+  </p>
+  <dl>
+    <dt>Inputs</dt>
+    <dd>
+      Use a valid control that differs by only that identifier and keep the exact compiler artifact unchanged for both cases.
+    </dd>
+    <dt>Expected decision</dt>
+    <dd>
+      Failures to launch a missing executable, permission errors, and timeouts are inconclusive infrastructure outcomes. Only a relevant compiler diagnostic supports the intended language rejection.
+    </dd>
+    <dt>Useful evidence</dt>
+    <dd>
+      Capture the compiler status and diagnostic stream. Use an exact diagnostic code only when the target compiler is pinned and the check explicitly requires that code.
+    </dd>
+  </dl>
+
+  <h3>Preserve multi-file context</h3>
+  <p>
+    An example imports a neighboring module from a relative source tree.
+  </p>
+  <dl>
+    <dt>Inputs</dt>
+    <dd>
+      Record every source file, entry point, working directory, import search behavior, and exact bytes. Run the same declared command rather than flattening the project.
+    </dd>
+    <dt>Expected decision</dt>
+    <dd>
+      A standalone parser check is not equivalent to a multi-file build. A different result after rearranging the project is not yet evidence of a language regression.
+    </dd>
+    <dt>Useful evidence</dt>
+    <dd>
+      Record whether resolution, compilation, or execution failed. A path shown in a public receipt should be relative or sanitized, not the reviewer’s home directory.
+    </dd>
+  </dl>
+
+  <h3>Distinguish normalization from semantics</h3>
+  <p>
+    A program is meant to write a value and terminate the line.
+  </p>
+  <dl>
+    <dt>Inputs</dt>
+    <dd>
+      Choose whether the assertion compares exact bytes, normalized line endings, or parsed values. Capture the raw bytes before applying any normalization.
+    </dd>
+    <dt>Expected decision</dt>
+    <dd>
+      With an exact-byte contract, a missing newline is a failure. A parse-as-number comparison might still pass, but that is a different claim.
+    </dd>
+    <dt>Useful evidence</dt>
+    <dd>
+      Keep the chosen comparator, raw exit and output, and the final asserted value. A later reviewer should be able to tell which transformation affected the verdict.
+    </dd>
+  </dl>
+</section>
