@@ -25,6 +25,14 @@ profiles:
     icon: github
     note: Code, repositories, and open source
 
+  huggingface:
+    name: Hugging Face
+    url: https://huggingface.co/sanskarIN
+    handle: sanskarIN
+    username: sanskarIN
+    icon: link
+    note: Public datasets and review snapshots
+
   linkedin:
     name: LinkedIn
     url: https://www.linkedin.com/in/sanskarIN/
@@ -133,7 +141,7 @@ profiles:
 groups:
   developer:
     title: Developer
-    items: [github, linkedin, devto, discord]
+    items: [github, huggingface, linkedin, devto, discord]
   social:
     title: Social
     items: [x, facebook, bluesky, youtube]
@@ -142,7 +150,7 @@ groups:
     items: [github_sponsors, buymeacoffee, razorpay, gumroad, paypal]
 
 # Profiles featured in the Home page "Developer community" section.
-community: [devto, discord, x, facebook, bluesky, linkedin]
+community: [huggingface, devto, discord, x, facebook, bluesky, linkedin]
 
 # Profiles suggested under "Follow along" on the thank-you pages.
 follow: [github, x, facebook, linkedin, devto, youtube]
