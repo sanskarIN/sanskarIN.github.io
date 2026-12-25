@@ -1,0 +1,40 @@
+{% if include.dataset.id == 'cpptitan' %}
+<section class="rp-section" aria-labelledby="dataset-example">
+  <h2 id="dataset-example">From a small example to a repository task</h2>
+  <p>A coding model needs to trace an API across headers, implementations, and callers. A repository task might ask it to repair ownership in a resource wrapper or reduce allocations without changing observable behavior. The task should pin the starting revision, describe the expected behavior, and provide a test or measurement that can reject the wrong fix.</p>
+  <p>This tiny C++ example is illustrative. It is not a released row or a description of the published Parquet schema:</p>
+  <pre><code>constexpr int clamp_to_zero(int x) {
+    return x &lt; 0 ? 0 : x;
+}</code></pre>
+  <p>A teaching record could label the snippet as implementation and pair it with boundary checks such as negative input, zero, and a positive value. A real upstream record also needs its repository and exact revision, relative source path, content hash, file-level rights and notices, and a clear account of which checks actually ran.</p>
+</section>
+<section class="rp-section" aria-labelledby="dataset-admission">
+  <h2 id="dataset-admission">How a candidate earns a place</h2>
+  <ol>
+    <li>Pin its upstream revision and review file-level permissions and attribution. Hold files whose reuse rights are unclear.</li>
+    <li>Hash the original bytes, compare normalized line endings, and group similar code, forks, or copied tests. Keep related families together instead of splitting them randomly.</li>
+    <li>Record build and execution evidence separately. A syntax check does not establish that a file links, that a test passes, or that a proposed optimization works.</li>
+    <li>Freeze separate evaluation families and judge model edits on whether they satisfy repository tests. Publish training-ready splits only after rights, reproducibility, and coverage checks pass, regardless of the size target.</li>
+  </ol>
+  <p>Inspect the exact review commit: <a href="https://huggingface.co/datasets/sanskarIN/CppTitan/blob/3d6378659bfee5032211421f2bca9d2e866654c3/cpp-titan-review-manifest.json">read its manifest</a> or <a href="https://huggingface.co/datasets/sanskarIN/CppTitan/blob/3d6378659bfee5032211421f2bca9d2e866654c3/LICENSE-NOTICES.txt">read its upstream license notices</a>.</p>
+</section>
+{% elsif include.dataset.id == 'scarp-ai-data' %}
+<section class="rp-section" aria-labelledby="dataset-example">
+  <h2 id="dataset-example">A worked example of a behavior record</h2>
+  <p>The following is an illustrative positive case, not a published record or a compiler run:</p>
+  <pre><code>bind count: integer = 2;
+print(count + 3);</code></pre>
+  <p>The intended result is stdout containing <code>5</code> followed by a newline. A paired negative case can replace <code>count</code> in the print expression with the undeclared name <code>missing_count</code>. The intent is a compiler rejection; the exact diagnostic should be recorded only after a replay.</p>
+  <dl class="rp-metadata">
+    <dt>Input</dt><dd>Record the example ID, problem family, source files and entry point, exact compiler version and archive checksum, CLI command, and any stdin.</dd>
+    <dt>Expectation and observation</dt><dd>Record the intended exit status and output or diagnostic assertion separately from what the pinned compiler returned. Leave observed evidence unset until verified.</dd>
+    <dt>Provenance and admission</dt><dd>Record where the case came from, what reuse it permits, and whether it is approved for review, training, or neither.</dd>
+  </dl>
+</section>
+<section class="rp-section" aria-labelledby="dataset-admission">
+  <h2 id="dataset-admission">From compiler replay to model evaluation</h2>
+  <p>Start with a rights and provenance check. Replay only bounded cases with a pinned compiler, then record the observed result and discrepancies. A passing case validates that example under that toolchain; it does not show that a model learned the language.</p>
+  <p>To evaluate a model, freeze unseen problem families before training and put renamed, reformatted, or lightly edited variants in the same split as their originals. Judge generated programs with the pinned compiler and behavior tests, not whether their text matches a single expected solution. Public review packages do not constitute a training-approved split.</p>
+  <p><a href="https://huggingface.co/datasets/ScarpLang/scarp-ai-data/commit/4cd7d49ecfc11716d25389fe36b9489c91db7599">Inspect the pinned Scarp AI Data review commit</a>.</p>
+</section>
+{% endif %}

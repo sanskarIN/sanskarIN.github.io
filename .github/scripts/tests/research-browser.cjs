@@ -26,6 +26,26 @@ async function main() {
         assert.ok(metrics.page <= metrics.viewport + 2, "Horizontal page overflow: "+path+" at "+width+" "+JSON.stringify(metrics));
         console.log(JSON.stringify({path,width,...metrics}));
       }
+      await page.goto(base + "/research/datasets/");
+      for (const [slug, title, excerpt, artifact] of [
+        ["cpptitan", "CppTitan", "clamp_to_zero", "https://huggingface.co/datasets/sanskarIN/CppTitan"],
+        ["scarp-ai-data", "Scarp AI Data", "bind count", "https://huggingface.co/datasets/ScarpLang/scarp-ai-data"],
+      ]) {
+        const catalog = page.locator("[data-rp-catalog]");
+        const entry = catalog.getByRole("link", {name:title,exact:true});
+        assert.equal(await entry.getAttribute("href"), "/research/datasets/" + slug + "/");
+        await entry.focus();
+        await page.keyboard.press("Enter");
+        await page.waitForURL("**/research/datasets/" + slug + "/");
+        assert.equal(await page.getByRole("navigation", {name:"Research breadcrumb"}).getByRole("link", {name:"Research Datasets"}).getAttribute("href"), "/research/datasets/");
+        assert.equal(await page.getByRole("link", {name:"View dataset: " + title}).getAttribute("href"), artifact);
+        assert.ok((await page.locator("#dataset-example + p").innerText()).trim().length > 0);
+        assert.ok((await page.locator("#dataset-example ~ pre code").innerText()).includes(excerpt));
+        assert.equal(await page.locator("#dataset-admission").count(), 1);
+        const fits = await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2);
+        assert.ok(fits, "Dataset page overflow: " + slug + " at " + width);
+        await page.goto(base + "/research/datasets/");
+      }
       for (const [slug, status, methodText, resource] of [
         ["primedynamics", "Active", "reproducible experiments", "/research/lab/prime-gap-demo/"],
         ["axiom-mind", "Exploratory", "counterexamples", "/research/formal-verification/"],
