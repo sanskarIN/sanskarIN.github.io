@@ -1,6 +1,6 @@
 {% assign item = include.record %}
 {% if item.visibility == 'public' %}
-<article class="rp-article">
+<article class="rp-article{% if item.kind == 'dataset' %} rp-article--dataset{% endif %}">
   {% if include.project_guide %}{% include research-portal/project-guide.html project=item %}{% endif %}
   <p class="rp-meta">{{ item.kind | capitalize }} · {{ item.status | escape }}{% if item.date %} · <time datetime="{{ item.date | escape }}">{{ item.date | escape }}</time>{% endif %}</p>
   <ul class="rp-tags" aria-label="Research disciplines">{% for id in item.categories %}{% assign c = site.data.research_portal.categories | where: 'id', id | first %}<li><a href="{{ c.url | relative_url }}">{{ c.title | escape }}</a></li>{% endfor %}</ul>

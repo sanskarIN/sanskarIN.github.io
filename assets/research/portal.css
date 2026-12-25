@@ -55,3 +55,7 @@
 .rp-explore-group[open] > summary { border-bottom: var(--border); }
 .rp-explore-links { display: grid; gap: .5rem; margin: 0; padding: .8rem .85rem .85rem 2rem; }
 .rp-explore-disciplines { grid-template-columns: 1fr; padding: .85rem; }
+
+/* Dataset evidence contains long identifiers; keep examples and links within the article. */
+.rp-article--dataset{min-inline-size:0;overflow-wrap:anywhere}
+.rp-article--dataset pre{max-inline-size:100%;white-space:pre-wrap;overflow-wrap:anywhere}
