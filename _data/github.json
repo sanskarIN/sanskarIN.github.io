@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:04:30Z",
+  "generated_at": "2026-12-27T11:14:54Z",
   "user": {
     "login": "sanskarIN",
     "url": "https://github.com/sanskarIN"
@@ -9,28 +9,28 @@
     "stars": 34,
     "forks": 12,
     "languages": 30,
-    "language_bytes": 68739518
+    "language_bytes": 69271566
   },
   "languages": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "percent": 24.5
+      "percent": 24.3
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "percent": 21.7
+      "percent": 21.5
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "percent": 14.5
+      "percent": 14.6
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "percent": 11.5
+      "percent": 11.7
     },
     {
       "name": "HTML",
@@ -40,12 +40,12 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percent": 5.5
+      "percent": 5.6
     },
     {
       "name": "Other",
       "color": "#8b949e",
-      "percent": 13.7,
+      "percent": 13.6,
       "other": true
     }
   ],
@@ -91,11 +91,163 @@
   ],
   "repositories": [
     {
+      "name": "scarp",
+      "full_name": "scarp-lang/scarp",
+      "owner": "scarp-lang",
+      "external": true,
+      "language_bytes": 6091629,
+      "url": "https://github.com/scarp-lang/scarp",
+      "description": "A next-generation programming language for software, systems, and intelligent computing.",
+      "homepage": "https://scarp-lang.github.io/",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "stars": 2,
+      "forks": 1,
+      "topics": [
+        "cli",
+        "compiler",
+        "compiler-design",
+        "developer-tools",
+        "interpreter",
+        "language-design"
+      ],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-25",
+      "pushed": "2026-12-27",
+      "language_names": [
+        "Assembly",
+        "C",
+        "Linker Script",
+        "PowerShell",
+        "Python",
+        "Rust",
+        "Shell"
+      ],
+      "languages": [
+        {
+          "name": "Rust",
+          "color": "#dea584",
+          "percent": 93.0
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percent": 5.3
+        },
+        {
+          "name": "PowerShell",
+          "color": "#012456",
+          "percent": 1.4
+        },
+        {
+          "name": "Other",
+          "color": "#8b949e",
+          "percent": 0.4,
+          "other": true
+        }
+      ]
+    },
+    {
+      "name": "sanskarIN.github.io",
+      "full_name": "sanskarIN/sanskarIN.github.io",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 693762,
+      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
+      "homepage": "https://sanskarin.github.io/",
+      "language": "HTML",
+      "language_color": "#e34c26",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": null,
+      "fork": false,
+      "archived": false,
+      "created": "2026-09-26",
+      "pushed": "2026-12-27",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Lean",
+        "PLpgSQL",
+        "Ruby",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "frametrellis",
+      "full_name": "sanskarIN/frametrellis",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 3223642,
+      "url": "https://github.com/sanskarIN/frametrellis",
+      "description": "Open-source video editor.",
+      "homepage": "https://sanskarin.github.io/frametrellis/",
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "stars": 5,
+      "forks": 3,
+      "topics": [
+        "cmake",
+        "cpp",
+        "cpp20",
+        "desktop-application",
+        "docker",
+        "ffmpeg"
+      ],
+      "license": "GPL-3.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-11",
+      "pushed": "2026-12-27",
+      "language_names": [
+        "C",
+        "C++",
+        "CMake",
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "Inno Setup",
+        "JavaScript",
+        "PowerShell",
+        "Python",
+        "QML",
+        "Shell"
+      ],
+      "languages": [
+        {
+          "name": "C++",
+          "color": "#f34b7d",
+          "percent": 70.3
+        },
+        {
+          "name": "QML",
+          "color": "#44a51c",
+          "percent": 11.4
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "percent": 11.2
+        },
+        {
+          "name": "Other",
+          "color": "#8b949e",
+          "percent": 7.2,
+          "other": true
+        }
+      ]
+    },
+    {
       "name": "noticebridge-ai",
       "full_name": "sanskarIN/noticebridge-ai",
       "owner": "sanskarIN",
       "external": false,
-      "language_bytes": 4440722,
+      "language_bytes": 4813679,
       "url": "https://github.com/sanskarIN/noticebridge-ai",
       "description": "Understand what changed. Know what to do. Verify the evidence.",
       "homepage": "https://sanskarin.github.io/noticebridge-ai/",
@@ -118,60 +270,58 @@
       ]
     },
     {
-      "name": "scarp",
-      "full_name": "scarp-lang/scarp",
-      "owner": "scarp-lang",
-      "external": true,
-      "language_bytes": 5934178,
-      "url": "https://github.com/scarp-lang/scarp",
-      "description": "A next-generation programming language for software, systems, and intelligent computing.",
-      "homepage": "https://scarp-lang.github.io/",
-      "language": "Rust",
-      "language_color": "#dea584",
-      "stars": 2,
-      "forks": 1,
+      "name": "sonumio",
+      "full_name": "sanskarIN/sonumio",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 9308515,
+      "url": "https://github.com/sanskarIN/sonumio",
+      "description": "Open-source AI platform for speech, music, and sound generation.",
+      "homepage": null,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "stars": 1,
+      "forks": 0,
       "topics": [
-        "cli",
-        "compiler",
-        "compiler-design",
-        "developer-tools",
-        "interpreter",
-        "language-design"
+        "ai-audio",
+        "artificial-intelligence",
+        "audio-ai",
+        "audio-generation",
+        "audio-processing",
+        "audio-synthesis"
       ],
       "license": "Apache-2.0",
       "fork": false,
       "archived": false,
-      "created": "2026-10-25",
+      "created": "2026-11-14",
       "pushed": "2026-12-26",
       "language_names": [
-        "Assembly",
-        "C",
-        "Linker Script",
-        "PowerShell",
+        "CSS",
+        "HTML",
+        "JavaScript",
         "Python",
-        "Rust",
-        "Shell"
+        "TypeScript"
       ],
       "languages": [
         {
-          "name": "Rust",
-          "color": "#dea584",
-          "percent": 92.8
-        },
-        {
           "name": "Python",
           "color": "#3572A5",
-          "percent": 5.4
+          "percent": 95.9
         },
         {
-          "name": "PowerShell",
-          "color": "#012456",
-          "percent": 1.4
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "percent": 2.4
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "percent": 1.3
         },
         {
           "name": "Other",
           "color": "#8b949e",
-          "percent": 0.4,
+          "percent": 0.3,
           "other": true
         }
       ]
@@ -294,35 +444,6 @@
         "PowerShell",
         "Python",
         "Rust",
-        "TypeScript"
-      ]
-    },
-    {
-      "name": "sanskarIN.github.io",
-      "full_name": "sanskarIN/sanskarIN.github.io",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 693708,
-      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
-      "homepage": "https://sanskarin.github.io/",
-      "language": "HTML",
-      "language_color": "#e34c26",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": null,
-      "fork": false,
-      "archived": false,
-      "created": "2026-09-26",
-      "pushed": "2026-12-25",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Lean",
-        "PLpgSQL",
-        "Ruby",
         "TypeScript"
       ]
     },
@@ -501,63 +622,6 @@
       ]
     },
     {
-      "name": "sonumio",
-      "full_name": "sanskarIN/sonumio",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 9306929,
-      "url": "https://github.com/sanskarIN/sonumio",
-      "description": "Open-source AI platform for speech, music, and sound generation.",
-      "homepage": null,
-      "language": "Python",
-      "language_color": "#3572A5",
-      "stars": 1,
-      "forks": 0,
-      "topics": [
-        "ai-audio",
-        "artificial-intelligence",
-        "audio-ai",
-        "audio-generation",
-        "audio-processing",
-        "audio-synthesis"
-      ],
-      "license": "Apache-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-11-14",
-      "pushed": "2026-12-25",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Python",
-        "TypeScript"
-      ],
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "percent": 95.9
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "percent": 2.4
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "percent": 1.3
-        },
-        {
-          "name": "Other",
-          "color": "#8b949e",
-          "percent": 0.3,
-          "other": true
-        }
-      ]
-    },
-    {
       "name": "awesome-tech-atlas",
       "full_name": "sanskarIN/awesome-tech-atlas",
       "owner": "sanskarIN",
@@ -588,70 +652,6 @@
         "HTML",
         "JavaScript",
         "Python"
-      ]
-    },
-    {
-      "name": "frametrellis",
-      "full_name": "sanskarIN/frametrellis",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 3223642,
-      "url": "https://github.com/sanskarIN/frametrellis",
-      "description": "Open-source video editor.",
-      "homepage": "https://sanskarin.github.io/frametrellis/",
-      "language": "C++",
-      "language_color": "#f34b7d",
-      "stars": 5,
-      "forks": 3,
-      "topics": [
-        "cmake",
-        "cpp",
-        "cpp20",
-        "desktop-application",
-        "docker",
-        "ffmpeg"
-      ],
-      "license": "GPL-3.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-10-11",
-      "pushed": "2026-12-25",
-      "language_names": [
-        "C",
-        "C++",
-        "CMake",
-        "CSS",
-        "Dockerfile",
-        "HTML",
-        "Inno Setup",
-        "JavaScript",
-        "PowerShell",
-        "Python",
-        "QML",
-        "Shell"
-      ],
-      "languages": [
-        {
-          "name": "C++",
-          "color": "#f34b7d",
-          "percent": 70.3
-        },
-        {
-          "name": "QML",
-          "color": "#44a51c",
-          "percent": 11.4
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "percent": 11.2
-        },
-        {
-          "name": "Other",
-          "color": "#8b949e",
-          "percent": 7.2,
-          "other": true
-        }
       ]
     },
     {
@@ -1495,19 +1495,12 @@
     }
   ],
   "activity": {
-    "total": 25657,
-    "start": "2025-12-21",
-    "end": "2026-12-26",
+    "total": 25741,
+    "start": "2025-12-28",
+    "end": "2026-12-27",
     "first_weekday": 0,
     "weeks": 53,
     "counts": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
       0,
       0,
       0,
@@ -1858,7 +1851,7 @@
       7,
       12,
       28,
-      8,
+      10,
       24,
       25,
       4,
@@ -1871,7 +1864,8 @@
       53,
       73,
       99,
-      34
+      81,
+      35
     ],
     "levels": [
       0,
@@ -1951,13 +1945,6 @@
       0,
       0,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
       1,
       0,
       0,
@@ -2222,6 +2209,7 @@
       1,
       1,
       0,
+      1,
       1,
       1,
       1,
@@ -2248,55 +2236,55 @@
     ],
     "months": [
       {
-        "week": 2,
+        "week": 1,
         "label": "Jan"
       },
       {
-        "week": 6,
+        "week": 5,
         "label": "Feb"
       },
       {
-        "week": 10,
+        "week": 9,
         "label": "Mar"
       },
       {
-        "week": 15,
+        "week": 14,
         "label": "Apr"
       },
       {
-        "week": 19,
+        "week": 18,
         "label": "May"
       },
       {
-        "week": 24,
+        "week": 23,
         "label": "Jun"
       },
       {
-        "week": 28,
+        "week": 27,
         "label": "Jul"
       },
       {
-        "week": 32,
+        "week": 31,
         "label": "Aug"
       },
       {
-        "week": 37,
+        "week": 36,
         "label": "Sep"
       },
       {
-        "week": 41,
+        "week": 40,
         "label": "Oct"
       },
       {
-        "week": 45,
+        "week": 44,
         "label": "Nov"
       },
       {
-        "week": 50,
+        "week": 49,
         "label": "Dec"
       }
     ],
-    "active_days": 161,
+    "active_days": 162,
     "longest_streak": 77,
     "busiest": {
       "date": "2026-08-18",
