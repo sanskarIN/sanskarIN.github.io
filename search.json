@@ -1032,6 +1032,13 @@
   },
   {
     "type": "Project",
+    "title": "KathaSvara",
+    "url": "https://github.com/sanskarIN/KathaSvara",
+    "tags": [],
+    "text": "Give Every Story a Voice. TypeScript"
+  },
+  {
+    "type": "Project",
     "title": "scarp",
     "url": "https://github.com/scarp-lang/scarp",
     "tags": [
@@ -1043,6 +1050,20 @@
       "language-design"
     ],
     "text": "A next-generation programming language for software, systems, and intelligent computing. Rust"
+  },
+  {
+    "type": "Project",
+    "title": "latebrake",
+    "url": "https://github.com/sanskarIN/latebrake",
+    "tags": [
+      "3d-game",
+      "car-simulation",
+      "cpp",
+      "cpp20",
+      "driving-simulator",
+      "game-development"
+    ],
+    "text": "Latebrake — Race Beyond Limits. C++"
   },
   {
     "type": "Project",
@@ -1113,13 +1134,6 @@
       "storage"
     ],
     "text": "A high-performance, storage-backed memory engine for scalable computing, AI workloads, and intelligent memory management. C++"
-  },
-  {
-    "type": "Project",
-    "title": "KathaSvara",
-    "url": "https://github.com/sanskarIN/KathaSvara",
-    "tags": [],
-    "text": "Give Every Story a Voice. TypeScript"
   },
   {
     "type": "Project",
@@ -1196,20 +1210,6 @@
       "reproducible-research"
     ],
     "text": "Open mathematical research, formal proofs, conjectures, computational experiments, and machine-verified theorems using Lean 4. Python"
-  },
-  {
-    "type": "Project",
-    "title": "latebrake",
-    "url": "https://github.com/sanskarIN/latebrake",
-    "tags": [
-      "3d-game",
-      "car-simulation",
-      "cpp",
-      "cpp20",
-      "driving-simulator",
-      "game-development"
-    ],
-    "text": "Latebrake — Race Beyond Limits. C++"
   },
   {
     "type": "Project",
