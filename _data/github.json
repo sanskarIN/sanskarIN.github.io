@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29T12:46:04Z",
+  "generated_at": "2026-12-30T11:58:54Z",
   "user": {
     "login": "sanskarIN",
     "url": "https://github.com/sanskarIN"
   },
   "totals": {
     "repositories": 43,
-    "stars": 34,
+    "stars": 35,
     "forks": 12,
     "languages": 30,
-    "language_bytes": 69501056
+    "language_bytes": 69591961
   },
   "languages": [
     {
@@ -25,7 +25,7 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "percent": 14.8
+      "percent": 14.9
     },
     {
       "name": "TypeScript",
@@ -91,11 +91,39 @@
   ],
   "repositories": [
     {
+      "name": "EyeZen",
+      "full_name": "sanskarIN/EyeZen",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 246947,
+      "url": "https://github.com/sanskarIN/EyeZen",
+      "description": "Your screen. Your comfort. Your environment.",
+      "homepage": "https://sanskarin.github.io/EyeZen/",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "stars": 1,
+      "forks": 1,
+      "topics": [],
+      "license": "MPL-2.0",
+      "fork": false,
+      "archived": false,
+      "created": "2026-10-14",
+      "pushed": "2026-12-30",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "TypeScript"
+      ]
+    },
+    {
       "name": "scarp",
       "full_name": "scarp-lang/scarp",
       "owner": "scarp-lang",
       "external": true,
-      "language_bytes": 6290613,
+      "language_bytes": 6381518,
       "url": "https://github.com/scarp-lang/scarp",
       "description": "A next-generation programming language for software, systems, and intelligent computing.",
       "homepage": "https://scarp-lang.github.io/",
@@ -115,7 +143,7 @@
       "fork": false,
       "archived": false,
       "created": "2026-10-25",
-      "pushed": "2026-12-29",
+      "pushed": "2026-12-30",
       "language_names": [
         "Assembly",
         "C",
@@ -129,7 +157,7 @@
         {
           "name": "Rust",
           "color": "#dea584",
-          "percent": 92.6
+          "percent": 92.7
         },
         {
           "name": "Python",
@@ -147,6 +175,35 @@
           "percent": 0.3,
           "other": true
         }
+      ]
+    },
+    {
+      "name": "sanskarIN.github.io",
+      "full_name": "sanskarIN/sanskarIN.github.io",
+      "owner": "sanskarIN",
+      "external": false,
+      "language_bytes": 693762,
+      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
+      "homepage": "https://sanskarin.github.io/",
+      "language": "HTML",
+      "language_color": "#e34c26",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "license": null,
+      "fork": false,
+      "archived": false,
+      "created": "2026-09-26",
+      "pushed": "2026-12-29",
+      "language_names": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Lean",
+        "PLpgSQL",
+        "Ruby",
+        "TypeScript"
       ]
     },
     {
@@ -222,7 +279,7 @@
       "homepage": "https://sanskarin.github.io/frametrellis/",
       "language": "C++",
       "language_color": "#f34b7d",
-      "stars": 5,
+      "stars": 6,
       "forks": 3,
       "topics": [
         "cmake",
@@ -273,35 +330,6 @@
           "percent": 7.2,
           "other": true
         }
-      ]
-    },
-    {
-      "name": "sanskarIN.github.io",
-      "full_name": "sanskarIN/sanskarIN.github.io",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 693762,
-      "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-      "description": "Personal developer portfolio, projects, open-source work, technical writing, and contact information.",
-      "homepage": "https://sanskarin.github.io/",
-      "language": "HTML",
-      "language_color": "#e34c26",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "license": null,
-      "fork": false,
-      "archived": false,
-      "created": "2026-09-26",
-      "pushed": "2026-12-28",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Lean",
-        "PLpgSQL",
-        "Ruby",
-        "TypeScript"
       ]
     },
     {
@@ -507,34 +535,6 @@
       "language_names": [
         "C++",
         "CMake"
-      ]
-    },
-    {
-      "name": "EyeZen",
-      "full_name": "sanskarIN/EyeZen",
-      "owner": "sanskarIN",
-      "external": false,
-      "language_bytes": 246947,
-      "url": "https://github.com/sanskarIN/EyeZen",
-      "description": "Your screen. Your comfort. Your environment.",
-      "homepage": "https://sanskarin.github.io/EyeZen/",
-      "language": "TypeScript",
-      "language_color": "#3178c6",
-      "stars": 1,
-      "forks": 1,
-      "topics": [],
-      "license": "MPL-2.0",
-      "fork": false,
-      "archived": false,
-      "created": "2026-10-14",
-      "pushed": "2026-12-25",
-      "language_names": [
-        "CSS",
-        "HTML",
-        "JavaScript",
-        "Python",
-        "Rust",
-        "TypeScript"
       ]
     },
     {
@@ -1495,9 +1495,9 @@
     }
   ],
   "activity": {
-    "total": 25816,
+    "total": 25854,
     "start": "2025-12-28",
-    "end": "2026-12-29",
+    "end": "2026-12-30",
     "first_weekday": 0,
     "weeks": 53,
     "counts": [
@@ -1843,7 +1843,7 @@
       39,
       0,
       21,
-      15,
+      16,
       37,
       29,
       21,
@@ -1867,7 +1867,8 @@
       81,
       43,
       26,
-      41
+      48,
+      30
     ],
     "levels": [
       0,
@@ -2236,6 +2237,7 @@
       1,
       1,
       1,
+      1,
       1
     ],
     "months": [
@@ -2288,7 +2290,7 @@
         "label": "Dec"
       }
     ],
-    "active_days": 164,
+    "active_days": 165,
     "longest_streak": 77,
     "busiest": {
       "date": "2026-08-18",
