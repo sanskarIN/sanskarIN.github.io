@@ -1,0 +1,102 @@
+#new-year {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  pointer-events: none;
+}
+.ny-scene {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: ivory;
+  background: radial-gradient(ellipse at center, #090e1b 22%, #071225ed 75%, #06091ce5);
+  backdrop-filter: blur(4px);
+  transition: opacity .36s;
+}
+.ny-scene canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.ny-message {
+  position: relative;
+  text-align: center;
+  width: 92%;
+  text-shadow: 0 2px 12px #05070e;
+}
+.ny-message span {
+  color: #ffe19d;
+  text-transform: uppercase;
+  font: 600 clamp(11px, 2vmin, 16px)/1.4 system-ui, sans-serif;
+  letter-spacing: .38em;
+  padding-left: .38em;
+}
+.ny-message strong {
+  display: block;
+  font: bold min(29vw, 35vh, 260px)/1.12 Georgia, serif;
+  margin-top: -.09em;
+  letter-spacing: -.045em;
+  padding-right: .045em;
+  color: #ffda77;
+  background: radial-gradient(circle, #fff9da 0.7px, transparent 1.4px) 0 0 / 7px 9px, linear-gradient(155deg, #d68621 8%, #fff9c7 36%, #ffc244 59%, #fff6b8 75%, #ed932a);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 0 14px #ed98296e);
+}
+.ny-message p {
+  font: italic clamp(18px, 3.4vmin, 32px)/1.3 Georgia, serif;
+  color: inherit;
+  margin: .35em auto 0;
+  text-wrap: balance;
+}
+.ny-actions {
+  position: absolute;
+  inset: auto 0 max(5vh, env(safe-area-inset-bottom));
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.ny-actions button {
+  display: grid;
+  place-items: center;
+  border: 1px solid #ffeca4;
+  background: #fff7dc;
+  color: #181a28;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  pointer-events: auto;
+  cursor: pointer;
+  box-shadow: 0 3px 14px #01031533;
+}
+.ny-actions button:is(:hover, :focus-visible) {
+  background: #ffcf62;
+  outline: 3px solid #1cdace;
+  outline-offset: 3px;
+}
+.ny-actions svg {
+  width: 22px;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+#new-year.ny-rest .ny-scene { opacity: 0; visibility: hidden; transition: opacity .36s, visibility 0s .36s; }
+.ny-rest .ny-actions {
+  inset: auto 16px max(16px, env(safe-area-inset-bottom)) auto;
+}
+@media (prefers-reduced-motion: reduce) {
+  #new-year .ny-scene { transition: none; }
+}
+@media (max-height: 440px) {
+  .ny-actions { inset: 10px 10px auto auto; }
+  .ny-message strong { font-size: 30vh; }
+}
+@media (forced-colors: active) {
+  .ny-message strong { -webkit-text-fill-color: currentColor; }
+}

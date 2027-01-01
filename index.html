@@ -5,7 +5,7 @@ seo_title: "Sanskar (sanskarIN) · Software developer & open source"
 description: "Sanskar (sanskarIN) builds software, developer tools, and digital products in the open, with interests in open source, Android, web, games, and AI/ML."
 permalink: /
 body_class: page-home
-scripts: [terminal]
+scripts: [terminal, new-year]
 ---
 {% include generated/home-hero.html %}
 
@@ -28,3 +28,24 @@ scripts: [terminal]
 </section>
 
 {% include generated/home-sections.html %}
+
+<template id="new-year-template">
+  <aside id="new-year" aria-label="New Year greeting">
+    <div class="ny-scene">
+      <canvas aria-hidden="true"></canvas>
+      <div class="ny-message">
+        <span>Happy New Year</span>
+        <strong>2027</strong>
+        <p>A year of building starts with one idea.</p>
+      </div>
+    </div>
+    <div class="ny-actions">
+      <button type="button" class="ny-replay" aria-label="Replay New Year greeting" title="Replay New Year greeting">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>
+      </button>
+      <button type="button" class="ny-dismiss" aria-label="Dismiss New Year greeting" title="Dismiss New Year greeting">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </aside>
+</template>
