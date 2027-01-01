@@ -134,9 +134,8 @@
   window.addEventListener("keydown", event => {
     if (event.key === "Escape" || !controls.contains(event.target as Node)) dismiss();
   }, options);
-  window.addEventListener("pointerdown", event => {
-    if (!controls.contains(event.target as Node)) dismiss();
-  }, options);
+  // The scene intercepts clicks until it is fully hidden; never click through to obscured links.
+  greeting.querySelector(".ny-scene")!.addEventListener("click", dismiss);
   window.addEventListener("scroll", dismiss, options);
   document.body.append(greeting);
   play();

@@ -5,6 +5,7 @@
   pointer-events: none;
 }
 .ny-scene {
+  pointer-events: auto;
   position: absolute;
   inset: 0;
   display: grid;
