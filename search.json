@@ -1032,6 +1032,20 @@
   },
   {
     "type": "Project",
+    "title": "frametrellis",
+    "url": "https://github.com/sanskarIN/frametrellis",
+    "tags": [
+      "cmake",
+      "cpp",
+      "cpp20",
+      "desktop-application",
+      "docker",
+      "ffmpeg"
+    ],
+    "text": "Open-source video editor. C++"
+  },
+  {
+    "type": "Project",
     "title": "scarp",
     "url": "https://github.com/scarp-lang/scarp",
     "tags": [
@@ -1046,17 +1060,10 @@
   },
   {
     "type": "Project",
-    "title": "number-theory",
-    "url": "https://github.com/sanskarIN/number-theory",
-    "tags": [
-      "computational-mathematics",
-      "formal-verification",
-      "lean4",
-      "mathematical-research",
-      "mathematics",
-      "number-theory"
-    ],
-    "text": "Open research in number theory, including prime numbers, conjectures, formal proofs, computational mathematics, and machine-verified results using Lean 4. Python"
+    "title": "sanskarIN.github.io",
+    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
+    "tags": [],
+    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
   },
   {
     "type": "Project",
@@ -1074,31 +1081,10 @@
   },
   {
     "type": "Project",
-    "title": "sanskarIN.github.io",
-    "url": "https://github.com/sanskarIN/sanskarIN.github.io",
-    "tags": [],
-    "text": "Personal developer portfolio, projects, open-source work, technical writing, and contact information. HTML"
-  },
-  {
-    "type": "Project",
     "title": "EyeZen",
     "url": "https://github.com/sanskarIN/EyeZen",
     "tags": [],
     "text": "Your screen. Your comfort. Your environment. TypeScript"
-  },
-  {
-    "type": "Project",
-    "title": "frametrellis",
-    "url": "https://github.com/sanskarIN/frametrellis",
-    "tags": [
-      "cmake",
-      "cpp",
-      "cpp20",
-      "desktop-application",
-      "docker",
-      "ffmpeg"
-    ],
-    "text": "Open-source video editor. C++"
   },
   {
     "type": "Project",
